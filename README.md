@@ -11,7 +11,7 @@
 
 AI動画制作OS｜動画を、作って終わりにしない。
 
-**製品Version：v0.1.0（2026年11月30日・多言語字幕と制作環境の強化） · 初回v0.0.1公開：2026年11月22日11:22 JST（X正式ローンチ）**
+**製品Version：v0.1.1（2026年12月7日・4GB長尺正式対応・制作料金改定） · 初回v0.0.1公開：2026年11月22日11:22 JST（X正式ローンチ）**
 
 [公式サイトで始める](https://frameprime.app/) · [実際の制作例と使い方](https://frameprime.app/features/guide/) · [よくある質問](docs/faq.md) · [料金とCredits](docs/credits-and-revisions.md) · [実績・検証結果](docs/track-record.md)
 
@@ -144,7 +144,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 
 | 項目 | 2026年11月28日更新（個別実績日は各行に記載） |
 | --- | --- |
-| 現行製品Version | v0.1.0（2026-11-30公開） |
+| 現行製品Version | v0.1.1（2026-12-07公開） |
 | 初回公開 | v0.0.1を2026年11月22日11:22 JSTにXで正式告知（Owner確認） |
 | 登録・ログイン | 新規登録・国内メールOTP・Welcomeメール実受信の限定した本番実証あり |
 | 決済・紹介 | Stripe Liveで3,000円買い切り→30 Credits付与、紹介双方各4 Creditsを限定実証 |
@@ -199,7 +199,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 **FramePrimeで、あなたも動画クリエイターに。**
 
 - **Official Website:** https://frameprime.app
-- **Version:** v0.1.0（2026年11月30日・多言語字幕と制作環境の強化）
+- **Version:** v0.1.1（2026年12月7日・4GB長尺正式対応・制作料金改定）
 - **Public launch:** November 22, 2026 at 11:22 JST（X告知完了。機能別の実利用証拠は別管理）
 - **Official X:** https://x.com/FramePrimeOS
 - **Developer X:** https://x.com/FramePrimeDev
@@ -244,6 +244,10 @@ Current new-plan Credits have **no expiration** and unused balances **carry over
 
 **Current scope:** Checkout for approved products is activated; specific payment success, account eligibility and new-video fulfillment are separately verified. A ¥3,000 one-time purchase with +30 Credits and 4+4 referral rewards was confirmed on 2026-11-22.
 
+
+## v0.1.1 — 4GB・長尺正式対応（2026-12-07）
+
+標準MP4最大4GB・270分、最大尺55 Credits。長尺3モードの上限近傍実納品、生成・納品の安定化、Home刷新。素材・混雑・翻訳利用枠等の条件あり。
 
 ## v0.1.0 — 多言語字幕・制作環境の強化（2026-11-30）
 
