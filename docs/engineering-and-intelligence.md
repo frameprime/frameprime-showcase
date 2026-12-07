@@ -2,7 +2,7 @@
 
 ## Production processing update — 2026-11-28
 
-The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified.
+The configured completed-output/revision storage limit is 5 GB per file, distinct from the 4 GB standard MP4 input limit. Operator-run production tests delivered all three modes on the same 3.899 GB, 269-minute-30-second input. Delivery at the exact configured limits or for every source is not guaranteed.
 
 On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each.
 
@@ -20,7 +20,7 @@ These are operator-run production checks, not independent reviews, customer outc
 
 Initial release history (36-minute input guidance at release); the updated acceptance and delivery evidence below reflects the current OS as of 2026-11-28.
 
-- Standard-layout MP4 file inputs are accepted up to 270 minutes and 400 MB (over 36 minutes is an extended-length pilot) for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input. On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each.
+- Standard-layout MP4 file inputs are accepted up to 270 minutes and 4 GB for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input. On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each.
 - Improved video generation reliability and processing speed.
 - In an operator-run production comparison on the same 33:24 Original Voice source with CTA off, end-to-end generation time decreased from about 18:00 to 13:52 (about 23%). The runs produced different cue counts; this is a case-specific measurement, not a guarantee for every input or mode.
 

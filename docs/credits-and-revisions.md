@@ -1,12 +1,15 @@
 # 料金・Credits・完成後の修正
 
-**現行製品Version：v0.1.0（2026-11-30）。** 動画生成は最大270分・400MBまで（標準配置のMP4ファイル入力、36分超は長尺試験提供）。 33分24秒の素材でOriginal Voice（13分44秒）と選択言語字幕・日本語（19分19秒）の本番納品および各16 Creditsの精算を確認済みです。2026年11月28日には同一59分51秒・720p素材で選択言語字幕（日本語）と英日2言語同時字幕の本番納品および各28 Creditsの精算を確認しました。各883字幕。無料翻訳プレビュー・焼き込み字幕回避は2分以内です。
+**2026年12月7日 現行提供範囲：** 標準配置MP4ファイル入力は最大4GB・270分、完成/修正版5GB。最大270分55 Credits（2026年12月6日からの新規予約）。素材・混雑状況・翻訳の利用枠により制作できない場合があります。運営者の本番試験では3.899GB・269分30秒の同一素材で3モードの納品を確認済みです。上限値ちょうどの制作や全素材の成功は保証しません。
+
+
+**現行製品Version：v0.1.0（2026-11-30）。** 動画生成は最大270分・4GBまで（標準配置のMP4ファイル入力）。 33分24秒の素材でOriginal Voice（13分44秒）と選択言語字幕・日本語（19分19秒）の本番納品および各16 Creditsの精算を確認済みです。2026年11月28日には同一59分51秒・720p素材で選択言語字幕（日本語）と英日2言語同時字幕の本番納品および各28 Creditsの精算を確認しました。各883字幕。無料翻訳プレビュー・焼き込み字幕回避は2分以内です。
 
 v0.0.2のStudio・Credit案内改善を維持し、今回の安定性改善後も実ユーザーの通常生成1 Credit、字幕Revision追加0 Creditsを本番で確認しました。動画生成に付随するSNS投稿文・ハッシュタグは追加0 Credits。料金・消費ルールは変更していません。翻訳字幕の機能案内は本アップデートと分けて扱います。
 
 FramePrimeでは、**新しい動画を制作する料金**と、**完成した動画を対応範囲で修正する料金**を分けています。
 
-**標準配置のMP4ファイル入力は最大270分・400MBまで（36分超は長尺試験提供）です。料金は入力実尺2分以内の対応動画が1本1 Creditです。新規登録特典は10 Creditsで、同条件の10本分の制作Creditに相当します。** すべての素材で制作成功を保証する意味ではありません。長尺動画は標準配置のMP4に限り、生成成功を保証するものではありません。
+**標準配置のMP4ファイル入力は最大270分・4GBまでです。料金は入力実尺2分以内の対応動画が1本1 Creditです。新規登録特典は10 Creditsで、同条件の10本分の制作Creditに相当します。** すべての素材で制作成功を保証する意味ではありません。長尺動画は標準配置のMP4に限り、生成成功を保証するものではありません。
 
 ## 現在の料金制度と本番確認の範囲
 
@@ -20,7 +23,7 @@ FramePrimeでは、**新しい動画を制作する料金**と、**完成した�
 
 ## 現行の保存・修正条件（2026-11-28）
 
-完成動画・修正版の保存上限は1ファイル5GB（入力は400MB）。5GBは設定上限であり、その容量付近や270分全尺の実納品を確認済みとするものではありません。
+完成動画・修正版の保存上限は1ファイル5GB（標準MP4入力4GB）。運営者の本番試験では3.899GB・269分30秒の同一素材で3モードの納品を確認済みです。上限値ちょうどの制作や全素材の成功は保証しません。
 
 現行の通常の修正版出力は元動画と最新の完成動画を保持し、新しい修正版が正常に納品された後に旧完成版を整理します。以前の完成版が必要な場合は出力前に保存してください。過去の修正版共存例は当時の仕様です。
 
@@ -44,7 +47,7 @@ FramePrimeでは、**新しい動画を制作する料金**と、**完成した�
 
 A successfully delivered Original Voice generation consumes:
 
-**標準配置のMP4ファイル入力は最大270分・400MBまで（36分超は長尺試験提供）です。料金は正の入力実尺2分以内なら1 Creditです。** 料金契約上は、2分超〜8分＝2 Credits、8分超は開始した4分ごとに2 Credits追加（32分＝14 Credits）と定義されています。32分超〜36分以内は16 Credits、最大270分は134 Creditsです。長尺動画の受付条件と、全素材の制作・納品保証は区別します。
+**標準配置のMP4ファイル入力は最大270分・4GBまでです。料金は正の入力実尺2分以内なら1 Creditです。** 料金契約上は、2分超〜8分＝2 Credits、8分超〜36分は8分を超えた部分を4分ごとに切り上げて2 Credits追加、36分超は16 Creditsに36分を超えた部分を6分ごとに切り上げて1 Credit追加（32分＝14 Credits）と定義されています。32分超〜36分以内は16 Credits、最大270分は55 Creditsです。長尺動画の受付条件と、全素材の制作・納品保証は区別します。
 
 The generation path uses a reservation / settlement model so the system can distinguish a successful delivery from a terminal failure.
 
@@ -98,7 +101,7 @@ Current new-plan Credits have **no expiration** and unused balances **carry over
 
 ## 入力尺による料金計算例（270分まで）
 
-**標準配置のMP4ファイル入力は最大270分・400MBまで（36分超は長尺試験提供）です。** 下表は料金計算例です。270分または入力400MBを超える動画は受付対象外です。36分超は長尺試験提供です。
+**標準配置のMP4ファイル入力は最大270分・4GBまでです。** 下表は料金計算例です。270分または入力4GBを超える動画は受付対象外です。
 
 | Input video length | Credits | One-time-pack equivalent (¥100/Credit) |
 | --- | ---: | ---: |
@@ -110,9 +113,10 @@ Current new-plan Credits have **no expiration** and unused balances **carry over
 | 30 minutes | 14 | ¥1,400 |
 | 32 minutes | 14 | ¥1,400 |
 | 36 minutes | 16 | ¥1,600 |
-| 60 minutes | 28 | ¥2,800 |
-| 120 minutes | 58 | ¥5,800 |
-| 270 minutes | 134 | ¥13,400 |
+| 60 minutes | 20 | ¥2,000 |
+| 120 minutes | 30 | ¥3,000 |
+| 180 minutes | 40 | ¥4,000 |
+| 270 minutes | 55 | ¥5,500 |
 
 長尺動画の受付条件を満たすことと、制作成功の保証は別です。新料金移行後にも個別動画の納品・精算実績はありますが、新購入から新しい動画への連続E2Eとは別です。33分24秒の素材でOriginal Voice（13分44秒）と選択言語字幕・日本語（19分19秒）の本番納品および各16 Creditsの精算を確認済みです。2026年11月28日には同一59分51秒・720p素材で選択言語字幕（日本語）と英日2言語同時字幕の本番納品および各28 Creditsの精算を確認しました。各883字幕。
 
@@ -122,7 +126,7 @@ The model is intended to avoid penalizing iterative refinement.
 
 ```text
 New creation
-  → Public guidance: standard-layout MP4 file inputs up to 270 minutes / 400 MB (over 36 minutes is an extended-length pilot). Billing: 1 Credit for a positive input duration up to 2 minutes; over 32 through 36 minutes = 16 Credits; 270 minutes = 134 Credits
+  → Public guidance: standard-layout MP4 file inputs up to 270 minutes / 4 GB. Billing: 1 Credit for a positive input duration up to 2 minutes; over 32 through 36 minutes = 16 Credits; 270 minutes = 55 Credits
 
 Supported revision of delivered result
   → 0 additional user credits

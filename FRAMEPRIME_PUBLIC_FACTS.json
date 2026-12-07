@@ -102,10 +102,10 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-12-02",
+    "public_showcase_updated_date": "2026-12-07",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "OFF",
-    "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_400_MB_EXTENDED_LENGTH_PILOT_OVER_36",
+    "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_4_GB",
     "x_url_intake": "AVAILABLE_AUTHENTICATED_USERS",
     "v003_reliability_improvements": {
       "date": "2026-11-25",
@@ -135,14 +135,15 @@
       "comparison_limitation": "Individual operator-run comparison on the same 33:24 Original Voice source with CTA off; approximately 18:00 to 13:52 (23% shorter). The AI runs produced different cue counts, not a guarantee for every input or mode.",
       "translation_modes_release_announcement_included": false
     },
-    "current_os_facts_date": "2026-11-30",
+    "current_os_facts_date": "2026-12-07",
     "v010_product_update": {
       "date": "2026-11-30",
       "scope": "Multilingual captions (Japanese, English and Korean; three dual-language pairs), longer input acceptance, measured generation acceleration, supported zero-additional-Credit revisions, mobile simplified subtitle editing, library organization, public production examples and customer account/payment reliability improvements.",
-      "standard_mp4_input_limit": "270 minutes and 400 MB; over 36 minutes pilot",
+      "standard_mp4_input_limit": "Historical 2026-11-30 scope: 270 minutes and 400 MB; over 36 minutes pilot",
       "performance_note": "Individual operator-run same 90-second 1080p Original Voice input: 729 to 153 seconds; automatic cut results differ. PC Studio subtitle revision and re-export: 111 seconds, 0 additional Credits. No general performance guarantee.",
       "x_announcement_status": "NOT_INCLUDED_IN_THIS_RELEASE"
-    }
+    },
+    "longform_public_scope_date": "2026-12-07"
   },
   "public_launch_evidence": {
     "basis": "OWNER_CONFIRMATION",
@@ -361,7 +362,7 @@
     {
       "id": "credit_creation_revision",
       "title": "Duration-based creation credits, zero-additional-credit revision",
-      "claim": "Standard-layout MP4 file inputs are accepted up to 270 minutes and 400 MB (over 36 minutes is an extended-length pilot) for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input; On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Under the billing contract, a positive input duration up to 2 minutes uses 1 Credit per successful new delivery. Over 32 through 36 minutes costs 16 Credits; billing does not guarantee acceptance or delivery. Existing 2026-11-21 production records show two delivered videos and 2 Credits settled in total. A limited 2026-11-22 check confirmed a JPY 3,000 one-time purchase, 30 purchased Credits and 4 referral Credits each. A separate 2026-11-23 first creation without purchase on an already registered account reached subtitled-video delivery/download and 1 Credit settlement from referral Credits. Signup-grant and purchased-Credit consumption were not tested. The continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified; separate purchase and video-delivery evidence remains valid. Normal system-terminal failure nets 0 Credits; supported post-delivery Revision Render has a 0-additional-Credit contract. On 2026-11-23, one authenticated subtitle correction on a PC was saved, re-rendered and downloaded with 0 additional Credits; this does not verify every editing control or device.",
+      "claim": "Standard-layout MP4 file inputs are accepted up to 270 minutes and 4 GB for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input; On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Under the billing contract, a positive input duration up to 2 minutes uses 1 Credit per successful new delivery. Over 32 through 36 minutes costs 16 Credits; billing does not guarantee acceptance or delivery. Existing 2026-11-21 production records show two delivered videos and 2 Credits settled in total. A limited 2026-11-22 check confirmed a JPY 3,000 one-time purchase, 30 purchased Credits and 4 referral Credits each. A separate 2026-11-23 first creation without purchase on an already registered account reached subtitled-video delivery/download and 1 Credit settlement from referral Credits. Signup-grant and purchased-Credit consumption were not tested. The continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified; separate purchase and video-delivery evidence remains valid. Normal system-terminal failure nets 0 Credits; supported post-delivery Revision Render has a 0-additional-Credit contract. On 2026-11-23, one authenticated subtitle correction on a PC was saved, re-rendered and downloaded with 0 additional Credits; this does not verify every editing control or device.",
       "availability": "PRODUCTION_CREDIT_CONTRACT_LIMITED_PURCHASE_CONFIRMED_FULL_SEQUENCE_UNVERIFIED"
     },
     {
@@ -515,7 +516,7 @@
     "social_post_text_regeneration_credits": 0,
     "hashtags_and_publishing_preparation_credits": 0,
     "social_text_billing_note": "SNS posting copy and hashtags are currently prepared as an optional part of supported video generation. Adding or omitting posting copy does not change the video generation Credit charge; the posting copy itself costs 0 additional Credits. Standalone new posting-text creation is not publicly offered. Legacy posting preparation history remains viewable. No promise of independently available free text regeneration.",
-    "new_generation": "Standard-layout MP4 file inputs are accepted up to 270 minutes and 400 MB (over 36 minutes is an extended-length pilot) for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input; On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Under the billing contract, a positive input source duration up to 2 minutes uses 1 Credit. Billing rules applied on 2026-11-21 also define 2 Credits for >2 through 8 minutes and +2 per started 4 minutes thereafter (32 minutes = 14 Credits). Over 32 through 36 minutes costs 16 Credits and 270 minutes costs 134 Credits; billing does not guarantee acceptance or delivery. Individual video delivery and settlement have production evidence; the continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified.",
+    "new_generation": "Standard-layout MP4 file inputs are accepted up to 270 minutes and 4 GB for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input; On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Under the billing contract, a positive input source duration up to 2 minutes uses 1 Credit. For new reservations from 2026-12-06, billing rules define 2 Credits for over 2 through 8 minutes, then 2 additional Credits per started 4 minutes above 8 through 36 minutes; above 36 minutes, 16 Credits plus 1 Credit per started 6 minutes above 36 minutes; 270 minutes costs 55 Credits; billing does not guarantee acceptance or delivery. Individual video delivery and settlement have production evidence; the continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified. Historical Credit settlements remain unchanged; the near-limit three-mode tests on 2026-12-06/07 each settled 55 Credits.",
     "target_production_status": "INTEGER_CREDITS_APPLIED_SIGNUP_CHECKOUT_ENABLED_LIMITED_PURCHASE_REFERRAL_CONFIRMED_FULL_SEQUENCE_UNVERIFIED",
     "system_terminal_failure": "net 0 Credits under the normal Credit reservation release or compensation conditions; this is not a cash-refund promise",
     "supported_post_delivery_revision": "0 additional credits",
@@ -592,43 +593,56 @@
       "expires_at": "NEXT_BILLING_PERIOD_START",
       "carry_over": false,
       "existing_contract_unchanged": true
+    },
+    "duration_pricing_effective_for_new_reservations": "2026-12-06",
+    "duration_pricing_examples_credits": {
+      "2_minutes": 1,
+      "8_minutes": 2,
+      "36_minutes": 16,
+      "60_minutes": 20,
+      "120_minutes": 30,
+      "180_minutes": 40,
+      "270_minutes": 55
     }
   },
   "summary_ja": "FramePrimeは、動画の取り込みからAI編集・字幕・SNS投稿文の準備までを、専用画面で進められるWebサービス（AI動画制作OS）です。動画ファイルのアップロードまたは対応するX動画URLから始められます。X動画URL取り込みは2026年11月24日に復旧しました。権利・取得条件があります。",
   "current_usage_guidance": {
-    "checked_date": "2026-11-29",
+    "checked_date": "2026-12-07",
     "signup_bonus_credits": 10,
     "basis": "CURRENT_PUBLIC_UI_AND_OPERATOR_RUN_PRODUCTION_EVIDENCE",
-    "scope": "Standard-layout MP4 input up to 270 minutes and 400 MB (over 36 minutes: extended-length pilot), Original Voice, Selected Language Captions and Dual Captions. The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Subsequent individual production checks include 7:32 at 1080p and 2:09:06 at 360p (Japanese selected and Korean–Japanese dual); see operator_run_benchmarks_2026_11_29. Full 270-minute and near-5GB delivery remain unverified.",
+    "scope": "Standard-layout MP4 input up to 270 minutes and 4 GB, Original Voice, Selected Language Captions and Dual Captions. The configured completed-output/revision storage limit is 5 GB per file, distinct from the 4 GB standard MP4 input limit. Operator-run production tests delivered all three modes on the same 3.899 GB, 269-minute-30-second input. Delivery at the exact configured limits or for every source is not guaranteed. On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Subsequent individual production checks include 7:32 at 1080p and 2:09:06 at 360p (Japanese selected and Korean–Japanese dual); see operator_run_benchmarks_2026_11_29. Delivery at the exact 270-minute and 5 GB limits is not guaranteed.",
     "longer_duration_pricing_is_support_promise": false,
     "long_form_release_date": "2026-11-26",
     "video_generation_duration_guidance_seconds": 16200,
     "billing_credits_for_positive_input_duration_up_to_2_minutes": 1,
-    "limited_trial_mp4_max_file_size_mb": 400,
+    "limited_trial_mp4_max_file_size_mb": null,
     "free_preview_max_duration_seconds": 120,
     "embedded_caption_avoidance_max_duration_seconds": 120,
     "verified_original_voice_input_seconds": 2004.011,
-    "standard_mp4_max_file_size_mb": 400,
+    "standard_mp4_max_file_size_mb": 4000,
     "longform_latest_delivery_evidence": {
-      "date": "2026-11-28",
+      "date": "2026-12-07",
       "evidence_class": "OPERATOR_RUN_PRODUCTION_CHECK",
-      "input_duration_display": "2:09:06",
-      "source_resolution": "642x360",
-      "selected_language_ja": {
-        "accept_to_delivery_minutes_approx": 26,
-        "credits": 64,
-        "delivered": true
+      "input_duration_display": "4:29:30",
+      "source_size_bytes": 3899224746,
+      "same_source": true,
+      "original_voice": {
+        "delivered": true,
+        "credits": 55
       },
-      "dual_ko_ja": {
-        "accept_to_delivery_minutes_approx": 41,
-        "credits": 64,
-        "delivered": true
+      "selected_language": {
+        "delivered": true,
+        "credits": 55
       },
-      "scope": "Individual production cases at 360p; extended-length pilot, no general-user outcome or universal time/success guarantee. Full 270-minute and near-5GB delivery remain unverified."
+      "dual_en_ja": {
+        "delivered": true,
+        "credits": 55
+      },
+      "scope": "Individual operator-run near-limit production deliveries; not independent customer outcomes or an exact-limit guarantee."
     },
-    "extended_length_pilot_over_seconds": 2160,
+    "extended_length_pilot_over_seconds": null,
     "completed_output_max_file_size_bytes": 5000000000,
-    "standard_mp4_input_max_file_size_bytes": 400000000,
+    "standard_mp4_input_max_file_size_bytes": 4000000000,
     "full_270_minute_and_near_5gb_delivery_verified": false,
     "longform_2026_11_26_historical_evidence": {
       "date": "2026-11-26",
@@ -651,7 +665,7 @@
         "credits_consumed": 0
       }
     },
-    "billing_credits_at_270_minutes": 134,
+    "billing_credits_at_270_minutes": 55,
     "longform_2026_11_28_59m51_evidence": {
       "date": "2026-11-28",
       "evidence_class": "OPERATOR_RUN_PRODUCTION_CHECK",
@@ -776,7 +790,7 @@
         "independent_third_party_review": false,
         "aggregate_success_rate_published": false
       },
-      "scope": "Individual operator-run production examples, not independent reviews, general-user outcomes, aggregate success rates or time guarantees. Same-input mode examples may have different caption counts, language combinations and queue conditions; cross-input resolution and speech complexity vary. Only successful deliveries have elapsed times; the older 8:57 Dual failure was followed by successful same-source retests in both modes on 2026-11-29. Previous 7:32 same-source attempts failed; both subsequent modes delivered after correction. Historical 33:24, 59:51 and 2:09:06 deliveries are not all retests on the latest implementation."
+      "scope": "Historical as of 2026-11-29; the boundary values and Credit charges describe that date, not current acceptance or pricing. Individual operator-run production examples, not independent reviews, general-user outcomes, aggregate success rates or time guarantees. Same-input mode examples may have different caption counts, language combinations and queue conditions; cross-input resolution and speech complexity vary. Only successful deliveries have elapsed times; the older 8:57 Dual failure was followed by successful same-source retests in both modes on 2026-11-29. Previous 7:32 same-source attempts failed; both subsequent modes delivered after correction. Historical 33:24, 59:51 and 2:09:06 deliveries are not all retests on the latest implementation."
     },
     "short_original_voice_and_studio_evidence_2026_11_29": {
       "url": "https://frameprime.app/features/guide/#original-voice-90s-performance-20261129",
@@ -794,7 +808,27 @@
       "render_stage_after_seconds": 40.748,
       "render_comparison_scope": "Earlier timing includes audio alignment, revised output contains caption edits; inherited simple trim. No comparison of new creation versus revision total times.",
       "scope": "Individual measured cases; no independent customer outcomes, aggregate metrics or guarantees."
-    }
+    },
+    "retired_compatibility_keys_note": "The limited_trial_mp4_max_file_size_mb and extended_length_pilot_over_seconds keys are retained as null for compatibility; the historical pilot ended on 2026-12-07. Current standard MP4 limit is 4 GB and 270 minutes.",
+    "longform_public_scope_date": "2026-12-07",
+    "longform_2026_11_28_2h09m06s_historical_evidence": {
+      "date": "2026-11-28",
+      "evidence_class": "OPERATOR_RUN_PRODUCTION_CHECK",
+      "input_duration_display": "2:09:06",
+      "source_resolution": "642x360",
+      "selected_language_ja": {
+        "accept_to_delivery_minutes_approx": 26,
+        "credits": 64,
+        "delivered": true
+      },
+      "dual_ko_ja": {
+        "accept_to_delivery_minutes_approx": 41,
+        "credits": 64,
+        "delivered": true
+      },
+      "scope": "Historical 2026-11-28 operator-run cases at 360p under the then-current scope; no general-user outcome or universal time/success guarantee."
+    },
+    "current_service_conditions": "Subject to source and processing conditions, workload and translation availability. The configured 4 GB / 270-minute input and 5 GB output limits are not guaranteed for every source."
   },
   "supplemental_semantic_analysis": {
     "name": "Optional Gemini-based content analysis",
@@ -864,7 +898,7 @@
       "detailed manual editing such as free-form cuts, music and effects",
       "automatic posting to social platforms",
       "direct URL import from YouTube, TikTok or Instagram",
-      "sources longer than 270 minutes or larger than 400 MB",
+      "sources longer than 270 minutes or larger than 4 GB",
       "detailed editing on a phone only (Studio is PC-only)",
       "footage the user has no right to use"
     ],
@@ -874,10 +908,10 @@
     "track_record": "docs/track-record.md"
   },
   "current_os_features": {
-    "checked_date": "2026-11-28",
+    "checked_date": "2026-12-07",
     "product_version": "v0.1.0",
     "max_standard_mp4_input_duration_seconds": 16200,
-    "input_size_limit_bytes": 400000000,
+    "input_size_limit_bytes": 4000000000,
     "completed_output_size_limit_bytes": 5000000000,
     "size_limits_are_configuration_not_delivery_guarantee": true,
     "library_limits": {
@@ -901,7 +935,7 @@
     "editing_media_access_renewal": "DEPLOYED_ISOLATED_TESTED_LIVE_ELAPSED_TEST_OPEN",
     "dark_mode_pricing_legal_ui": "DEPLOYED_OWNER_VISUAL_ACCEPTANCE",
     "differential_revision": "DEPLOYED_59M51S_EN_JA_OPERATOR_PRODUCTION_VERIFIED",
-    "scope": "The configured completed-output/revision storage limit is 5 GB per file, distinct from the 400 MB input limit. Actual deliveries near 5 GB and at the full 270-minute limit are not yet verified. These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates. Operator-run production examples include 2:09:06 at 360p for selected Japanese and Korean–Japanese dual captions, and 7:32 at 1080p for both modes after timing improvements. See current_usage_guidance for the conditions and limits.",
+    "scope": "The configured completed-output/revision storage limit is 5 GB per file, distinct from the 4 GB standard MP4 input limit. Operator-run production tests delivered all three modes on the same 3.899 GB, 269-minute-30-second input. Delivery at the exact configured limits or for every source is not guaranteed. These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates. Operator-run production examples include 2:09:06 at 360p for selected Japanese and Korean–Japanese dual captions, and 7:32 at 1080p for both modes after timing improvements. See current_usage_guidance for the conditions and limits.",
     "home_navigation_2026_12_06": {
       "date": "2026-12-06",
       "status": "PUBLIC_UI_UPDATE",
