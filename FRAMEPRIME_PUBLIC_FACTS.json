@@ -9,7 +9,7 @@
   },
   "product_version": "v0.1.1",
   "summary": "FramePrime is an AI video creation OS: upload a video or enter a supported X video URL, select settings in a dedicated GUI, use supported editing and original-language, selected-language or dual captions, review the result and prepare social posting without writing complex prompts.",
-  "product_value": "A dedicated GUI connects video upload, supported video editing and subtitles, output review and social posting preparation, reducing the need to assemble complex prompts or multiple tools. Supported X video URL intake is available to authenticated users. Available observed X post results can inform later videos. Current caption modes are Original Voice, Selected Language Captions and Dual Captions; Japanese, English and Korean are the translation targets.",
+  "product_value": "A dedicated GUI connects video upload, supported video editing and subtitles, output review and social posting preparation, reducing the need to assemble complex prompts or multiple tools. Supported X video URL intake is available to authenticated users. Available observed X post results can inform later videos. Current caption modes are Original Voice, Translated Captions and Dual Captions; Japanese, English and Korean are the translation targets.",
   "existing_x_url_intake": {
     "status": "EXISTING_FEATURE",
     "scope": "supported X video URLs for sources the user owns or has permission to use",
@@ -54,7 +54,7 @@
   },
   "selected_language_translation": {
     "status": "AVAILABLE_JAPANESE_ENGLISH_KOREAN_TARGETS",
-    "scope": "Selected Language Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. Audio is retained; if the source language is outside the pair, both tracks are translated. The separate original-plus-translated free preview remains limited to 2 minutes and 0 Credits.",
+    "scope": "Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. Audio is retained; if the source language is outside the pair, both tracks are translated. The separate original-plus-translated free preview remains limited to 2 minutes and 0 Credits.",
     "release_version": "AVAILABLE_IN_CURRENT_V0_0_4_UI",
     "targets": [
       "ja",
@@ -102,9 +102,9 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-12-07",
+    "public_showcase_updated_date": "2026-12-10",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
-    "supplemental_gemini_semantic_analysis": "OFF",
+    "supplemental_gemini_semantic_analysis": "LIMITED_MONTHLY_SOURCE_OPENING_OPT_IN",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_4_GB",
     "x_url_intake": "AVAILABLE_AUTHENTICATED_USERS",
     "v003_reliability_improvements": {
@@ -357,19 +357,19 @@
     {
       "id": "structure_vs_semantics",
       "title": "Final-render structure is separate from semantic analysis",
-      "claim": "Final-render structural evidence is kept separate from optional semantic interpretation. The supplemental Gemini semantic-analysis path is currently OFF in production, checked 2026-11-23.",
-      "availability": "PRODUCTION_STRUCTURE_EVIDENCE_WITH_OPTIONAL_GEMINI_SEMANTIC_ANALYSIS_OFF"
+      "claim": "Final-render structural evidence is kept separate from optional semantic interpretation. The broader legacy Gemini analysis is not resumed; limited opted-in monthly source-opening evaluation is deployed.",
+      "availability": "PRODUCTION_STRUCTURE_EVIDENCE_AND_LIMITED_OPT_IN_MONTHLY_SOURCE_OPENING_EVALUATION"
     },
     {
       "id": "gemini_non_blocking",
       "title": "Optional analysis and video creation are separate",
-      "claim": "The optional Gemini-based content analysis is currently off and designed not to prevent video creation or delivery.",
-      "availability": "DESIGN_BOUNDARY_CURRENTLY_OFF"
+      "claim": "The limited opted-in monthly source-opening evaluation is designed not to prevent video creation or delivery.",
+      "availability": "DEPLOYED_LIMITED_OPT_IN_NON_BLOCKING"
     },
     {
       "id": "credit_creation_revision",
       "title": "Duration-based creation credits, zero-additional-credit revision",
-      "claim": "Standard-layout MP4 file inputs are accepted up to 270 minutes and 4 GB for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input; On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Under the billing contract, a positive input duration up to 2 minutes uses 1 Credit per successful new delivery. Over 32 through 36 minutes costs 16 Credits; billing does not guarantee acceptance or delivery. Existing 2026-11-21 production records show two delivered videos and 2 Credits settled in total. A limited 2026-11-22 check confirmed a JPY 3,000 one-time purchase, 30 purchased Credits and 4 referral Credits each. A separate 2026-11-23 first creation without purchase on an already registered account reached subtitled-video delivery/download and 1 Credit settlement from referral Credits. Signup-grant and purchased-Credit consumption were not tested. The continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified; separate purchase and video-delivery evidence remains valid. Normal system-terminal failure nets 0 Credits; supported post-delivery Revision Render has a 0-additional-Credit contract. On 2026-11-23, one authenticated subtitle correction on a PC was saved, re-rendered and downloaded with 0 additional Credits; this does not verify every editing control or device.",
+      "claim": "Standard-layout MP4 file inputs are accepted up to 270 minutes and 4 GB for Original Voice, Translated Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Translated Captions (Japanese) on the same 33:24 input; On 2026-11-28, operator-run production checks delivered Translated Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Under the billing contract, a positive input duration up to 2 minutes uses 1 Credit per successful new delivery. Over 32 through 36 minutes costs 16 Credits; billing does not guarantee acceptance or delivery. Existing 2026-11-21 production records show two delivered videos and 2 Credits settled in total. A limited 2026-11-22 check confirmed a JPY 3,000 one-time purchase, 30 purchased Credits and 4 referral Credits each. A separate 2026-11-23 first creation without purchase on an already registered account reached subtitled-video delivery/download and 1 Credit settlement from referral Credits. Signup-grant and purchased-Credit consumption were not tested. The continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified; separate purchase and video-delivery evidence remains valid. Normal system-terminal failure nets 0 Credits; supported post-delivery Revision Render has a 0-additional-Credit contract. On 2026-11-23, one authenticated subtitle correction on a PC was saved, re-rendered and downloaded with 0 additional Credits; this does not verify every editing control or device.",
       "availability": "PRODUCTION_CREDIT_CONTRACT_LIMITED_PURCHASE_CONFIRMED_FULL_SEQUENCE_UNVERIFIED"
     },
     {
@@ -400,7 +400,7 @@
     }
   ],
   "semantic_analysis_signals": [
-    "Optional content understanding (currently unavailable)"
+    "Optional monthly source-opening AI evaluation (limited opt-in)"
   ],
   "final_render_structure_evidence": [
     "3s Hook",
@@ -465,7 +465,7 @@
         "X exact-window KPI collection is a current production capability",
         "metric availability depends on provider/API/account permissions",
         "cross-platform adapter coverage is not complete",
-        "Supplemental Gemini semantic analysis is currently OFF",
+        "Limited monthly source-opening evaluation is deployed; broader legacy analysis is not resumed",
         "Personal learning requires sufficient matched videos and observed post results",
         "Illustrative demonstration-screen metrics are not customer outcomes or proof of performance uplift",
         "No published customer outcomes or aggregate Growth results yet",
@@ -523,7 +523,7 @@
     "social_post_text_regeneration_credits": 0,
     "hashtags_and_publishing_preparation_credits": 0,
     "social_text_billing_note": "SNS posting copy and hashtags are currently prepared as an optional part of supported video generation. Adding or omitting posting copy does not change the video generation Credit charge; the posting copy itself costs 0 additional Credits. Standalone new posting-text creation is not publicly offered. Legacy posting preparation history remains viewable. No promise of independently available free text regeneration.",
-    "new_generation": "Standard-layout MP4 file inputs are accepted up to 270 minutes and 4 GB for Original Voice, Selected Language Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Selected Language Captions (Japanese) on the same 33:24 input; On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Under the billing contract, a positive input source duration up to 2 minutes uses 1 Credit. For new reservations from 2026-12-06, billing rules define 2 Credits for over 2 through 8 minutes, then 2 additional Credits per started 4 minutes above 8 through 36 minutes; above 36 minutes, 16 Credits plus 1 Credit per started 6 minutes above 36 minutes; 270 minutes costs 55 Credits; billing does not guarantee acceptance or delivery. Individual video delivery and settlement have production evidence; the continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified. Historical Credit settlements remain unchanged; the near-limit three-mode tests on 2026-12-06/07 each settled 55 Credits.",
+    "new_generation": "Standard-layout MP4 file inputs are accepted up to 270 minutes and 4 GB for Original Voice, Translated Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Translated Captions (Japanese) on the same 33:24 input; On 2026-11-28, operator-run production checks delivered Translated Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Under the billing contract, a positive input source duration up to 2 minutes uses 1 Credit. For new reservations from 2026-12-06, billing rules define 2 Credits for over 2 through 8 minutes, then 2 additional Credits per started 4 minutes above 8 through 36 minutes; above 36 minutes, 16 Credits plus 1 Credit per started 6 minutes above 36 minutes; 270 minutes costs 55 Credits; billing does not guarantee acceptance or delivery. Individual video delivery and settlement have production evidence; the continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified. Historical Credit settlements remain unchanged; the near-limit three-mode tests on 2026-12-06/07 each settled 55 Credits.",
     "target_production_status": "INTEGER_CREDITS_APPLIED_SIGNUP_CHECKOUT_ENABLED_LIMITED_PURCHASE_REFERRAL_CONFIRMED_FULL_SEQUENCE_UNVERIFIED",
     "system_terminal_failure": "net 0 Credits under the normal Credit reservation release or compensation conditions; this is not a cash-refund promise",
     "supported_post_delivery_revision": "0 additional credits",
@@ -617,7 +617,7 @@
     "checked_date": "2026-12-07",
     "signup_bonus_credits": 10,
     "basis": "CURRENT_PUBLIC_UI_AND_OPERATOR_RUN_PRODUCTION_EVIDENCE",
-    "scope": "Standard-layout MP4 input up to 270 minutes and 4 GB, Original Voice, Selected Language Captions and Dual Captions. The configured completed-output/revision storage limit is 5 GB per file, distinct from the 4 GB standard MP4 input limit. Operator-run production tests delivered all three modes on the same 3.899 GB, 269-minute-30-second input. Delivery at the exact configured limits or for every source is not guaranteed. On 2026-11-28, operator-run production checks delivered Selected Language Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Subsequent individual production checks include 7:32 at 1080p and 2:09:06 at 360p (Japanese selected and Korean–Japanese dual); see operator_run_benchmarks_2026_11_29. Delivery at the exact 270-minute and 5 GB limits is not guaranteed.",
+    "scope": "Standard-layout MP4 input up to 270 minutes and 4 GB, Original Voice, Translated Captions and Dual Captions. The configured completed-output/revision storage limit is 5 GB per file, distinct from the 4 GB standard MP4 input limit. Operator-run production tests delivered all three modes on the same 3.899 GB, 269-minute-30-second input. Delivery at the exact configured limits or for every source is not guaranteed. On 2026-11-28, operator-run production checks delivered Translated Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Subsequent individual production checks include 7:32 at 1080p and 2:09:06 at 360p (Japanese selected and Korean–Japanese dual); see operator_run_benchmarks_2026_11_29. Delivery at the exact 270-minute and 5 GB limits is not guaranteed.",
     "longer_duration_pricing_is_support_promise": false,
     "long_form_release_date": "2026-11-26",
     "video_generation_duration_guidance_seconds": 16200,
@@ -838,15 +838,23 @@
     "current_service_conditions": "Subject to source and processing conditions, workload and translation availability. The configured 4 GB / 270-minute input and 5 GB output limits are not guaranteed for every source."
   },
   "supplemental_semantic_analysis": {
-    "name": "Optional Gemini-based content analysis",
-    "production_status": "OFF",
-    "checked_date": "2026-11-23",
-    "evidence": "PRODUCTION_CONFIGURATION_READBACK",
-    "live_analysis_call_executed_for_this_check": false,
-    "boundary": "Optional supplemental content analysis; separate from subtitle authoring and video generation. Its OFF state does not imply those paths are OFF.",
-    "design": "Designed to remain separate from video creation and delivery."
+    "name": "Optional monthly source-opening AI video evaluation",
+    "production_status": "DEPLOYED_LIMITED_OPT_IN",
+    "checked_date": "2026-12-10",
+    "boundary": "After successful delivery; first three seconds of source video; separate consent; no authoring authority; non-blocking; legacy broader analysis not resumed.",
+    "legacy_status": "OFF_BEFORE_LIMITED_RELAUNCH",
+    "legacy_evidence": {
+      "name": "Optional Gemini-based content analysis",
+      "production_status": "OFF",
+      "checked_date": "2026-11-23",
+      "evidence": "PRODUCTION_CONFIGURATION_READBACK",
+      "live_analysis_call_executed_for_this_check": false,
+      "boundary": "Optional supplemental content analysis; separate from subtitle authoring and video generation. Its OFF state does not imply those paths are OFF.",
+      "design": "Designed to remain separate from video creation and delivery."
+    },
+    "eligible_customer_end_to_end_verified": false
   },
-  "semantic_analysis_signals_availability": "DESIGN_SCOPE_CURRENTLY_OFF",
+  "semantic_analysis_signals_availability": "LEGACY_BROADER_DESIGN_SCOPE_NOT_RESUMED",
   "public_creation_guide": {
     "url": "https://frameprime.app/features/guide/",
     "example": {
@@ -964,6 +972,25 @@
       "recovery_evidence": "INDUCED_ISOLATED_RECOVERY_TO_DELIVERY_CONFIRMED",
       "natural_production_failure_recovery": "NOT_YET_VERIFIED",
       "guarantee": false
+    },
+    "monthly_ai_video_evaluation": {
+      "date": "2026-12-10",
+      "status": "DEPLOYED_LIMITED_OPT_IN",
+      "monthly_plan_amounts_jpy": [
+        2900,
+        5800,
+        9800,
+        19800
+      ],
+      "requires_active_paid_period": true,
+      "requires_separate_consent_and_opt_in": true,
+      "source_opening_seconds": 3,
+      "after_successful_delivery": true,
+      "additional_credits": 0,
+      "nonblocking": true,
+      "eligible_customer_end_to_end_verified": false,
+      "social_media_outcome_guarantee": false,
+      "data_notice": "https://frameprime.app/legal/fp-hook-ai-notice-v1"
     }
   },
   "account_closure": {

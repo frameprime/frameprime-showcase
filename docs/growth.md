@@ -5,7 +5,7 @@ Growthは、FramePrimeで**結果から学び、次の動画を良くする**た
 ## 現在の到達点（2026-11-27）
 
 - **提供中：** 投稿の記録・取得できた数値の確認・次に変える点の整理。数値の自動取得はXの一部（対応する期間）に限られます。
-- **停止中：** Geminiによる補助的な映像内容分析。
+- **月額AI動画評価：** 月額2,900円以上の現行プランの有効な契約者は、初回に個別通知へ同意して自動評価をONにすると、納品された作品の元動画冒頭3秒のAI評価・改善提案を追加Credit消費なしで利用できます。通常の字幕制作・翻訳とは独立した機能です。既存980円月額・買い切り・単発β体験は対象外です。 対象月額契約者による初回同意・制作・自動評価・結果受領までの一連の実利用は未確認です。AI評価による再生数や投稿成果の改善は保証されません。 https://frameprime.app/legal/fp-hook-ai-notice-v1
 - **開発中：** 利用者が修正した内容や投稿結果を学び次の制作へ反映する仕組み。FramePrimeが目指す中心の考え方ですが現在の機能としては案内しません。提供時期は未定です。
 - **実績：** 公開できる利用者の改善事例・集計値はまだありません。[実績・検証結果](track-record.md)
 
@@ -17,7 +17,7 @@ Current public status:
 - **Growth Auto Reflection / X exact-window collection: Production capability**
 - **Overall Growth maturity: ACTIVE_EXPANSION**
 
-This means the core learning surface exists, but available evidence and broader provider coverage are limited. **Gemini supplemental semantic analysis is currently OFF (checked 2026-11-23).** A production surface does not mean every user has enough matched videos and observed results for personal learning. Demonstration screens with illustrative numbers are not customer outcomes or proof of performance uplift.
+This means the core learning surface exists, but available evidence and broader provider coverage are limited. Since December 10, 2026, eligible subscribers to the current monthly plans starting at JPY 2,900 may opt in to AI evaluation and improvement suggestions for the first three seconds of the source video after successful delivery, at no additional Credit charge. Separate consent for Google Gemini processing is required. Caption creation and translation remain independent. Legacy JPY 980/month, one-time purchases and the one-time beta trial are excluded. Eligible-customer end-to-end use is not yet verified; evaluation does not guarantee social media outcomes. A production surface does not mean every user has enough matched videos and observed results for personal learning. Demonstration screens with illustrative numbers are not customer outcomes or proof of performance uplift.
 
 Metric availability depends on the social platform, API scope, account type, permissions, and FramePrime's implemented adapter coverage. A metric or provider that is not available is not fabricated.
 

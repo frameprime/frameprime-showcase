@@ -4,7 +4,7 @@ FramePrime separates **video creation authority**, **final-render structure evid
 
 That separation is intentional: useful analysis should not become a new failure dependency for video generation.
 
-**Current status, checked 2026-11-23: optional Gemini-based content analysis is OFF in production.** The semantic-analysis sections below describe its design, not an active analysis service. This optional analysis is separate from subtitle authoring and video generation, which have historical production delivery evidence and a separate first-creation-without-purchase confirmation on 2026-11-23. No live Gemini analysis call was executed for this status check.
+**Current status (2026-12-10): limited monthly AI video evaluation.** Since December 10, 2026, eligible subscribers to the current monthly plans starting at JPY 2,900 may opt in to AI evaluation and improvement suggestions for the first three seconds of the source video after successful delivery, at no additional Credit charge. Separate consent for Google Gemini processing is required. Caption creation and translation remain independent. Legacy JPY 980/month, one-time purchases and the one-time beta trial are excluded. Eligible-customer end-to-end use is not yet verified; evaluation does not guarantee social media outcomes. https://frameprime.app/legal/fp-hook-ai-notice-v1 The broader legacy semantic-analysis design is not resumed.
 
 ## Layer 1 — Final-render structure evidence
 
@@ -18,11 +18,11 @@ FramePrime can describe observable structure in the delivered video, including:
 
 The opening can be reviewed using the delivered video.
 
-## Optional semantic analysis — currently unavailable
+## Optional monthly AI evaluation — source opening
 
-The optional Gemini-based content-analysis feature is currently off. Its design separates content interpretation from video creation so that optional analysis does not prevent delivery. It is not a current source of new semantic-analysis results.
+The opt-in monthly feature evaluates the first three seconds of the source video after successful delivery and provides advisory improvements. It is independent of creation and delivery; broader legacy analysis is not resumed.
 
-If a future version enables and verifies the feature, it may support content understanding. It would not guarantee views, followers or engagement.
+Evaluation does not guarantee views, followers or engagement; eligible customer end-to-end use has not yet been verified.
 
 ## Growth relationship
 
@@ -30,7 +30,7 @@ Growth combines:
 
 1. available post-performance KPI evidence,
 2. final-render structure evidence,
-3. semantic/content analysis only when available; the Gemini path is currently OFF,
+3. semantic/content analysis only when available; the opt-in monthly source-opening evaluation is available in a limited scope,
 4. the user's own historical baseline.
 
 The system keeps these evidence types distinct instead of collapsing them into a single unexplained “AI score.”
@@ -43,4 +43,4 @@ It would be inaccurate to summarize FramePrime as:
 
 A more accurate description is:
 
-> FramePrime separates final-render opening/structure evidence from optional semantic analysis. The Gemini analysis path is currently OFF; its non-blocking design does not imply current execution.
+> FramePrime separates final-render opening/structure evidence from optional semantic analysis. The opt-in monthly feature evaluates the source opening three seconds without controlling delivery. Broader legacy analysis is not resumed.
