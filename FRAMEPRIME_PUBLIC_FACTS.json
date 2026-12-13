@@ -102,7 +102,7 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-12-10",
+    "public_showcase_updated_date": "2026-12-13",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "LIMITED_MONTHLY_SOURCE_OPENING_OPT_IN",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_4_GB",
@@ -645,7 +645,8 @@
         "delivered": true,
         "credits": 55
       },
-      "scope": "Individual operator-run near-limit production deliveries; not independent customer outcomes or an exact-limit guarantee."
+      "scope": "Individual operator-run near-limit production deliveries; not independent customer outcomes or an exact-limit guarantee.",
+      "source_condition": "Repeated and concatenated spoken material; not an independent conversation for the full duration."
     },
     "extended_length_pilot_over_seconds": null,
     "completed_output_max_file_size_bytes": 5000000000,
@@ -991,6 +992,57 @@
       "eligible_customer_end_to_end_verified": false,
       "social_media_outcome_guarantee": false,
       "data_notice": "https://frameprime.app/legal/fp-hook-ai-notice-v1"
+    },
+    "pricing_and_use_cases_2026_12_13": {
+      "date": "2026-12-13",
+      "status": "PUBLIC_UI_AVAILABLE",
+      "pricing_url": "https://frameprime.app/?fp_view=pricing",
+      "duration_minutes": [
+        2,
+        60,
+        120,
+        180,
+        270
+      ],
+      "required_credits": [
+        1,
+        20,
+        30,
+        40,
+        55
+      ],
+      "displays": [
+        "videos_covered_by_plan_grant",
+        "remaining_credits",
+        "shortage_credits"
+      ],
+      "prices_grants_and_billing_unchanged": true,
+      "use_case_pages": [
+        {
+          "label": "Gaming commentary, VTubers, live and long-form archives",
+          "label_ja": "ゲーム実況・VTuber・LIVE・長尺配信",
+          "url": "https://frameprime.app/features/long-video/"
+        },
+        {
+          "label": "Translation and bilingual captions",
+          "label_ja": "海外向け翻訳字幕",
+          "url": "https://frameprime.app/features/dual-subtitles/"
+        },
+        {
+          "label": "X videos, pre-edited clips and compilations",
+          "label_ja": "X動画・編集済み切り抜き・総集編",
+          "url": "https://frameprime.app/features/x-video-subtitles/"
+        },
+        {
+          "label": "Creation guide and actual samples",
+          "label_ja": "制作ガイド・実完成動画",
+          "url": "https://frameprime.app/features/guide/"
+        }
+      ],
+      "summary": "Since December 13, 2026, the pricing page lets users choose 2, 60, 120, 180 or 270 minutes (1, 20, 30, 40 or 55 Credits respectively) and see the number of videos a plan grant can cover, remaining Credits and any shortage. Prices, grants and the billing formula are unchanged. The use-case pages link to actual examples, creation, eligible free translation Preview (up to two minutes, 0 Credits) and pricing. Use rights-cleared, pre-edited clips; automatic clipping and direct imports from other social platforms are not offered.",
+      "summary_ja": "2026年12月13日より、料金ページで2分・60分・120分・180分・270分の動画を選び、各プランの付与Creditsで生成可能な本数、残りCredits、不足Creditsを確認できます（必要数は順に1/20/30/40/55 Credits）。価格・付与数・消費式の変更ではありません。用途別ページから実作例、制作開始、対応する2分以内の無料Preview（0 Credits）、料金へ進めます。切り抜きは利用権限のある編集済み素材を使用し、自動切り抜き・他SNS直接URL取り込みを提供するものではありません。",
+      "near_limit_evidence_condition": "Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 Credits each) used the same test source made by repeating and concatenating spoken material. It was an individual operator-run test, not 269 minutes of independent conversation, a customer outcome, or a guarantee of exact-limit delivery, speed or quality.",
+      "near_limit_evidence_condition_ja": "長尺実績の条件：3.899GB・269分30秒の3モード納品（各55 Credits）は実発話を反復連結した同一検証素材による運営の個別試験です。独立した269分の会話、顧客実績、上限ちょうどの成功や速度・品質の保証ではありません。"
     }
   },
   "account_closure": {
