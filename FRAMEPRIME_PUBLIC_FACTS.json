@@ -54,7 +54,7 @@
   },
   "selected_language_translation": {
     "status": "AVAILABLE_JAPANESE_ENGLISH_KOREAN_TARGETS",
-    "scope": "Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. Audio is retained; if the source language is outside the pair, both tracks are translated. The separate original-plus-translated free preview remains limited to 2 minutes and 0 Credits.",
+    "scope": "Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. Audio is retained; if the source language is outside the pair, both tracks are translated. The free preview shows the original and translated captions together. It accepts videos up to 2 minutes and 400 MB and costs 0 Credits.",
     "release_version": "AVAILABLE_IN_CURRENT_V0_0_4_UI",
     "targets": [
       "ja",
@@ -81,6 +81,7 @@
     ],
     "source_audio_retained": true,
     "free_preview_max_duration_seconds": 120,
+    "free_preview_max_file_size_bytes": 400000000,
     "free_preview_credits": 0,
     "paid_dual_colors": {
       "upper": "yellow",
@@ -624,6 +625,7 @@
     "billing_credits_for_positive_input_duration_up_to_2_minutes": 1,
     "limited_trial_mp4_max_file_size_mb": null,
     "free_preview_max_duration_seconds": 120,
+    "free_preview_max_file_size_bytes": 400000000,
     "embedded_caption_avoidance_max_duration_seconds": 120,
     "verified_original_voice_input_seconds": 2004.011,
     "standard_mp4_max_file_size_mb": 4000,

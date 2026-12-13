@@ -51,7 +51,7 @@ On December 6, 2026, the official Home page was redesigned around the video crea
 
 ## Current OS facts — 2026-12-07 (official product version v0.1.1)
 
-Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. The upper track is yellow and the lower track is white by default. Audio is retained; if the source language is outside the pair, both tracks are translated. The separate original-plus-translated free preview remains limited to 2 minutes and 0 Credits.
+Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. The upper track is yellow and the lower track is white by default. Audio is retained; if the source language is outside the pair, both tracks are translated. The free preview shows the original and translated captions together. It accepts videos up to 2 minutes and 400 MB and costs 0 Credits.
 
 The configured completed-output/revision storage limit is 5 GB per file, distinct from the 4 GB standard MP4 input limit. Operator-run production tests delivered all three modes on the same 3.899 GB, 269-minute-30-second input. Delivery at the exact configured limits or for every source is not guaranteed.
 
