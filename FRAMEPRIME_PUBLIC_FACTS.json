@@ -103,7 +103,7 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-12-13",
+    "public_showcase_updated_date": "2026-12-14",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "LIMITED_MONTHLY_SOURCE_OPENING_OPT_IN",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_4_GB",
@@ -1088,5 +1088,25 @@
     "product_version": "v0.1.1",
     "official_html_url": "https://frameprime.app/public-canonical/",
     "official_text_url": "https://frameprime.app/public-canonical.txt"
+  },
+  "video_decoration": {
+    "deployed_date_jst": "2026-12-14",
+    "status": "PRODUCTION_DEPLOYED_AUTHENTICATED_ACCEPTANCE_PENDING",
+    "settings": [
+      "opening",
+      "ending",
+      "background_music",
+      "sound_effects",
+      "source_audio_volume",
+      "logo",
+      "caption_style",
+      "decoration_templates"
+    ],
+    "isolated_acceptance": "creation_supported_revision_delivery_credit_settlement_verified",
+    "authenticated_production_acceptance": "PENDING",
+    "product_version_unchanged": true,
+    "pricing_and_credit_rules_unchanged": true,
+    "scope_ja": "2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での動画生成・修正・納品・Credit精算を確認しています。認証済みの通常利用経路による本番一体受入は未完了です。製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。",
+    "scope_en": "On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. Creation, supported revision, delivery and Credit settlement were verified in an isolated environment; authenticated end-to-end production acceptance remains pending. Product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit are unchanged. This is not a full timeline editor or a guarantee for every source."
   }
 }

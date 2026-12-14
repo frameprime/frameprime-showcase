@@ -1,5 +1,11 @@
 # FAQ
 
+## 2026-12-14｜動画演出設定 / Video decoration settings
+
+2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での動画生成・修正・納品・Credit精算を確認しています。認証済みの通常利用経路による本番一体受入は未完了です。製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。
+
+On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. Creation, supported revision, delivery and Credit settlement were verified in an isolated environment; authenticated end-to-end production acceptance remains pending. Product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit are unchanged. This is not a full timeline editor or a guarantee for every source.
+
 
 ## 2026-12-13｜料金計算・用途別制作 / Pricing and use cases
 
