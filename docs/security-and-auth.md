@@ -106,3 +106,13 @@ A more accurate description is:
 Do not disclose suspected vulnerabilities through a public Issue.
 
 See [SECURITY.md](../SECURITY.md) for the private reporting path.
+
+## First sign-in and self-service account closure
+
+初回のメール認証（OTP）が成功してログインした後、Home上の一画面で利用条件と外部AI処理を確認します。チェックは2個（利用規約・素材の利用条件への同意とプライバシーポリシーの確認は必須、通常動画制作・有料翻訳字幕制作・無料翻訳Previewの外部AI処理への同意は任意）で、詳細は5つのリンクから確認できます。認証前には表示せず、同意済みであれば制作・無料Previewの開始時に再同意ポップアップは表示しません。AI処理に同意しない場合は該当機能を利用できません。退会手続きや月額AI動画評価の個別同意は別管理です。
+
+After the first successful email verification (OTP) and sign-in, a single consent dialog on Home presents two checkboxes: required acceptance of the terms and source-material conditions and acknowledgment of the privacy policy; and optional consent to external AI processing for standard video creation, paid translated-caption creation and free translation Preview. Five links provide the detailed notices. No consent dialog appears before authentication or repeats when starting creation or free Preview after consent. Declining AI processing leaves the relevant features unavailable. Account closure and separate consent for monthly AI video evaluation remain separate.
+
+退会理由は任意で、「その他」には最大500文字の任意自由記述欄があります。退会確定直後には受付画面へ移動し、受付と実際の削除完了を区別します。確認リンクを保存すれば、ブラウザを閉じても後からログインなしで進捗を確認できます。画面上の三段階（退会受付、アカウント・データ削除、退会完了）は実際の処理状況を示し、表示中は15秒ごとに確認し、手動確認時には応答と最終確認時刻を表示します。完了メールは送信しません。実削除完了時に未使用Creditは失効し、発行・利用・失効の台帳は必要な記録として保持されます。
+
+Giving a closure reason is optional; Other provides an optional free-text field of up to 500 characters. Confirmation opens a receipt/status page immediately, distinguishing receipt from actual deletion completion. Save the confidential status link to check progress later without signing in, even after closing the browser. The page shows three actual stages (request received, account and data deletion, closure complete), checks every 15 seconds while open, and displays feedback and the last check time for manual refresh. No completion email is sent. Unused Credits expire when deletion actually completes; issuance, usage and expiry records are retained as required.

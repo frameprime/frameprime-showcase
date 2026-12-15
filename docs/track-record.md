@@ -2,7 +2,11 @@
 
 2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料翻訳Previewも同日、運営者による通常認証の本番実利用で、MP4直接アップロード（18.333秒、英語字幕）と対応するX動画URL（11.072秒、日本語字幕）の両方について、翻訳字幕表示・動画再生・各0 Creditsを確認しました。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
 
+初回のメール認証（OTP）が成功してログインした後、Home上の一画面で利用条件と外部AI処理を確認します。チェックは2個（利用規約・素材の利用条件への同意とプライバシーポリシーの確認は必須、通常動画制作・有料翻訳字幕制作・無料翻訳Previewの外部AI処理への同意は任意）で、詳細は5つのリンクから確認できます。認証前には表示せず、同意済みであれば制作・無料Previewの開始時に再同意ポップアップは表示しません。AI処理に同意しない場合は該当機能を利用できません。退会手続きや月額AI動画評価の個別同意は別管理です。
+
 On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. On the same day, an operator-run short MP4 test through the regular authenticated flow confirmed current terms and purpose-specific consent, English Translated Captions creation, delivery, playback, download and settlement of 1 Credit. The preceding failed attempt consumed 0 Credits; the post-copy review returned a needs-review status. On the same day, separate operator-run tests through the regular authenticated production flow confirmed translation caption display, video playback and 0 Credits each for free translation Preview via direct MP4 upload (18.333-second input, English captions) and a supported X video URL (11.072-second input, Japanese captions). These individual operator tests do not establish acceptance under all conditions or general-user outcomes. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.
+
+After the first successful email verification (OTP) and sign-in, a single consent dialog on Home presents two checkboxes: required acceptance of the terms and source-material conditions and acknowledgment of the privacy policy; and optional consent to external AI processing for standard video creation, paid translated-caption creation and free translation Preview. Five links provide the detailed notices. No consent dialog appears before authentication or repeats when starting creation or free Preview after consent. Declining AI processing leaves the relevant features unavailable. Account closure and separate consent for monthly AI video evaluation remain separate.
 
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
@@ -144,6 +148,10 @@ FramePrimeで**実際に確認できたこと**を日付・件数・条件つき
 
 2026年11月30日、運営管理下の検証用アカウントを対象に、本番環境で認証アカウント・セッション・制作データ・保存ファイルの削除と、対象外アカウントの保持を確認しました。一般利用者本人による退会申請から削除までの通し実績や、外部事業者・バックアップを含む完全消去の実証ではありません。
 
+2026年12月15日には運営者が専用テスト口座で通常の本人認証・登録特典10C・セルフサービス退会から自然な削除完了までを本番確認し、認証口座とセッションの消去、未使用10Cの失効と台帳保持を読戻しました。初回Home同意・退会受付・確認画面の更新表示も、別の運営者テストで確認済みです。これらは個別の運営者試験であり、第三者顧客全体の実績や外部事業者・バックアップを含む完全消去の実証ではありません。
+
+On December 15, 2026, an operator-run production test through regular authentication and self-service closure confirmed the signup grant of 10 Credits, actual timed deletion completion, removal of the authentication account and sessions, expiration of all 10 unused Credits and retention of the Credit ledger. A separate operator test confirmed the initial Home consent, closure receipt and status refresh UI. These individual tests are not third-party customer outcomes or proof of erasure across external providers and backups.
+
 必要な金融・法務記録等は保全しています。退会申請の手順と利用条件は[FAQ](faq.md)および[公式制作ガイド](https://frameprime.app/features/guide/)を参照してください。
 
 ## 4. 一般の利用者による利用
@@ -169,7 +177,7 @@ FramePrimeで**実際に確認できたこと**を日付・件数・条件つき
 | 動画の長さ別の処理時間（複数本での集計） | 個別計測は上記。代表性のある平均・分布・成功率の統計は未集計 |
 | 投稿後の記録・振り返り（Growth）による改善事例 | 公開できる実績なし |
 | 一般の利用者の事例・レビュー | なし |
-| 一般利用者本人の退会申請から実削除までの本番通し検証 | 未確認（運営管理下の検証用口座の管理者削除は本番確認済み） |
+| 一般利用者本人の退会申請から実削除までの本番通し検証 | 第三者顧客は未確認（運営者の通常認証・セルフサービス退会・実消去・10C失効は個別本番確認済み） |
 
 ## 更新履歴
 

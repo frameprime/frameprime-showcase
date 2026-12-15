@@ -110,11 +110,25 @@ Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 
 
 公開できる利用者の改善実績はまだありません。再生数などの成果を保証する機能ではありません。確認できた実績と未確認の項目は[実績・検証結果](track-record.md)にまとめています。
 
+### 初回ログイン時の確認
+
+初回のメール認証（OTP）が成功してログインした後、Home上の一画面で利用条件と外部AI処理を確認します。チェックは2個（利用規約・素材の利用条件への同意とプライバシーポリシーの確認は必須、通常動画制作・有料翻訳字幕制作・無料翻訳Previewの外部AI処理への同意は任意）で、詳細は5つのリンクから確認できます。認証前には表示せず、同意済みであれば制作・無料Previewの開始時に再同意ポップアップは表示しません。AI処理に同意しない場合は該当機能を利用できません。退会手続きや月額AI動画評価の個別同意は別管理です。
+
+After the first successful email verification (OTP) and sign-in, a single consent dialog on Home presents two checkboxes: required acceptance of the terms and source-material conditions and acknowledgment of the privacy policy; and optional consent to external AI processing for standard video creation, paid translated-caption creation and free translation Preview. Five links provide the detailed notices. No consent dialog appears before authentication or repeats when starting creation or free Preview after consent. Declining AI processing leaves the relevant features unavailable. Account closure and separate consent for monthly AI video evaluation remain separate.
+
 ### 11. 退会時・データ削除の確認
 
 退会前に必要な動画を保存してください。月額契約中の方は、先に月額プランを解約してください。解約だけでアカウントが削除されることはありません。ログイン後、マイページの「サポート」で注意事項と残Creditを確認し、消去に同意して「アカウントを削除する」を押すと消去処理が始まります。退会理由の回答は任意です。ログイン時のメール認証は従来どおりで、退会専用の追加認証コードは不要です。消去完了まで時間がかかる場合があります。退会後は残Creditを利用できず、自己都合退会時の未使用Creditは原則返金されません。必要な金融・法務記録の保全、外部サービス・バックアップの取り扱いは別条件です。詳細は[公式制作ガイドの退会案内](https://frameprime.app/features/guide/)と利用規約等をご確認ください。
 
+退会理由は任意で、「その他」には最大500文字の任意自由記述欄があります。退会確定直後には受付画面へ移動し、受付と実際の削除完了を区別します。確認リンクを保存すれば、ブラウザを閉じても後からログインなしで進捗を確認できます。画面上の三段階（退会受付、アカウント・データ削除、退会完了）は実際の処理状況を示し、表示中は15秒ごとに確認し、手動確認時には応答と最終確認時刻を表示します。完了メールは送信しません。実削除完了時に未使用Creditは失効し、発行・利用・失効の台帳は必要な記録として保持されます。
+
+Giving a closure reason is optional; Other provides an optional free-text field of up to 500 characters. Confirmation opens a receipt/status page immediately, distinguishing receipt from actual deletion completion. Save the confidential status link to check progress later without signing in, even after closing the browser. The page shows three actual stages (request received, account and data deletion, closure complete), checks every 15 seconds while open, and displays feedback and the last check time for manual refresh. No completion email is sent. Unused Credits expire when deletion actually completes; issuance, usage and expiry records are retained as required.
+
 2026年11月30日、運営管理下の検証用アカウントを対象に、本番環境で認証アカウント・セッション・制作データ・保存ファイルの削除と、対象外アカウントの保持を確認しました。一般利用者本人による退会申請から削除までの通し実績や、外部事業者・バックアップを含む完全消去の実証ではありません。
+
+2026年12月15日には運営者が専用テスト口座で通常の本人認証・登録特典10C・セルフサービス退会から自然な削除完了までを本番確認し、認証口座とセッションの消去、未使用10Cの失効と台帳保持を読戻しました。初回Home同意・退会受付・確認画面の更新表示も、別の運営者テストで確認済みです。これらは個別の運営者試験であり、第三者顧客全体の実績や外部事業者・バックアップを含む完全消去の実証ではありません。
+
+On December 15, 2026, an operator-run production test through regular authentication and self-service closure confirmed the signup grant of 10 Credits, actual timed deletion completion, removal of the authentication account and sessions, expiration of all 10 unused Credits and retention of the Credit ledger. A separate operator test confirmed the initial Home consent, closure receipt and status refresh UI. These individual tests are not third-party customer outcomes or proof of erasure across external providers and backups.
 
 ## Xで見つけた動画をURLから取り込めますか？
 

@@ -82,7 +82,10 @@
     "source_audio_retained": true,
     "free_preview_max_duration_seconds": 120,
     "free_preview_max_file_size_bytes": 400000000,
-    "free_preview_inputs": ["DIRECT_MP4_UPLOAD", "ELIGIBLE_SUPPORTED_X_VIDEO_URL"],
+    "free_preview_inputs": [
+      "DIRECT_MP4_UPLOAD",
+      "ELIGIBLE_SUPPORTED_X_VIDEO_URL"
+    ],
     "free_preview_authenticated_daily_limit": 1,
     "free_preview_credits": 0,
     "paid_dual_colors": {
@@ -630,7 +633,7 @@
     "standalone_post_text_creation": "NOT_PUBLICLY_OFFERED_PENDING_QUALITY_REDESIGN",
     "legacy_post_history": "READABLE_AND_COPYABLE",
     "video_source_credit_not_waived": true,
-    "no_expiration_scope": "CURRENT_NEW_PLAN_CREDITS; legacy monthly 20-Credit grant expires at next billing-period start.",
+    "no_expiration_scope": "No time-based expiry for current new-plan Credits; unused Credits expire upon actual account deletion completion. Legacy monthly 20-Credit grant expires at next billing-period start.",
     "legacy_founder_monthly": {
       "credits_per_billing_period": 20,
       "expires_at": "NEXT_BILLING_PERIOD_START",
@@ -661,7 +664,10 @@
     "limited_trial_mp4_max_file_size_mb": null,
     "free_preview_max_duration_seconds": 120,
     "free_preview_max_file_size_bytes": 400000000,
-    "free_preview_inputs": ["DIRECT_MP4_UPLOAD", "ELIGIBLE_SUPPORTED_X_VIDEO_URL"],
+    "free_preview_inputs": [
+      "DIRECT_MP4_UPLOAD",
+      "ELIGIBLE_SUPPORTED_X_VIDEO_URL"
+    ],
     "free_preview_authenticated_daily_limit": 1,
     "embedded_caption_avoidance_max_duration_seconds": 120,
     "verified_original_voice_input_seconds": 2004.011,
@@ -1116,7 +1122,38 @@
       "customer_initiated_end_to_end_closure_verified": false,
       "external_provider_and_backup_erasure_verified": false
     },
-    "guide": "https://frameprime.app/features/guide/"
+    "guide": "https://frameprime.app/features/guide/",
+    "other_reason_free_text_optional": true,
+    "other_reason_free_text_max_characters": 500,
+    "receipt_status_page_immediate": true,
+    "status_link_save_and_reopen_without_auth": true,
+    "confidential_status_link": true,
+    "status_stages": [
+      "REQUEST_RECEIVED",
+      "ACCOUNT_AND_DATA_DELETION",
+      "CLOSURE_COMPLETE"
+    ],
+    "status_refresh_interval_seconds": 15,
+    "manual_refresh_feedback": true,
+    "last_checked_timestamp": true,
+    "completion_email": false,
+    "unused_credits_expire_on_actual_deletion_completion": true,
+    "credit_ledger_retained": true,
+    "operator_self_service_production_evidence": {
+      "date": "2026-12-15",
+      "scope": "Operator-controlled test account through regular authentication and self-service account closure",
+      "confirmed": [
+        "signup grant of 10 Credits",
+        "actual deletion completion",
+        "authentication account removal",
+        "session removal",
+        "10 unused Credits expired",
+        "Credit ledger retained"
+      ],
+      "third_party_customer_end_to_end_verified": false,
+      "external_provider_and_backup_erasure_verified": false
+    },
+    "operator_receipt_status_ui_verified_date": "2026-12-15"
   },
   "public_canonical": {
     "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
@@ -1145,5 +1182,20 @@
     "pricing_and_credit_rules_unchanged": true,
     "scope_ja": "2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。",
     "scope_en": "On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. At the time of that deployment, product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit were unchanged. This is not a full timeline editor or a guarantee for every source."
+  },
+  "onboarding": {
+    "status": "AVAILABLE",
+    "timing": "FIRST_SUCCESSFUL_EMAIL_OTP_SIGN_IN_ONLY",
+    "surface": "HOME_CONSENT_DIALOG",
+    "checkbox_count": 2,
+    "required_checkbox": "TERMS_SOURCE_MATERIAL_CONDITIONS_AND_PRIVACY_POLICY_ACKNOWLEDGMENT",
+    "optional_checkbox": "EXTERNAL_AI_PROCESSING_FOR_STANDARD_VIDEO_PAID_TRANSLATED_CAPTIONS_AND_FREE_TRANSLATION_PREVIEW",
+    "detail_link_count": 5,
+    "pre_authentication_dialog": false,
+    "repeated_consent_dialog_at_creation_or_preview_after_consent": false,
+    "declined_ai_processing": "RELEVANT_FEATURES_UNAVAILABLE",
+    "account_closure_is_separate": true,
+    "monthly_ai_video_evaluation_consent_is_separate": true,
+    "operator_ui_verified_date": "2026-12-15"
   }
 }
