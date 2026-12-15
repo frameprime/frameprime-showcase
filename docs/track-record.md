@@ -1,8 +1,8 @@
 # 実績・検証結果
 
-2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料PreviewのMP4直接アップロードは本番配備済みで、隔離環境で実際の翻訳字幕表示・再生と0 Creditsを確認しました。本番の独立Preview実利用による成功確認は継続中です。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
+2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料翻訳Previewも同日、運営者による通常認証の本番実利用で、MP4直接アップロード（18.333秒、英語字幕）と対応するX動画URL（11.072秒、日本語字幕）の両方について、翻訳字幕表示・動画再生・各0 Creditsを確認しました。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
 
-On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. On the same day, an operator-run short MP4 test through the regular authenticated flow confirmed current terms and purpose-specific consent, English Translated Captions creation, delivery, playback, download and settlement of 1 Credit. The preceding failed attempt consumed 0 Credits; the post-copy review returned a needs-review status. Direct MP4 upload for free translation Preview was deployed to production, and an isolated real translation, caption playback and 0-Credit test succeeded. Successful authenticated production use of the independent Preview remains to be verified. These individual operator tests do not establish acceptance under all conditions or general-user outcomes. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.
+On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. On the same day, an operator-run short MP4 test through the regular authenticated flow confirmed current terms and purpose-specific consent, English Translated Captions creation, delivery, playback, download and settlement of 1 Credit. The preceding failed attempt consumed 0 Credits; the post-copy review returned a needs-review status. On the same day, separate operator-run tests through the regular authenticated production flow confirmed translation caption display, video playback and 0 Credits each for free translation Preview via direct MP4 upload (18.333-second input, English captions) and a supported X video URL (11.072-second input, Japanese captions). These individual operator tests do not establish acceptance under all conditions or general-user outcomes. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.
 
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
@@ -177,7 +177,7 @@ FramePrimeで**実際に確認できたこと**を日付・件数・条件つき
 | --- | --- | --- |
 | 当時のOS記載更新（製品版不変） | 2026-11-28 | 最大270分受付・入力400MB・完成5GB、英日Dual実納品・差分Revision高速化の実証 |
 | v0.0.4 | 2026-11-26 | 当時の最大36分・400MBへの対応、長尺生成の高速化 |
-| v0.1.2 | 2026-12-15 | 本番配備、運営者の英語字幕生成・納品・単回1C受入、MP4無料Preview配備・隔離実翻訳/再生確認、本番独立Preview受入継続中 |
+| v0.1.2 | 2026-12-15 | 本番配備、運営者の英語字幕生成・納品・単回1C受入、MP4・対応X URL無料Previewの通常認証本番実翻訳・再生・各0C確認 |
 | v0.1.1 | 2026-12-07 | 4GB・270分正式提供、最大尺55 Credits、3モード上限近傍納品、安定化・Home刷新 |
 | v0.1.0 | 2026-11-30 | 多言語字幕、長尺試験受付、生成・修正・作品管理・顧客利用環境の強化 |
 | v0.0.3 | 2026-11-25 | 動画生成の安定性・字幕の品質検査・描画停止時の回復・異なるフレームレートへの対応 |
