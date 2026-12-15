@@ -1,8 +1,8 @@
 # Overview
 
-2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。本番配備と公開画面を確認済みですが、この版の認証済み実利用による生成・納品・Credit精算、Preview、投稿文確認の一体受入は継続中です。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
+2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料PreviewのMP4直接アップロードは本番配備済みで、隔離環境で実際の翻訳字幕表示・再生と0 Creditsを確認しました。本番の独立Preview実利用による成功確認は継続中です。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
 
-On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. Deployment and the public interface were verified; integrated authenticated creation, delivery, Credit settlement, Preview and post-copy review acceptance for this version is still pending. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.
+On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. On the same day, an operator-run short MP4 test through the regular authenticated flow confirmed current terms and purpose-specific consent, English Translated Captions creation, delivery, playback, download and settlement of 1 Credit. The preceding failed attempt consumed 0 Credits; the post-copy review returned a needs-review status. Direct MP4 upload for free translation Preview was deployed to production, and an isolated real translation, caption playback and 0-Credit test succeeded. Successful authenticated production use of the independent Preview remains to be verified. These individual operator tests do not establish acceptance under all conditions or general-user outcomes. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.
 
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
@@ -33,7 +33,7 @@ Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 
 
 完成動画・修正版の保存上限は1ファイル5GB（標準MP4入力4GB）。運営者の本番試験では3.899GB・269分30秒の同一素材で3モードの納品を確認済みです。上限値ちょうどの制作や全素材の成功は保証しません。
 
-選択言語字幕は日本語・English・韓国語に対応。有料2言語同時字幕は英語＋韓国語、英語＋日本語（既定）、韓国語＋日本語の3組（上段＋下段）です。上段は黄色、下段は白色の標準表示で、原音は維持されます。選択した組に原語が含まれない場合は両方を翻訳します。原語と翻訳を一緒に確認できる無料プレビューは、2分以内・400MB以下の動画が対象です。消費は0 Creditsです。
+選択言語字幕は日本語・English・韓国語に対応。有料2言語同時字幕は英語＋韓国語、英語＋日本語（既定）、韓国語＋日本語の3組（上段＋下段）です。上段は黄色、下段は白色の標準表示で、原音は維持されます。選択した組に原語が含まれない場合は両方を翻訳します。原語と翻訳を一緒に確認できる無料Previewは、2分以内・400MB以下のMP4直接アップロードまたは対応するX動画URLが対象です。認証済み利用者は1日1回、0 Creditsで利用できます。素材や取得条件により利用できない場合があります。
 
 2026年11月28日には同一59分51秒・720p素材で選択言語字幕（日本語）と英日2言語同時字幕の本番納品および各28 Creditsの精算を確認しました。各883字幕。
 

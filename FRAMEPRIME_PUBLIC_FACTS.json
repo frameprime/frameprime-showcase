@@ -54,7 +54,7 @@
   },
   "selected_language_translation": {
     "status": "AVAILABLE_JAPANESE_ENGLISH_KOREAN_TARGETS",
-    "scope": "Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. Audio is retained; if the source language is outside the pair, both tracks are translated. The free preview shows the original and translated captions together. It accepts videos up to 2 minutes and 400 MB and costs 0 Credits.",
+    "scope": "Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. Audio is retained; if the source language is outside the pair, both tracks are translated. The free Preview shows original and translated captions together. It supports direct MP4 upload or an eligible supported X video URL, up to 2 minutes and 400 MB, once per day for authenticated users, at 0 Credits, subject to source and retrieval conditions.",
     "release_version": "AVAILABLE_IN_CURRENT_V0_0_4_UI",
     "targets": [
       "ja",
@@ -82,6 +82,8 @@
     "source_audio_retained": true,
     "free_preview_max_duration_seconds": 120,
     "free_preview_max_file_size_bytes": 400000000,
+    "free_preview_inputs": ["DIRECT_MP4_UPLOAD", "ELIGIBLE_SUPPORTED_X_VIDEO_URL"],
+    "free_preview_authenticated_daily_limit": 1,
     "free_preview_credits": 0,
     "paid_dual_colors": {
       "upper": "yellow",
@@ -147,9 +149,25 @@
     "longform_public_scope_date": "2026-12-07",
     "v012_product_update": {
       "date": "2026-12-15",
-      "scope_ja": "2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。本番配備と公開画面を確認済みですが、この版の認証済み実利用による生成・納品・Credit精算、Preview、投稿文確認の一体受入は継続中です。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。",
-      "scope_en": "On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. Deployment and the public interface were verified; integrated authenticated creation, delivery, Credit settlement, Preview and post-copy review acceptance for this version is still pending. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.",
-      "authenticated_production_acceptance": "PENDING"
+      "scope_ja": "2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料PreviewのMP4直接アップロードは本番配備済みで、隔離環境で実際の翻訳字幕表示・再生と0 Creditsを確認しました。本番の独立Preview実利用による成功確認は継続中です。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。",
+      "scope_en": "On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. On the same day, an operator-run short MP4 test through the regular authenticated flow confirmed current terms and purpose-specific consent, English Translated Captions creation, delivery, playback, download and settlement of 1 Credit. The preceding failed attempt consumed 0 Credits; the post-copy review returned a needs-review status. Direct MP4 upload for free translation Preview was deployed to production, and an isolated real translation, caption playback and 0-Credit test succeeded. Successful authenticated production use of the independent Preview remains to be verified. These individual operator tests do not establish acceptance under all conditions or general-user outcomes. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.",
+      "authenticated_production_acceptance": "PARTIAL_OPERATOR_SHORT_TRANSLATED_CAPTIONS_VERIFIED_INDEPENDENT_PREVIEW_PENDING",
+      "authenticated_short_generation_evidence": {
+        "mode": "Translated Captions",
+        "target_language": "en",
+        "input_duration_seconds": 10,
+        "delivered": true,
+        "playback_and_download_operator_confirmed": true,
+        "credits_settled": 1,
+        "preceding_failed_attempt_credits": 0,
+        "post_copy_review_status": "NEEDS_REVIEW",
+        "post_copy_review_additional_credits": 0,
+        "scope": "Individual operator-run authenticated production test, not general-user outcomes."
+      },
+      "free_preview_mp4": {
+        "status": "PRODUCTION_DEPLOYED_ISOLATED_REAL_TRANSLATION_PLAYBACK_VERIFIED_AUTHENTICATED_PRODUCTION_PENDING",
+        "isolated_preview_credits": 0
+      }
     },
     "v011_product_update": {
       "date": "2026-12-07",
@@ -632,6 +650,8 @@
     "limited_trial_mp4_max_file_size_mb": null,
     "free_preview_max_duration_seconds": 120,
     "free_preview_max_file_size_bytes": 400000000,
+    "free_preview_inputs": ["DIRECT_MP4_UPLOAD", "ELIGIBLE_SUPPORTED_X_VIDEO_URL"],
+    "free_preview_authenticated_daily_limit": 1,
     "embedded_caption_avoidance_max_duration_seconds": 120,
     "verified_original_voice_input_seconds": 2004.011,
     "standard_mp4_max_file_size_mb": 4000,
