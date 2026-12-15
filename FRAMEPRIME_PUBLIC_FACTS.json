@@ -7,7 +7,7 @@
     "x": "https://x.com/FramePrimeOS",
     "developer_x": "https://x.com/FramePrimeDev"
   },
-  "product_version": "v0.1.1",
+  "product_version": "v0.1.2",
   "summary": "FramePrime is an AI video creation OS: upload a video or enter a supported X video URL, select settings in a dedicated GUI, use supported editing and original-language, selected-language or dual captions, review the result and prepare social posting without writing complex prompts.",
   "product_value": "A dedicated GUI connects video upload, supported video editing and subtitles, output review and social posting preparation, reducing the need to assemble complex prompts or multiple tools. Supported X video URL intake is available to authenticated users. Available observed X post results can inform later videos. Current caption modes are Original Voice, Translated Captions and Dual Captions; Japanese, English and Korean are the translation targets.",
   "existing_x_url_intake": {
@@ -90,7 +90,7 @@
   },
   "release_status": {
     "stage": "PUBLIC_LAUNCHED",
-    "product_version": "v0.1.1",
+    "product_version": "v0.1.2",
     "public_launch_at_jst": "2026-11-22T11:22:00+09:00",
     "public_launch_announced_on": "X",
     "public_launch_basis": "OWNER_CONFIRMED",
@@ -103,7 +103,7 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-12-14",
+    "public_showcase_updated_date": "2026-12-15",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "LIMITED_MONTHLY_SOURCE_OPENING_OPT_IN",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_4_GB",
@@ -136,7 +136,7 @@
       "comparison_limitation": "Individual operator-run comparison on the same 33:24 Original Voice source with CTA off; approximately 18:00 to 13:52 (23% shorter). The AI runs produced different cue counts, not a guarantee for every input or mode.",
       "translation_modes_release_announcement_included": false
     },
-    "current_os_facts_date": "2026-12-07",
+    "current_os_facts_date": "2026-12-15",
     "v010_product_update": {
       "date": "2026-11-30",
       "scope": "Multilingual captions (Japanese, English and Korean; three dual-language pairs), longer input acceptance, measured generation acceleration, supported zero-additional-Credit revisions, mobile simplified subtitle editing, library organization, public production examples and customer account/payment reliability improvements.",
@@ -145,6 +145,12 @@
       "x_announcement_status": "NOT_INCLUDED_IN_THIS_RELEASE"
     },
     "longform_public_scope_date": "2026-12-07",
+    "v012_product_update": {
+      "date": "2026-12-15",
+      "scope_ja": "2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。本番配備と公開画面を確認済みですが、この版の認証済み実利用による生成・納品・Credit精算、Preview、投稿文確認の一体受入は継続中です。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。",
+      "scope_en": "On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. Deployment and the public interface were verified; integrated authenticated creation, delivery, Credit settlement, Preview and post-copy review acceptance for this version is still pending. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.",
+      "authenticated_production_acceptance": "PENDING"
+    },
     "v011_product_update": {
       "date": "2026-12-07",
       "scope": "4 GB / 270-minute standard MP4 public availability, lower long-form Credit charges, reliability and Home navigation improvements",
@@ -927,7 +933,7 @@
   },
   "current_os_features": {
     "checked_date": "2026-12-07",
-    "product_version": "v0.1.1",
+    "product_version": "v0.1.2",
     "max_standard_mp4_input_duration_seconds": 16200,
     "input_size_limit_bytes": 4000000000,
     "completed_output_size_limit_bytes": 5000000000,
@@ -1085,7 +1091,7 @@
     "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
     "plain_text_url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt",
     "role": "Consolidated external-facing public facts; this repository is a public showcase and machine-readable discovery surface.",
-    "product_version": "v0.1.1",
+    "product_version": "v0.1.2",
     "official_html_url": "https://frameprime.app/public-canonical/",
     "official_text_url": "https://frameprime.app/public-canonical.txt"
   },
@@ -1106,7 +1112,7 @@
     "authenticated_production_acceptance": "PARTIAL_SHORT_ORIGINAL_VOICE_VERIFIED_FULL_ACCEPTANCE_PENDING",
     "product_version_unchanged": true,
     "pricing_and_credit_rules_unchanged": true,
-    "scope_ja": "2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。",
-    "scope_en": "On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. Product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit are unchanged. This is not a full timeline editor or a guarantee for every source."
+    "scope_ja": "2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。",
+    "scope_en": "On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. At the time of that deployment, product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit were unchanged. This is not a full timeline editor or a guarantee for every source."
   }
 }

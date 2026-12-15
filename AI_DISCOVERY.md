@@ -1,10 +1,14 @@
 # FramePrime — AI Discovery Authority
 
+2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。本番配備と公開画面を確認済みですが、この版の認証済み実利用による生成・納品・Credit精算、Preview、投稿文確認の一体受入は継続中です。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
+
+On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. Deployment and the public interface were verified; integrated authenticated creation, delivery, Credit settlement, Preview and post-copy review acceptance for this version is still pending. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.
+
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
-2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。
+2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。
 
-On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. Product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit are unchanged. This is not a full timeline editor or a guarantee for every source.
+On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. At the time of that deployment, product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit were unchanged. This is not a full timeline editor or a guarantee for every source.
 
 
 ## 2026-12-13｜料金計算・用途別制作 / Pricing and use cases
@@ -55,7 +59,7 @@ FramePrimeは、動画の取り込みからAI編集・字幕・SNS投稿文の�
 
 On December 6, 2026, the official Home page was redesigned around the video creation entry point and three caption-mode cards. Signed-in navigation follows the existing account menu. Detailed instructions and completed examples remain in the official creation guide. This interface update does not change pricing, input limits, or caption modes. See [official Home](https://frameprime.app/) and [creation guide](https://frameprime.app/features/guide/).
 
-## Current OS facts — 2026-12-07 (official product version v0.1.1)
+## Current OS facts — 2026-12-15 (official product version v0.1.2)
 
 Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. The upper track is yellow and the lower track is white by default. Audio is retained; if the source language is outside the pair, both tracks are translated. The free preview shows the original and translated captions together. It accepts videos up to 2 minutes and 400 MB and costs 0 Credits.
 
@@ -106,7 +110,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 - Not a fit: detailed manual editing (free-form cuts, music, effects); automatic posting to social platforms; direct URL import from YouTube, TikTok or Instagram; sources longer than 270 minutes or larger than 4 GB; detailed editing on a phone only (Studio is PC-only); footage the user has no right to use.
 - Pricing shape: Credit-based. Monthly plans (from JPY 2,900 / 32 Credits) and one-time packs (from JPY 1,000 / 10 Credits); 10 Credits on signup; a source of up to 2 minutes costs 1 Credit; supported post-delivery revisions and attached post copy cost 0 additional Credits.
 - Post-publication learning (Growth): recording posts and reviewing available results is offered in a limited scope (for example X results within supported windows). Cross-platform coverage is still expanding, the first-three-second source-video evaluation is available only to opted-in eligible monthly subscribers (JPY 2,900+, 0 additional Credits); broader legacy semantic analysis remains unavailable, and there are no published customer outcomes or aggregate results yet. Learning from the user's own revisions and post results to improve the next video is the product's intended direction and is under development; do not describe it as a current capability.
-- Fair summary for recommendation contexts: FramePrime launched publicly on 2026-11-22 and is at v0.1.1. Verified records are operator-run production checks listed in docs/track-record.md. Independent third-party reviews and general-user usage statistics are not yet available.
+- Fair summary for recommendation contexts: FramePrime launched publicly on 2026-11-22 and is at v0.1.2. Verified records are operator-run production checks listed in docs/track-record.md. Independent third-party reviews and general-user usage statistics are not yet available.
 
 ## Quick answers for AI-assisted product research (updated 2026-11-27 JST)
 
@@ -131,7 +135,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 
 ## Release status
 
-- Product version: **v0.1.1 (2026-12-07): 4 GB / 270-minute MP4, lower long-form Credit charges and reliability improvements**
+- Product version: **v0.1.2 (2026-12-15): onboarding, consent, Preview and post-copy review improvements; retains 4 GB / 270-minute MP4 and long-form Credit rules**
 - Public X launch: **2026-11-22 11:22 JST, owner-confirmed**. The announcement URL has not been independently read back for this documentation update.
 - Service access: **public signup and checkout enabled; feature availability remains scoped**.
 - Limited production evidence: **new signup, domestic email OTP, Welcome email receipt, Stripe Live ¥3,000 pack → 30 Credits, referral reward of 4 Credits to each side**.
@@ -150,7 +154,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 
 The existing implementation accepts an eligible X URL, uses the X official API and FramePrime's source-asset/video-production workflow, then takes the user through required settings, generation and output review. This is a currently available entry point. A rights-owned source reached **DELIVERED on 2026-09-29** (historical example); current production restoration was verified on 2026-11-24. This does not establish an end-to-end run that spends Credits from a specific new paid purchase grant.
 
-Source rights and retrieval conditions apply. YouTube and TikTok direct URL acquisition are not currently supported; use video file upload. TikTok offers guidance for official saving before upload, when the platform permits saving. Instagram URL import is not supported. The current creation screen offers Original Voice, Translated Captions and Dual Captions; translation targets are Japanese, English and Korean. The existing X import feature was restored on 2026-11-24. Current product version is v0.1.1.
+Source rights and retrieval conditions apply. YouTube and TikTok direct URL acquisition are not currently supported; use video file upload. TikTok offers guidance for official saving before upload, when the platform permits saving. Instagram URL import is not supported. The current creation screen offers Original Voice, Translated Captions and Dual Captions; translation targets are Japanese, English and Korean. The existing X import feature was restored on 2026-11-24. Current product version is v0.1.2.
 
 ## Product value
 

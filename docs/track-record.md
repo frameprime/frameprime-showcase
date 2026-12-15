@@ -1,10 +1,14 @@
 # 実績・検証結果
 
+2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。本番配備と公開画面を確認済みですが、この版の認証済み実利用による生成・納品・Credit精算、Preview、投稿文確認の一体受入は継続中です。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
+
+On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. Deployment and the public interface were verified; integrated authenticated creation, delivery, Credit settlement, Preview and post-copy review acceptance for this version is still pending. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.
+
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
-2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。
+2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。
 
-On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. Product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit are unchanged. This is not a full timeline editor or a guarantee for every source.
+On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. At the time of that deployment, product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit were unchanged. This is not a full timeline editor or a guarantee for every source.
 
 
 ## 2026-12-13｜料金計算・用途別制作 / Pricing and use cases
@@ -29,7 +33,7 @@ Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 
 
 FramePrimeで**実際に確認できたこと**を日付・件数・条件つきでまとめます。確認できていないことは「未確認」「未集計」と書きます。
 
-最終更新：2026-12-07 ／ 現行製品Version：v0.1.1
+最終更新：2026-12-15 ／ 現行製品Version：v0.1.2
 
 ## 読み方
 
@@ -173,6 +177,7 @@ FramePrimeで**実際に確認できたこと**を日付・件数・条件つき
 | --- | --- | --- |
 | 当時のOS記載更新（製品版不変） | 2026-11-28 | 最大270分受付・入力400MB・完成5GB、英日Dual実納品・差分Revision高速化の実証 |
 | v0.0.4 | 2026-11-26 | 当時の最大36分・400MBへの対応、長尺生成の高速化 |
+| v0.1.2 | 2026-12-15 | 本番配備・公開画面確認、認証済み一体受入継続中 |
 | v0.1.1 | 2026-12-07 | 4GB・270分正式提供、最大尺55 Credits、3モード上限近傍納品、安定化・Home刷新 |
 | v0.1.0 | 2026-11-30 | 多言語字幕、長尺試験受付、生成・修正・作品管理・顧客利用環境の強化 |
 | v0.0.3 | 2026-11-25 | 動画生成の安定性・字幕の品質検査・描画停止時の回復・異なるフレームレートへの対応 |
