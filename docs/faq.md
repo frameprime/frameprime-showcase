@@ -130,6 +130,33 @@ Giving a closure reason is optional; Other provides an optional free-text field 
 
 On December 15, 2026, an operator-run production test through regular authentication and self-service closure confirmed the signup grant of 10 Credits, actual timed deletion completion, removal of the authentication account and sessions, expiration of all 10 unused Credits and retention of the Credit ledger. A separate operator test confirmed the initial Home consent, closure receipt and status refresh UI. These individual tests are not third-party customer outcomes or proof of erasure across external providers and backups.
 
+<a id="recovery-records"></a>
+### 作品を削除したり退会したりすると、何が残りますか？
+
+削除した作品や退会済みのアカウントが、古いバックアップから再び表示されるのを防ぐため、復旧時に照合する記録を別に保管します。この記録には照合用のハッシュ値を使い、動画本体やメールアドレスは含めません。
+
+退会や識別子の切離しに関する照合記録は、古いデータを復元できるコピーがすべて失効し、保全の必要がなく、照合が済んだ時点で消去対象とします。条件を満たさない間は、引き続き保管の必要性を見直します。ライブラリの動画や会計・法務記録には、それぞれの保存条件が適用されます。
+
+退会時には、保全などが必要な場合を除き、対象のX動画取得記録と紹介履歴のない未使用コードからアカウントとの紐付けを外します。必要な原価記録とコードの再利用を防ぐ情報は残します。Xの取得結果が未確定で、受付期限から60日を超え、素材や制作処理との関連がない記録は、保全や精算などの条件を確認して整理します。
+
+### Welcomeメールは登録すると届きますか？
+
+ログインや登録だけで、任意のWelcomeメールの送信待ちにアドレスを登録することはありません。お客様が個別に同意した場合にだけ登録します。ログイン用の認証メールは別に扱います。
+
+### What records remain after project deletion or account closure?
+
+To help keep deleted projects and closed accounts from reappearing when an older backup is restored, FramePrime keeps a separate set of hashes for recovery checks. These records contain no videos or email addresses.
+
+A record of account closure or identifier removal becomes eligible for deletion once all copies that could bring the old data back have expired, no hold applies and verification is complete. Until then, we review whether it is still needed. Library videos and required financial and legal records have their own retention rules.
+
+When an account closes, we unlink eligible X video import records and unused referral codes with no associated claims from that account, subject to holds and other exceptions. We retain necessary cost records and information to prevent code reuse. Unresolved X imports may be cleared more than 60 days after their submission deadline if no media or production job is linked and checks for holds, settlement and other restrictions pass.
+
+### Does signing up trigger a welcome email?
+
+Signing in or creating an account does not queue a welcome email. We add your address to the welcome email queue only if you opt in separately. Sign-in verification emails are handled independently.
+
+[プライバシーポリシー / Privacy policy](https://frameprime.app/legal/privacy)
+
 ## Xで見つけた動画をURLから取り込めますか？
 
 **はい。対応するX動画URL取り込みは2026年11月24日に復旧し、ログイン済みユーザーが利用できます。** 権利保有素材で52秒の動画納品と1 Credit精算を本番確認し、投稿文修正後の完成動画と投稿文表示もOwnerが確認しました。動画ファイルのアップロードも利用できます。取り込みには投稿先選択などの操作が必要で、すべての投稿URLを必ず取得できるわけではありません。**ご自身が権利を持つ動画や利用許諾のある素材を使用してください。** Xの動画が公開されているだけでは、翻案・再配布の許可にはなりません。

@@ -1155,6 +1155,52 @@
     },
     "operator_receipt_status_ui_verified_date": "2026-12-15"
   },
+  "data_minimization": {
+    "recovery_checks": {
+      "date_jst": "2026-12-18",
+      "purpose": "Exclude deleted projects and closed accounts from recovery candidates",
+      "separate_recovery_hashes": true,
+      "video_and_email_in_matching_records": false,
+      "eligibility_scope": "Account closure and identifier unlinking records only",
+      "eligible_for_removal_when": [
+        "All relevant restore sources have expired",
+        "No hold applies",
+        "Reconciliation is complete"
+      ],
+      "exceptions_reassessed": true,
+      "automatic_deletion_on_elapsed_time_alone": false,
+      "applies_to_library_video_retention": false,
+      "applies_to_financial_or_legal_records": false,
+      "production_records_reconciled": true,
+      "isolated_exclusion_test_verified": true,
+      "production_daily_physical_backup_restore_verified": false,
+      "all_external_copies_erased_verified": false,
+      "automatic_file_deletion_from_backups_verified": false
+    },
+    "optional_welcome_email": {
+      "requires_separate_opt_in_before_queueing": true,
+      "queued_on_sign_in_alone": false,
+      "sign_in_verification_email_separate": true
+    },
+    "linked_records": {
+      "eligible_x_imports_and_unclaimed_referral_codes_unlinked_on_account_closure": true,
+      "retained": [
+        "Required cost records",
+        "Code reuse prevention data"
+      ],
+      "unresolved_x_imports": {
+        "minimum_days_after_deadline_exclusive": 60,
+        "requires_no_media_or_production_links": true,
+        "subject_to_holds_settlement_and_eligibility_checks": true,
+        "applies_to_successful_imports": false
+      }
+    },
+    "limited_cleanup": {
+      "expired_signed_caption_text_removed_for_selected_records": true,
+      "consent_withdrawal_metadata_retained": true,
+      "saved_projects_retained": true
+    }
+  },
   "public_canonical": {
     "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
     "plain_text_url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt",

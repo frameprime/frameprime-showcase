@@ -116,3 +116,23 @@ After the first successful email verification (OTP) and sign-in, a single consen
 退会理由は任意で、「その他」には最大500文字の任意自由記述欄があります。退会確定直後には受付画面へ移動し、受付と実際の削除完了を区別します。確認リンクを保存すれば、ブラウザを閉じても後からログインなしで進捗を確認できます。画面上の三段階（退会受付、アカウント・データ削除、退会完了）は実際の処理状況を示し、表示中は15秒ごとに確認し、手動確認時には応答と最終確認時刻を表示します。完了メールは送信しません。実削除完了時に未使用Creditは失効し、発行・利用・失効の台帳は必要な記録として保持されます。
 
 Giving a closure reason is optional; Other provides an optional free-text field of up to 500 characters. Confirmation opens a receipt/status page immediately, distinguishing receipt from actual deletion completion. Save the confidential status link to check progress later without signing in, even after closing the browser. The page shows three actual stages (request received, account and data deletion, closure complete), checks every 15 seconds while open, and displays feedback and the last check time for manual refresh. No completion email is sent. Unused Credits expire when deletion actually completes; issuance, usage and expiry records are retained as required.
+
+## 削除後の復旧と任意メール / Recovery and optional email
+
+削除した作品や退会済みのアカウントが、古いバックアップから再び表示されるのを防ぐため、復旧時に照合する記録を別に保管します。この記録には照合用のハッシュ値を使い、動画本体やメールアドレスは含めません。
+
+退会や識別子の切離しに関する照合記録は、古いデータを復元できるコピーがすべて失効し、保全の必要がなく、照合が済んだ時点で消去対象とします。条件を満たさない間は、引き続き保管の必要性を見直します。ライブラリの動画や会計・法務記録には、それぞれの保存条件が適用されます。
+
+退会時には、保全などが必要な場合を除き、対象のX動画取得記録と紹介履歴のない未使用コードからアカウントとの紐付けを外します。必要な原価記録とコードの再利用を防ぐ情報は残します。Xの取得結果が未確定で、受付期限から60日を超え、素材や制作処理との関連がない記録は、保全や精算などの条件を確認して整理します。
+
+ログインや登録だけで、任意のWelcomeメールの送信待ちにアドレスを登録することはありません。お客様が個別に同意した場合にだけ登録します。ログイン用の認証メールは別に扱います。
+
+To help keep deleted projects and closed accounts from reappearing when an older backup is restored, FramePrime keeps a separate set of hashes for recovery checks. These records contain no videos or email addresses.
+
+A record of account closure or identifier removal becomes eligible for deletion once all copies that could bring the old data back have expired, no hold applies and verification is complete. Until then, we review whether it is still needed. Library videos and required financial and legal records have their own retention rules.
+
+When an account closes, we unlink eligible X video import records and unused referral codes with no associated claims from that account, subject to holds and other exceptions. We retain necessary cost records and information to prevent code reuse. Unresolved X imports may be cleared more than 60 days after their submission deadline if no media or production job is linked and checks for holds, settlement and other restrictions pass.
+
+Signing in or creating an account does not queue a welcome email. We add your address to the welcome email queue only if you opt in separately. Sign-in verification emails are handled independently.
+
+[検証範囲 / What we tested](track-record.md) · [プライバシーポリシー / Privacy policy](https://frameprime.app/legal/privacy)

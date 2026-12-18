@@ -37,7 +37,7 @@ Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 
 
 FramePrimeで**実際に確認できたこと**を日付・件数・条件つきでまとめます。確認できていないことは「未確認」「未集計」と書きます。
 
-最終更新：2026-12-15 ／ 現行製品Version：v0.1.2
+最終更新：2026-12-18 ／ 現行製品Version：v0.1.2
 
 ## 読み方
 
@@ -153,6 +153,18 @@ FramePrimeで**実際に確認できたこと**を日付・件数・条件つき
 On December 15, 2026, an operator-run production test through regular authentication and self-service closure confirmed the signup grant of 10 Credits, actual timed deletion completion, removal of the authentication account and sessions, expiration of all 10 unused Credits and retention of the Credit ledger. A separate operator test confirmed the initial Home consent, closure receipt and status refresh UI. These individual tests are not third-party customer outcomes or proof of erasure across external providers and backups.
 
 必要な金融・法務記録等は保全しています。退会申請の手順と利用条件は[FAQ](faq.md)および[公式制作ガイド](https://frameprime.app/features/guide/)を参照してください。
+
+### 2026-12-18｜削除後の復旧確認 / Recovery checks after deletion
+
+2026年12月18日、運営者が本番の削除記録と別保管した照合値の一致を確認しました。隔離試験では、復旧候補から削除済みの作品と退会者の作品を除外し、残す作品と共有素材を維持できました。本番の日次物理バックアップからの復元や、外部サービスを含むすべてのコピーの消去は未検証です。
+
+また、保存作品を維持したまま、処理が終わって期限を過ぎた一部の署名付き字幕データから本文を除去し、同意撤回時の照合に必要な管理記録を残しました。
+
+On December 18, 2026, the operator matched production deletion records against separately stored hashes. In an isolated test, the recovery process excluded deleted projects and projects belonging to closed accounts while retaining other projects and shared media. Restoring a daily production database backup and erasing every copy held by external providers remain unverified.
+
+We also removed the text from a set of expired signed caption records after processing. Saved projects and the records needed to check consent withdrawals were preserved.
+
+[保存条件 / Retention details](faq.md#recovery-records)
 
 ## 4. 一般の利用者による利用
 
