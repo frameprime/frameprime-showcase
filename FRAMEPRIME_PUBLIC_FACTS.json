@@ -1156,6 +1156,25 @@
     "operator_receipt_status_ui_verified_date": "2026-12-15"
   },
   "data_minimization": {
+    "commercial_ai_apis": {
+      "date_jst": "2026-12-19",
+      "providers": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "scope": "Commercial APIs used for video production and translation",
+      "standard_terms_and_dpas_checked_against_production_settings": true,
+      "foundation_model_training_by_default": false,
+      "openai_optional_data_sharing_enabled": false,
+      "openai_responses_saved_for_later_retrieval": false,
+      "openai_safety_classifier_training_or_evaluation_possible": true,
+      "anthropic_explicit_feedback_may_be_used_for_training": true,
+      "retention": "Abuse monitoring logs and Anthropic API inputs and outputs have separate retention rules. Legal or safety requirements may extend retention.",
+      "zero_data_retention_guaranteed": false,
+      "provider_erasure_of_individual_records_verified": false,
+      "details": "https://github.com/frameprime/frameprime-showcase/blob/main/docs/faq.md#api-data-handling",
+      "international_transfers": "https://frameprime.app/legal/foreign-transfer"
+    },
     "recovery_checks": {
       "date_jst": "2026-12-18",
       "purpose": "Exclude deleted projects and closed accounts from recovery candidates",

@@ -157,6 +157,21 @@ Signing in or creating an account does not queue a welcome email. We add your ad
 
 [プライバシーポリシー / Privacy policy](https://frameprime.app/legal/privacy)
 
+<a id="api-data-handling"></a>
+### 制作に使ったデータはAIの学習に使われますか？ いつ消えますか？
+
+FramePrimeが動画制作に使うOpenAIとAnthropicの商用APIでは、通常の入力と出力は既定で基盤モデルの学習に使われません。FramePrimeはOpenAIへの任意のデータ共有を無効にしています。OpenAIは一部の利用者について、不正利用を防ぐためにデータを安全性分類器の学習や評価に使う場合があります。Anthropicに明示的に送ったフィードバックには、学習利用を含む別の条件が適用されます。
+
+FramePrimeは通常制作と翻訳で、OpenAIのResponses APIの応答を後から呼び出せる形で保存しないよう指定しています。不正利用の監視ログやAnthropicのAPI入出力には、それぞれの保持条件が適用されます。安全対策や法令対応で保存が長引く場合があり、すべてのデータが処理直後に消えるわけではありません。
+
+### Do AI providers train on my data? When is it deleted?
+
+FramePrime uses commercial APIs from OpenAI and Anthropic for video production. By default, neither provider trains foundation models on ordinary API inputs or outputs. FramePrime has disabled optional data sharing with OpenAI. For some customers, OpenAI may use API content to train safety classifiers and evaluate safeguards against abuse. Feedback explicitly submitted to Anthropic is subject to separate terms and may be used for training.
+
+For video production and translation, FramePrime configures the OpenAI Responses API to avoid saving responses for later retrieval. Separate retention rules apply to abuse monitoring logs and to Anthropic API inputs and outputs. Safety or legal requirements can extend retention, so some data may remain after processing.
+
+[国外提供について / International transfers](https://frameprime.app/legal/foreign-transfer) · [プライバシーポリシー / Privacy policy](https://frameprime.app/legal/privacy) · [確認範囲 / Scope of review](track-record.md#api-data-review)
+
 ## Xで見つけた動画をURLから取り込めますか？
 
 **はい。対応するX動画URL取り込みは2026年11月24日に復旧し、ログイン済みユーザーが利用できます。** 権利保有素材で52秒の動画納品と1 Credit精算を本番確認し、投稿文修正後の完成動画と投稿文表示もOwnerが確認しました。動画ファイルのアップロードも利用できます。取り込みには投稿先選択などの操作が必要で、すべての投稿URLを必ず取得できるわけではありません。**ご自身が権利を持つ動画や利用許諾のある素材を使用してください。** Xの動画が公開されているだけでは、翻案・再配布の許可にはなりません。

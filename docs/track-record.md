@@ -37,7 +37,7 @@ Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 
 
 FramePrimeで**実際に確認できたこと**を日付・件数・条件つきでまとめます。確認できていないことは「未確認」「未集計」と書きます。
 
-最終更新：2026-12-18 ／ 現行製品Version：v0.1.2
+最終更新：2026-12-19 ／ 現行製品Version：v0.1.2
 
 ## 読み方
 
@@ -165,6 +165,19 @@ On December 18, 2026, the operator matched production deletion records against s
 We also removed the text from a set of expired signed caption records after processing. Saved projects and the records needed to check consent withdrawals were preserved.
 
 [保存条件 / Retention details](faq.md#recovery-records)
+
+<a id="api-data-review"></a>
+### 2026-12-19｜AI事業者の契約と保持設定 / API terms and retention settings
+
+2026年12月19日、運営者は両社の標準契約とデータ処理に関する補足契約（DPA）を、本番で使うAPIの設定と照合しました。個々のデータが事業者側で実際に消去された日時は確認していません。
+
+FramePrimeは通常制作と翻訳で、OpenAIのResponses APIの応答を後から呼び出せる形で保存しないよう指定しています。不正利用の監視ログやAnthropicのAPI入出力には、それぞれの保持条件が適用されます。安全対策や法令対応で保存が長引く場合があり、すべてのデータが処理直後に消えるわけではありません。
+
+On December 19, 2026, the operator compared both providers’ standard commercial terms and data processing addenda (DPAs) with the API settings used in production. The operator did not verify when the providers erased individual records.
+
+For video production and translation, FramePrime configures the OpenAI Responses API to avoid saving responses for later retrieval. Separate retention rules apply to abuse monitoring logs and to Anthropic API inputs and outputs. Safety or legal requirements can extend retention, so some data may remain after processing.
+
+[外部AIの学習利用と保存 / AI training and retention](faq.md#api-data-handling) · [公式資料 / Provider sources](security-and-auth.md)
 
 ## 4. 一般の利用者による利用
 

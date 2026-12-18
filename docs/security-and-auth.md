@@ -117,6 +117,24 @@ After the first successful email verification (OTP) and sign-in, a single consen
 
 Giving a closure reason is optional; Other provides an optional free-text field of up to 500 characters. Confirmation opens a receipt/status page immediately, distinguishing receipt from actual deletion completion. Save the confidential status link to check progress later without signing in, even after closing the browser. The page shows three actual stages (request received, account and data deletion, closure complete), checks every 15 seconds while open, and displays feedback and the last check time for manual refresh. No completion email is sent. Unused Credits expire when deletion actually completes; issuance, usage and expiry records are retained as required.
 
+## 外部AIの学習利用と保存 / AI training and retention
+
+FramePrimeが動画制作に使うOpenAIとAnthropicの商用APIでは、通常の入力と出力は既定で基盤モデルの学習に使われません。FramePrimeはOpenAIへの任意のデータ共有を無効にしています。OpenAIは一部の利用者について、不正利用を防ぐためにデータを安全性分類器の学習や評価に使う場合があります。Anthropicに明示的に送ったフィードバックには、学習利用を含む別の条件が適用されます。
+
+FramePrimeは通常制作と翻訳で、OpenAIのResponses APIの応答を後から呼び出せる形で保存しないよう指定しています。不正利用の監視ログやAnthropicのAPI入出力には、それぞれの保持条件が適用されます。安全対策や法令対応で保存が長引く場合があり、すべてのデータが処理直後に消えるわけではありません。
+
+2026年12月19日、運営者は両社の標準契約とデータ処理に関する補足契約（DPA）を、本番で使うAPIの設定と照合しました。個々のデータが事業者側で実際に消去された日時は確認していません。
+
+FramePrime uses commercial APIs from OpenAI and Anthropic for video production. By default, neither provider trains foundation models on ordinary API inputs or outputs. FramePrime has disabled optional data sharing with OpenAI. For some customers, OpenAI may use API content to train safety classifiers and evaluate safeguards against abuse. Feedback explicitly submitted to Anthropic is subject to separate terms and may be used for training.
+
+For video production and translation, FramePrime configures the OpenAI Responses API to avoid saving responses for later retrieval. Separate retention rules apply to abuse monitoring logs and to Anthropic API inputs and outputs. Safety or legal requirements can extend retention, so some data may remain after processing.
+
+On December 19, 2026, the operator compared both providers’ standard commercial terms and data processing addenda (DPAs) with the API settings used in production. The operator did not verify when the providers erased individual records.
+
+[国外提供について / International transfers](https://frameprime.app/legal/foreign-transfer) · [プライバシーポリシー / Privacy policy](https://frameprime.app/legal/privacy)
+
+[OpenAI のデータ管理 / OpenAI data controls](https://developers.openai.com/api/docs/guides/your-data) · [OpenAI の安全対策 / OpenAI safeguards](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai) · [Anthropic の保持条件 / Anthropic retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) · [Anthropic の学習利用 / Anthropic training](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training)
+
 ## 削除後の復旧と任意メール / Recovery and optional email
 
 削除した作品や退会済みのアカウントが、古いバックアップから再び表示されるのを防ぐため、復旧時に照合する記録を別に保管します。この記録には照合用のハッシュ値を使い、動画本体やメールアドレスは含めません。
