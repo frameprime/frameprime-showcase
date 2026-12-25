@@ -7,6 +7,7 @@ This directory contains media assets used by the public FramePrime documentation
 - `brand/frameprime_header_official_v1.png` — Official FramePrime brand asset
 - `hero/frameprime_github_hero_create_learn_improve_v1.png` — Current canonical FramePrime showcase hero
 - `ui/frameprime_original_voice_avatar6_before_after_20261122.png` — Public Original Voice before/after comparison (no subtitles versus added FramePrime subtitles)
+- `ui/frameprime_dragdrop_preview.gif`, `ui/frameprime_dragdrop_poster.png`, `ui/frameprime_dragdrop_to_captions_17s.mp4` — Drag-and-drop walkthrough (2026-12-24), the same clip as the official creation guide. The FramePrime screen is a real product screenshot with account details blurred; the 9.5–14 s scene shows an actual FramePrime Dual Captions output. The streamer footage is an illustrative AI-generated visual, not customer footage.
 
 ## Media rights / privacy scan
 

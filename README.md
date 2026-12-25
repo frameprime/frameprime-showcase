@@ -14,6 +14,12 @@ Giving a closure reason is optional; Other provides an optional free-text field 
   <img src="media/brand/frameprime_header_official_v1.png" alt="Official FramePrime logo" width="720" />
 </p>
 
+<p align="center">
+  <img src="media/ui/frameprime_dragdrop_preview.gif" alt="Drag a video file from Explorer into the FramePrime upload area" width="720" />
+</p>
+
+<p align="center">撮った動画をドラッグ＆ドロップするだけで 字幕と投稿文の準備が進みます。<a href="media/ui/frameprime_dragdrop_to_captions_17s.mp4">17秒の動画を見る</a><br />Drag and drop your own video and FramePrime prepares captions and post copy. <a href="media/ui/frameprime_dragdrop_to_captions_17s.mp4">Watch the 17-second clip</a></p>
+
 # FramePrime
 
 復旧時に削除済みの作品や退会済みアカウントが再表示されるのを防ぐため、照合用の記録を別に保管します。任意のWelcomeメールの送信先は、お客様が個別に同意した場合にだけ送信待ちに登録します。
@@ -140,6 +146,8 @@ Original Voiceは**元の音声言語を保った字幕**を作るフローで�
 **① 動画を選ぶ**
 
 撮影した動画をアップロードするか、対応するX動画URLを入力します。投稿先など必要な項目を選んで制作へ進みます。
+
+<img src="media/ui/frameprime_dragdrop_poster.png" alt="Dropping a video file into the FramePrime upload area" width="560" />
 
 **② AIで仕上げる**
 
