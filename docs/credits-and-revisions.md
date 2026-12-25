@@ -106,6 +106,12 @@ Monthly and one-time credit plans are part of the approved product contract. All
 
 月額プランの特典は有効な支払済み契約期間中に適用されます。通常・買い切りではキャラクターシート1枠、ライブラリ30作品、固定5枠です。既存の旧月額契約は別条件です。
 
+#### 月額プランの解約 / Canceling a monthly plan
+
+ログイン後、マイページの「クレジット / プラン」を開き、「契約を管理」から手続きできます。次回更新日の前日までに解約すると、次の更新から請求されません。解約後も期間の終わりまで特典を使えます。付与済みの Credit は有効期限なしで残ります。原則として日割りの返金はありません（法令に定めがある場合や、運営者の責任による場合を除く）。既存の旧月額契約（980円／月）の Credit は別条件です。月額の解約だけでは、アカウントは削除されません。
+
+Sign in, open "クレジット / プラン" (Credits / Plan) in My Page, then select "契約を管理" (Manage subscription). Cancel by the day before your next renewal date to avoid the next charge. Plan benefits continue until the end of the current period, and Credits already granted do not expire. Partial-period refunds are generally not available, except where required by law or where the operator is responsible. Credits under the legacy JPY 980/month contract follow separate terms. Canceling a plan does not delete your account.
+
 *Effective unit price assumes all granted Credits are used. No separate per-video cash charge on top of the Credits consumed.
 
 ### 買い切りパック（税込）

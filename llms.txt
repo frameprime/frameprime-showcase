@@ -197,6 +197,16 @@ Do not infer private provider routing, internal prompts, privileged backend/data
 
 買い切りは1,000円／10 Creditsから（税込、自動更新なし）。入力2分以内の新規制作は1 Credit、対応する修正・再書き出しは追加0 Creditsです。動画制作での外部AIへの送信・保存・提供先の公表する学習利用の扱いは[外国にある第三者への個人データの提供について](https://frameprime.app/legal/foreign-transfer)、個人情報の取り扱いは[プライバシーポリシー](https://frameprime.app/legal/privacy)を参照してください。
 
+動画をドラッグ＆ドロップして字幕を付ける流れを、[約17秒の動画](https://frameprime.app/features/guide/#workflow-dragdrop)で確認できます。流れを紹介するための動画で、処理時間を示すものではありません。
+
+See how to add captions by dragging and dropping a video in this [17-second walkthrough](https://frameprime.app/features/guide/#workflow-dragdrop). It illustrates the steps and does not represent actual processing time.
+
+## 月額プランの解約 / Canceling a monthly plan (2026-12-25)
+
+ログイン後、マイページの「クレジット / プラン」を開き、「契約を管理」から手続きできます。次回更新日の前日までに解約すると、次の更新から請求されません。解約後も期間の終わりまで特典を使えます。付与済みの Credit は有効期限なしで残ります。原則として日割りの返金はありません（法令に定めがある場合や、運営者の責任による場合を除く）。既存の旧月額契約（980円／月）の Credit は別条件です。月額の解約だけでは、アカウントは削除されません。
+
+Sign in, open "クレジット / プラン" (Credits / Plan) in My Page, then select "契約を管理" (Manage subscription). Cancel by the day before your next renewal date to avoid the next charge. Plan benefits continue until the end of the current period, and Credits already granted do not expire. Partial-period refunds are generally not available, except where required by law or where the operator is responsible. Credits under the legacy JPY 980/month contract follow separate terms. Canceling a plan does not delete your account.
+
 ## Published short-video examples and measured revisions (2026-11-29)
 
 Public guide examples (2026-11-29): the Original Voice before/after and three delivered operator-created videos (Selected English, English + Japanese Dual and Korean + Japanese Dual) use the same public 17.72-second 1080p Japanese-language avatar source. Each new output is 17.734 seconds, 1920 × 1080, retains source audio, adds no CTA and settles 1 Credit; individual delivery times are about 1:14, 1:18 and 1:27, respectively. These are operator examples, not customer footage, independent reviews or a general success rate. https://frameprime.app/features/guide/#translation-examples

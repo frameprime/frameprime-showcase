@@ -651,6 +651,17 @@
       "270_minutes": 55
     }
   },
+  "monthly_plan_cancellation": {
+    "checked_date": "2026-12-25",
+    "applies_to": "Current monthly plans: JPY 2,900, 5,800, 9,800 and 19,800",
+    "entry": "My Page > クレジット / プラン (Credits / Plan) > 契約を管理 (Manage subscription)",
+    "cancel_by": "The day before the next renewal date",
+    "benefits_continue_until": "End of the current period",
+    "granted_credits_expire": false,
+    "partial_period_refund": "Generally not available, except where required by law or where the operator is responsible",
+    "legacy_monthly_contract_credits": "Separate terms",
+    "cancellation_deletes_account": false
+  },
   "summary_ja": "FramePrimeは、動画の取り込みからAI編集・字幕・SNS投稿文の準備までを、専用画面で進められるWebサービス（AI動画制作OS）です。動画ファイルのアップロードまたは対応するX動画URLから始められます。X動画URL取り込みは2026年11月24日に復旧しました。権利・取得条件があります。",
   "current_usage_guidance": {
     "checked_date": "2026-12-07",
@@ -941,6 +952,11 @@
         }
       ],
       "scope": "Public operator-created demonstration, not independent customer outcomes or general success rate."
+    },
+    "drag_and_drop_walkthrough": {
+      "url": "https://frameprime.app/features/guide/#workflow-dragdrop",
+      "video_seconds_approx": 17,
+      "scope": "Illustrates the steps; does not represent actual processing time."
     }
   },
   "positioning": {

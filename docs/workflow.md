@@ -50,6 +50,10 @@ FramePrimeの基本フローは次のとおりです。
 
 動画素材を受け取り、制作フローを開始します。字幕などの処理は、最終成果物を作るための品質Gateを通過しながら進みます。
 
+動画をドラッグ＆ドロップして字幕を付ける流れを、[約17秒の動画](https://frameprime.app/features/guide/#workflow-dragdrop)で確認できます。流れを紹介するための動画で、処理時間を示すものではありません。
+
+See how to add captions by dragging and dropping a video in this [17-second walkthrough](https://frameprime.app/features/guide/#workflow-dragdrop). It illustrates the steps and does not represent actual processing time.
+
 ## 2. 投稿準備
 
 動画生成時に付随してSNS投稿文やハッシュタグを準備し、完成動画とともに確認します。投稿文を付けても付けなくても動画制作のCredit消費は変わらず、投稿文の追加消費は0 Creditsです。必要に応じてStudioで完成動画を修正します。投稿文だけの新規作成機能は現在提供しておらず、過去の投稿準備履歴は閲覧できます。

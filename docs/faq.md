@@ -118,7 +118,7 @@ After the first successful email verification (OTP) and sign-in, a single consen
 
 ### 11. 退会時・データ削除の確認
 
-退会前に必要な動画を保存してください。月額契約中の方は、先に月額プランを解約してください。解約だけでアカウントが削除されることはありません。ログイン後、マイページの「サポート」で注意事項と残Creditを確認し、消去に同意して「アカウントを削除する」を押すと消去処理が始まります。退会理由の回答は任意です。ログイン時のメール認証は従来どおりで、退会専用の追加認証コードは不要です。消去完了まで時間がかかる場合があります。退会後は残Creditを利用できず、自己都合退会時の未使用Creditは原則返金されません。必要な金融・法務記録の保全、外部サービス・バックアップの取り扱いは別条件です。詳細は[公式制作ガイドの退会案内](https://frameprime.app/features/guide/)と利用規約等をご確認ください。
+退会前に必要な動画を保存してください。月額契約中の方は、先に[月額プランを解約](#cancel-monthly-plan)してください。解約だけでアカウントが削除されることはありません。ログイン後、マイページの「サポート」で注意事項と残Creditを確認し、消去に同意して「アカウントを削除する」を押すと消去処理が始まります。退会理由の回答は任意です。ログイン時のメール認証は従来どおりで、退会専用の追加認証コードは不要です。消去完了まで時間がかかる場合があります。退会後は残Creditを利用できず、自己都合退会時の未使用Creditは原則返金されません。必要な金融・法務記録の保全、外部サービス・バックアップの取り扱いは別条件です。詳細は[公式制作ガイドの退会案内](https://frameprime.app/features/guide/)と利用規約等をご確認ください。
 
 退会理由は任意で、「その他」には最大500文字の任意自由記述欄があります。退会確定直後には受付画面へ移動し、受付と実際の削除完了を区別します。確認リンクを保存すれば、ブラウザを閉じても後からログインなしで進捗を確認できます。画面上の三段階（退会受付、アカウント・データ削除、退会完了）は実際の処理状況を示し、表示中は15秒ごとに確認し、手動確認時には応答と最終確認時刻を表示します。完了メールは送信しません。実削除完了時に未使用Creditは失効し、発行・利用・失効の台帳は必要な記録として保持されます。
 
@@ -263,6 +263,16 @@ FramePrime v0.0.1は2026年11月22日11:22 JSTにXで正式ローンチしたと
 ## Creditの購入方式は？
 
 正式な月額は **2,900円/32、5,800円/70、9,800円/125、19,800円/260 Credits** です。買い切りは **1,000円/10、3,000円/30、6,000円/60、10,000円/100 Credits**。別枠のβ体験980円/20 Creditsは生涯1回・自動更新なし。すべて税込で、現行新プランのCreditは期限なし・繰越可能です。既存の旧月額契約の20 Creditsは次の請求期間開始時に失効し、既存契約は変更しません。詳細は[Credits and revisions](credits-and-revisions.md)。登録特典10 Credits・紹介報酬双方4 Credits（適用条件・上限あり）も新整数仕様です。3,000円買い切りの30 Creditsと紹介双方各4 Creditsは、2026年11月22日に限定した本番実証で付与を確認しています。購入・紹介の適用条件と、動画制作の通し検証状況は別です。
+
+<a id="cancel-monthly-plan"></a>
+
+## 月額プランはどこで解約できますか？
+
+ログイン後、マイページの「クレジット / プラン」を開き、「契約を管理」から手続きできます。次回更新日の前日までに解約すると、次の更新から請求されません。解約後も期間の終わりまで特典を使えます。付与済みの Credit は有効期限なしで残ります。原則として日割りの返金はありません（法令に定めがある場合や、運営者の責任による場合を除く）。既存の旧月額契約（980円／月）の Credit は別条件です。月額の解約だけでは、アカウントは削除されません。
+
+## How do I cancel a monthly plan?
+
+Sign in, open "クレジット / プラン" (Credits / Plan) in My Page, then select "契約を管理" (Manage subscription). Cancel by the day before your next renewal date to avoid the next charge. Plan benefits continue until the end of the current period, and Credits already granted do not expire. Partial-period refunds are generally not available, except where required by law or where the operator is responsible. Credits under the legacy JPY 980/month contract follow separate terms. Canceling a plan does not delete your account.
 
 ## 完成後の修正でもcreditを消費しますか？
 
