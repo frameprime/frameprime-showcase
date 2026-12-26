@@ -7,7 +7,7 @@
     "x": "https://x.com/FramePrimeOS",
     "developer_x": "https://x.com/FramePrimeDev"
   },
-  "product_version": "v0.1.2",
+  "product_version": "v0.1.3",
   "summary": "FramePrime is an AI video creation OS: upload a video or enter a supported X video URL, select settings in a dedicated GUI, use supported editing and original-language, selected-language or dual captions, review the result and prepare social posting without writing complex prompts.",
   "product_value": "A dedicated GUI connects video upload, supported video editing and subtitles, output review and social posting preparation, reducing the need to assemble complex prompts or multiple tools. Supported X video URL intake is available to authenticated users. Available observed X post results can inform later videos. Current caption modes are Original Voice, Translated Captions and Dual Captions; Japanese, English and Korean are the translation targets.",
   "existing_x_url_intake": {
@@ -55,6 +55,7 @@
   "selected_language_translation": {
     "status": "AVAILABLE_JAPANESE_ENGLISH_KOREAN_TARGETS",
     "scope": "Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. Audio is retained; if the source language is outside the pair, both tracks are translated. The free Preview shows original and translated captions together. It supports direct MP4 upload or an eligible supported X video URL, up to 2 minutes and 400 MB, once per day for authenticated users, at 0 Credits, subject to source and retrieval conditions.",
+    "release_version_note": "Historical availability in v0.0.4. See status and scope for current language support.",
     "release_version": "AVAILABLE_IN_CURRENT_V0_0_4_UI",
     "targets": [
       "ja",
@@ -95,7 +96,7 @@
   },
   "release_status": {
     "stage": "PUBLIC_LAUNCHED",
-    "product_version": "v0.1.2",
+    "product_version": "v0.1.3",
     "public_launch_at_jst": "2026-11-22T11:22:00+09:00",
     "public_launch_announced_on": "X",
     "public_launch_basis": "OWNER_CONFIRMED",
@@ -108,7 +109,7 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-12-15",
+    "public_showcase_updated_date": "2026-12-27",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "LIMITED_MONTHLY_SOURCE_OPENING_OPT_IN",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_4_GB",
@@ -141,7 +142,7 @@
       "comparison_limitation": "Individual operator-run comparison on the same 33:24 Original Voice source with CTA off; approximately 18:00 to 13:52 (23% shorter). The AI runs produced different cue counts, not a guarantee for every input or mode.",
       "translation_modes_release_announcement_included": false
     },
-    "current_os_facts_date": "2026-12-15",
+    "current_os_facts_date": "2026-12-27",
     "v010_product_update": {
       "date": "2026-11-30",
       "scope": "Multilingual captions (Japanese, English and Korean; three dual-language pairs), longer input acceptance, measured generation acceleration, supported zero-additional-Credit revisions, mobile simplified subtitle editing, library organization, public production examples and customer account/payment reliability improvements.",
@@ -150,6 +151,11 @@
       "x_announcement_status": "NOT_INCLUDED_IN_THIS_RELEASE"
     },
     "longform_public_scope_date": "2026-12-07",
+    "v013_product_update": {
+      "date": "2026-12-27",
+      "scope_ja": "共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。対応する完成動画や出力済みの修正版から、字幕の文章と表示時刻を保存できます。動画編集ソフトにはSRT、Web動画にはWebVTT（画面ではVTT）が使えます。Dual Captionsは2言語一括・言語別に対応。再生成や追加のCreditは不要です。無料翻訳Previewは対象外です。",
+      "scope_en": "Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. Export caption text and timing from supported finished videos and completed revisions. Use SRT in compatible video editors or WebVTT (shown as VTT) in compatible web players. Dual Captions lets you save both languages together or separately. No regeneration or additional Credits are required. Free translation previews are excluded."
+    },
     "v012_product_update": {
       "date": "2026-12-15",
       "scope_ja": "2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料翻訳Previewも同日、運営者による通常認証の本番実利用で、MP4直接アップロード（18.333秒、英語字幕）と対応するX動画URL（11.072秒、日本語字幕）の両方について、翻訳字幕表示・動画再生・各0 Creditsを確認しました。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。",
@@ -986,7 +992,7 @@
   },
   "current_os_features": {
     "checked_date": "2026-12-07",
-    "product_version": "v0.1.2",
+    "product_version": "v0.1.3",
     "max_standard_mp4_input_duration_seconds": 16200,
     "input_size_limit_bytes": 4000000000,
     "completed_output_size_limit_bytes": 5000000000,
@@ -1007,6 +1013,33 @@
     },
     "revision_retention": "The current supported revision workflow keeps the source video and the latest completed output; the previous completed version is retired only after the replacement is successfully delivered. Download an earlier completed version before replacing it if needed. Older coexistence examples describe the behavior at the time.",
     "library_retention": "Library limits are 30 works for standard/one-time/legacy monthly subscription and active JPY 2,900/5,800 monthly plans; 50 for eligible paid-period JPY 9,800/19,800 monthly plans. Pin limits are 5 for standard/one-time/legacy monthly subscription, 10 for active JPY 2,900/5,800 plans and 20 for active JPY 9,800/19,800 plans; Character Sheet limits are 1 for standard, 5 for legacy monthly subscription and 2,900/5,800 plans, 10 for 9,800/19,800 plans. At the normal limit, the oldest eligible unpinned work is retired after successful new delivery, not on failed generation. Pinned or actively edited works are protected; large over-limit or downgrade cases may require confirmation.",
+    "subtitle_export": {
+      "formats": [
+        "SRT",
+        "WebVTT"
+      ],
+      "webvtt_ui_label": "VTT",
+      "supported_outputs": [
+        "finished video",
+        "completed revision"
+      ],
+      "timing": [
+        "source",
+        "finished"
+      ],
+      "dual_captions": [
+        "combined",
+        "per language"
+      ],
+      "additional_credits": 0,
+      "requires_regeneration": false,
+      "free_translation_preview": false
+    },
+    "personal_dictionaries": {
+      "scope": "USER_OWNED",
+      "selection": "ONE_OPTIONAL_PER_VIDEO",
+      "translation_spelling_guaranteed": false
+    },
     "shared_context_terminology": "DEPLOYED_ADMIN_EDITING_ONLY_NEW_GENERATION_E2E_OPEN",
     "generation_reserved_credit_display": "DEPLOYED_NEW_GENERATION_E2E_OPEN",
     "editing_media_access_renewal": "DEPLOYED_ISOLATED_TESTED_LIVE_ELAPSED_TEST_OPEN",
@@ -1240,7 +1273,7 @@
     "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
     "plain_text_url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt",
     "role": "Consolidated external-facing public facts; this repository is a public showcase and machine-readable discovery surface.",
-    "product_version": "v0.1.2",
+    "product_version": "v0.1.3",
     "official_html_url": "https://frameprime.app/public-canonical/",
     "official_text_url": "https://frameprime.app/public-canonical.txt"
   },

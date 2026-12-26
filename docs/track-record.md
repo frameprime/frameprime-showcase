@@ -1,5 +1,9 @@
 # 実績・検証結果
 
+2026年12月27日、FramePrime v0.1.3を本番公開しました。共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。対応する完成動画や出力済みの修正版から、字幕の文章と表示時刻を保存できます。動画編集ソフトにはSRT、Web動画にはWebVTT（画面ではVTT）が使えます。Dual Captionsは2言語一括・言語別に対応。再生成や追加のCreditは不要です。無料翻訳Previewは対象外です。
+
+FramePrime v0.1.3 was deployed on December 27, 2026. Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. Export caption text and timing from supported finished videos and completed revisions. Use SRT in compatible video editors or WebVTT (shown as VTT) in compatible web players. Dual Captions lets you save both languages together or separately. No regeneration or additional Credits are required. Free translation previews are excluded.
+
 2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料翻訳Previewも同日、運営者による通常認証の本番実利用で、MP4直接アップロード（18.333秒、英語字幕）と対応するX動画URL（11.072秒、日本語字幕）の両方について、翻訳字幕表示・動画再生・各0 Creditsを確認しました。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
 
 初回のメール認証（OTP）が成功してログインした後、Home上の一画面で利用条件と外部AI処理を確認します。チェックは2個（利用規約・素材の利用条件への同意とプライバシーポリシーの確認は必須、通常動画制作・有料翻訳字幕制作・無料翻訳Previewの外部AI処理への同意は任意）で、詳細は5つのリンクから確認できます。認証前には表示せず、同意済みであれば制作・無料Previewの開始時に再同意ポップアップは表示しません。AI処理に同意しない場合は該当機能を利用できません。退会手続きや月額AI動画評価の個別同意は別管理です。
@@ -37,7 +41,7 @@ Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 
 
 FramePrimeで**実際に確認できたこと**を日付・件数・条件つきでまとめます。確認できていないことは「未確認」「未集計」と書きます。
 
-最終更新：2026-12-19 ／ 現行製品Version：v0.1.2
+最終更新：2026-12-27 ／ 現行製品Version：v0.1.3
 
 ## 読み方
 
@@ -196,7 +200,7 @@ For video production and translation, FramePrime configures the OpenAI Responses
 | 長尺Dualの拡張実証 | 59分51秒の英日Dual、33分24秒と2時間9分6秒の韓日Dualは納品済み。11月26日の33:24失敗（Credit消費0）は履歴として保持。8:57韓日Dualの修正後同素材再検証および269分30秒の英日Dualは納品済み・上限値ちょうどの270分は未確認 |
 | 長尺動画の修正・再書き出し | 59分51秒・883字幕英日Dualで実証済み。他モード・他素材・270分全尺と全映像独立視聴は未確認 |
 | 入力・出力上限付近の実納品 | 入力4GB、出力5GBの設定済み。3.899GB・269分30秒で3モード納品済み。上限値ちょうどは未確認 |
-| 最新辞書・Credit表示・URL更新 | 本番適用済み。最新辞書/生成中予約表示の新規生成E2E・実時間URL更新は未確認 |
+| 共通用語辞書・Credit表示・URL更新 | 本番適用済み。共通用語辞書/生成中予約表示の新規生成E2E・実時間URL更新は未確認 |
 | Library保存管理 | 30/50作品の設定済み、通常新規生成成功起点の自動整理と有効高額プラン実契約は未確認 |
 | 累計の納品本数・生成成功率・失敗率 | 未集計 |
 | 動画の長さ別の処理時間（複数本での集計） | 個別計測は上記。代表性のある平均・分布・成功率の統計は未集計 |
@@ -210,6 +214,7 @@ For video production and translation, FramePrime configures the OpenAI Responses
 | --- | --- | --- |
 | 当時のOS記載更新（製品版不変） | 2026-11-28 | 最大270分受付・入力400MB・完成5GB、英日Dual実納品・差分Revision高速化の実証 |
 | v0.0.4 | 2026-11-26 | 当時の最大36分・400MBへの対応、長尺生成の高速化 |
+| v0.1.3 | 2026-12-27 | マイ辞書・SRT／WebVTT保存を本番公開。2言語字幕の修正版で一括・言語別保存を確認。PCで改訂時の演出設定を開閉し、未保存の字幕が保持されることを確認。 |
 | v0.1.2 | 2026-12-15 | 本番配備、運営者の英語字幕生成・納品・単回1C受入、MP4・対応X URL無料Previewの通常認証本番実翻訳・再生・各0C確認 |
 | v0.1.1 | 2026-12-07 | 4GB・270分正式提供、最大尺55 Credits、3モード上限近傍納品、安定化・Home刷新 |
 | v0.1.0 | 2026-11-30 | 多言語字幕、長尺試験受付、生成・修正・作品管理・顧客利用環境の強化 |

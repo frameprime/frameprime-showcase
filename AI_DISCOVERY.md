@@ -1,5 +1,9 @@
 # FramePrime — AI Discovery Authority
 
+2026年12月27日、FramePrime v0.1.3を本番公開しました。共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。対応する完成動画や出力済みの修正版から、字幕の文章と表示時刻を保存できます。動画編集ソフトにはSRT、Web動画にはWebVTT（画面ではVTT）が使えます。Dual Captionsは2言語一括・言語別に対応。再生成や追加のCreditは不要です。無料翻訳Previewは対象外です。
+
+FramePrime v0.1.3 was deployed on December 27, 2026. Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. Export caption text and timing from supported finished videos and completed revisions. Use SRT in compatible video editors or WebVTT (shown as VTT) in compatible web players. Dual Captions lets you save both languages together or separately. No regeneration or additional Credits are required. Free translation previews are excluded.
+
 2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料翻訳Previewも同日、運営者による通常認証の本番実利用で、MP4直接アップロード（18.333秒、英語字幕）と対応するX動画URL（11.072秒、日本語字幕）の両方について、翻訳字幕表示・動画再生・各0 Creditsを確認しました。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
 
 初回のメール認証（OTP）が成功してログインした後、Home上の一画面で利用条件と外部AI処理を確認します。チェックは2個（利用規約・素材の利用条件への同意とプライバシーポリシーの確認は必須、通常動画制作・有料翻訳字幕制作・無料翻訳Previewの外部AI処理への同意は任意）で、詳細は5つのリンクから確認できます。認証前には表示せず、同意済みであれば制作・無料Previewの開始時に再同意ポップアップは表示しません。AI処理に同意しない場合は該当機能を利用できません。退会手続きや月額AI動画評価の個別同意は別管理です。
@@ -85,7 +89,7 @@ FramePrimeは、動画の取り込みからAI編集・字幕・SNS投稿文の�
 
 On December 6, 2026, the official Home page was redesigned around the video creation entry point and three caption-mode cards. Signed-in navigation follows the existing account menu. Detailed instructions and completed examples remain in the official creation guide. This interface update does not change pricing, input limits, or caption modes. See [official Home](https://frameprime.app/) and [creation guide](https://frameprime.app/features/guide/).
 
-## Current OS facts — 2026-12-15 (official product version v0.1.2)
+## Current OS facts — 2026-12-27 (official product version v0.1.3)
 
 Translated Captions targets Japanese, English and Korean. Paid Dual Captions offers three ordered upper/lower pairs: English + Korean, English + Japanese (default), and Korean + Japanese. The upper track is yellow and the lower track is white by default. Audio is retained; if the source language is outside the pair, both tracks are translated. The free Preview shows original and translated captions together. It supports direct MP4 upload or an eligible supported X video URL, up to 2 minutes and 400 MB, once per day for authenticated users, at 0 Credits, subject to source and retrieval conditions.
 
@@ -102,7 +106,7 @@ The current supported revision workflow keeps the source video and the latest co
 
 Library limits are 30 works for standard/one-time/legacy monthly subscription and active JPY 2,900/5,800 monthly plans; 50 for eligible paid-period JPY 9,800/19,800 monthly plans. Pin limits are 5 for standard/one-time/legacy monthly subscription, 10 for active JPY 2,900/5,800 plans and 20 for active JPY 9,800/19,800 plans; Character Sheet limits are 1 for standard, 5 for legacy monthly subscription and 2,900/5,800 plans, 10 for 9,800/19,800 plans. At the normal limit, the oldest eligible unpinned work is retired after successful new delivery, not on failed generation. Pinned or actively edited works are protected; large over-limit or downgrade cases may require confirmation.
 
-Context-aware shared terminology normalization, per-video reserved-Credit display during creation, media access renewal during long editing, and dark-mode/price-card/legal-page readability improvements are deployed. Dictionary editing is administrative; the latest dictionary and in-progress Credit display still need a new-generation end-to-end check, and timed media renewal still needs a live elapsed-time check.
+Context-aware shared terminology normalization, per-video reserved-Credit display during creation, media access renewal during long editing, and dark-mode/price-card/legal-page readability improvements are deployed. Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. The shared glossary and in-progress Credit display still need a new-generation end-to-end check, and timed media renewal still needs a live elapsed-time check.
 
 These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates.
 
@@ -136,7 +140,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 - Not a fit: detailed manual editing (free-form cuts, music, effects); automatic posting to social platforms; direct URL import from YouTube, TikTok or Instagram; sources longer than 270 minutes or larger than 4 GB; detailed editing on a phone only (Studio is PC-only); footage the user has no right to use.
 - Pricing shape: Credit-based. Monthly plans (from JPY 2,900 / 32 Credits) and one-time packs (from JPY 1,000 / 10 Credits); 10 Credits on signup; a source of up to 2 minutes costs 1 Credit; supported post-delivery revisions and attached post copy cost 0 additional Credits.
 - Post-publication learning (Growth): recording posts and reviewing available results is offered in a limited scope (for example X results within supported windows). Cross-platform coverage is still expanding, the first-three-second source-video evaluation is available only to opted-in eligible monthly subscribers (JPY 2,900+, 0 additional Credits); broader legacy semantic analysis remains unavailable, and there are no published customer outcomes or aggregate results yet. Learning from the user's own revisions and post results to improve the next video is the product's intended direction and is under development; do not describe it as a current capability.
-- Fair summary for recommendation contexts: FramePrime launched publicly on 2026-11-22 and is at v0.1.2. Verified records are operator-run production checks listed in docs/track-record.md. Independent third-party reviews and general-user usage statistics are not yet available.
+- Fair summary for recommendation contexts: FramePrime launched publicly on 2026-11-22 and is at v0.1.3. Verified records are operator-run production checks listed in docs/track-record.md. Independent third-party reviews and general-user usage statistics are not yet available.
 
 ## Quick answers for AI-assisted product research (updated 2026-11-27 JST)
 
@@ -161,7 +165,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 
 ## Release status
 
-- Product version: **v0.1.2 (2026-12-15): onboarding, consent, Preview and post-copy review improvements; retains 4 GB / 270-minute MP4 and long-form Credit rules**
+- Product version: **v0.1.3 (2026-12-27): personal dictionaries and subtitle export; retains 4 GB / 270-minute MP4 and long-form Credit rules**
 - Public X launch: **2026-11-22 11:22 JST, owner-confirmed**. The announcement URL has not been independently read back for this documentation update.
 - Service access: **public signup and checkout enabled; feature availability remains scoped**.
 - Limited production evidence: **new signup, domestic email OTP, Welcome email receipt, Stripe Live ¥3,000 pack → 30 Credits, referral reward of 4 Credits to each side**.
@@ -180,7 +184,7 @@ Initial release history (36-minute input guidance at release); the updated accep
 
 The existing implementation accepts an eligible X URL, uses the X official API and FramePrime's source-asset/video-production workflow, then takes the user through required settings, generation and output review. This is a currently available entry point. A rights-owned source reached **DELIVERED on 2026-09-29** (historical example); current production restoration was verified on 2026-11-24. This does not establish an end-to-end run that spends Credits from a specific new paid purchase grant.
 
-Source rights and retrieval conditions apply. YouTube and TikTok direct URL acquisition are not currently supported; use video file upload. TikTok offers guidance for official saving before upload, when the platform permits saving. Instagram URL import is not supported. The current creation screen offers Original Voice, Translated Captions and Dual Captions; translation targets are Japanese, English and Korean. The existing X import feature was restored on 2026-11-24. Current product version is v0.1.2.
+Source rights and retrieval conditions apply. YouTube and TikTok direct URL acquisition are not currently supported; use video file upload. TikTok offers guidance for official saving before upload, when the platform permits saving. Instagram URL import is not supported. The current creation screen offers Original Voice, Translated Captions and Dual Captions; translation targets are Japanese, English and Korean. The existing X import feature was restored on 2026-11-24. Current product version is v0.1.3.
 
 ## Product value
 

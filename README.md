@@ -1,5 +1,9 @@
 <p align="center">
 
+2026年12月27日、FramePrime v0.1.3を本番公開しました。共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。対応する完成動画や出力済みの修正版から、字幕の文章と表示時刻を保存できます。動画編集ソフトにはSRT、Web動画にはWebVTT（画面ではVTT）が使えます。Dual Captionsは2言語一括・言語別に対応。再生成や追加のCreditは不要です。無料翻訳Previewは対象外です。
+
+FramePrime v0.1.3 was deployed on December 27, 2026. Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. Export caption text and timing from supported finished videos and completed revisions. Use SRT in compatible video editors or WebVTT (shown as VTT) in compatible web players. Dual Captions lets you save both languages together or separately. No regeneration or additional Credits are required. Free translation previews are excluded.
+
 2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料翻訳Previewも同日、運営者による通常認証の本番実利用で、MP4直接アップロード（18.333秒、英語字幕）と対応するX動画URL（11.072秒、日本語字幕）の両方について、翻訳字幕表示・動画再生・各0 Creditsを確認しました。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。
 
 初回のメール認証（OTP）が成功してログインした後、Home上の一画面で利用条件と外部AI処理を確認します。チェックは2個（利用規約・素材の利用条件への同意とプライバシーポリシーの確認は必須、通常動画制作・有料翻訳字幕制作・無料翻訳Previewの外部AI処理への同意は任意）で、詳細は5つのリンクから確認できます。認証前には表示せず、同意済みであれば制作・無料Previewの開始時に再同意ポップアップは表示しません。AI処理に同意しない場合は該当機能を利用できません。退会手続きや月額AI動画評価の個別同意は別管理です。
@@ -67,7 +71,7 @@ Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 
 
 AI動画制作OS｜動画を、作って終わりにしない。
 
-**製品Version：v0.1.2（2026年12月15日・初回利用導線・同意・Preview等の改善） · 初回v0.0.1公開：2026年11月22日11:22 JST（X正式ローンチ）**
+**製品Version：v0.1.3（2026年12月27日・マイ辞書・字幕ファイルの書き出し） · 初回v0.0.1公開：2026年11月22日11:22 JST（X正式ローンチ）**
 
 [公式サイトで始める](https://frameprime.app/) · [実際の制作例と使い方](https://frameprime.app/features/guide/) · [よくある質問](docs/faq.md) · [料金とCredits](docs/credits-and-revisions.md) · [実績・検証結果](docs/track-record.md)
 
@@ -101,6 +105,8 @@ FramePrimeは難しい編集操作もプロンプトも要らない**AI動画制
 | --- | --- | --- |
 | 動画の取り込み | MP4ファイルのアップロード（最大270分・4GB）／対応するX動画URL | 提供中 |
 | 字幕（3モード） | Original Voice（元の言語のまま）／Translated Captions（日本語・English・韓国語）／Dual Captions（2言語同時字幕） | 提供中（2時間9分6秒・360pの選択言語／韓日Dualの長尺納品を確認済み） |
+| マイ辞書 | 人名や専門用語を登録し、動画ごとに辞書を選択 | 提供中 |
+| 字幕ファイルの保存 | SRT・WebVTT（画面ではVTT）。Dual Captionsは2言語一括・言語別 | 対応する完成動画・修正版で追加0 Credits。無料翻訳Previewは対象外 |
 | SNS投稿文 | 投稿文・ハッシュタグなどを動画生成と一緒に用意 | 提供中（追加0 Credits。投稿文だけの単独作成は提供していません） |
 | 完成後の修正 | 簡易版とPC専用Studioで字幕などを直して再書き出し | 提供中（対応する修正は追加0 Credits。実証済みは字幕修正の例） |
 | 投稿後の記録・振り返り（Growth） | 投稿の記録・取得できた数値の確認・次に変える点の整理 | 一部提供（数値の自動取得はXの一部。公開できる利用実績はまだありません） |
@@ -141,7 +147,7 @@ Claudeなどにも、外部ツールを組み合わせて動画編集を進め�
 
 **動画を入れる → AIが字幕・動画制作を支援 → 完成動画と投稿準備を確認する。** 対応する制作フローでは、SNS向けキャプション案・ハッシュタグ・投稿前チェックリストも利用できます。投稿操作はご自身で行い投稿後は取得できたXの実測結果などを振り返れます。
 
-Original Voiceは**元の音声言語を保った字幕**を作るフローです。選択言語字幕は日本語・English・韓国語に対応し、2言語同時字幕は対応する固定3組を選べます。詳しくは「v0.1.2の機能・保存条件」をご確認ください。対応機能や出力内容は制作方法によって異なります。
+Original Voiceは**元の音声言語を保った字幕**を作るフローです。選択言語字幕は日本語・English・韓国語に対応し、2言語同時字幕は対応する固定3組を選べます。詳しくは「v0.1.3の機能・保存条件」をご確認ください。対応機能や出力内容は制作方法によって異なります。
 
 **① 動画を選ぶ**
 
@@ -182,7 +188,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 - スマートフォンだけでの細かな編集（StudioはPC専用です）
 - 利用する権利のない動画の加工
 
-## v0.1.2の機能・保存条件
+## v0.1.3の機能・保存条件
 
 2026年11月28日初版・12月15日更新。
 
@@ -194,7 +200,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 
 ライブラリは通常・買い切り・既存の旧月額契約・月額2,900/5,800円が30作品、有効な支払済み期間の月額9,800/19,800円が50作品。固定作品枠は通常/既存の旧月額契約が5、有効な支払済み期間の月額2,900/5,800円が10、月額9,800/19,800円が20。Character Sheet枠は通常1、既存の旧月額契約と月額2,900/5,800円は5、月額9,800/19,800円は10。通常の上限到達時は新規動画の正常納品後に古い未固定作品を整理します。固定・編集中の作品を保護し、生成失敗時は旧作品を削除しません。既存の大量超過やプラン変更時には確認が必要な場合があります。
 
-共通用語辞書の文脈に応じた表記補正、生成中の対象動画の予約Credit表示、長時間編集時の動画アクセスURL更新、ダークモードの文字・料金カード・案内画面の改善を本番適用済みです。辞書管理は管理者向けで、辞書V2・生成中予約表示の最新版新規生成E2Eと本番の実時間経過URL更新は未確認です。
+共通用語辞書の文脈に応じた表記補正、生成中の対象動画の予約Credit表示、長時間編集時の動画アクセスURL更新、ダークモードの文字・料金カード・案内画面の改善を本番適用済みです。共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。共通用語辞書・生成中予約表示の最新版新規生成E2Eと本番の実時間経過URL更新は未確認です。
 
 同じ59分51秒の英日2言語字幕作品で、従来の全尺再出力約15分47秒に対し、対応する少数字幕修正で約3分46秒、別の少数字幕修正で約1分50秒（約88%短縮）の本番事例を確認しました。出力受付から納品までの個別測定です。変更内容・位置・条件は異なり、すべての修正での速度向上を保証するものではありません。対応範囲外では全尺再出力となります。
 
@@ -202,9 +208,9 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 
 ## 現在の提供状況（公開状態と確認済みの範囲）
 
-| 項目 | 2026年12月15日現在（v0.1.2、個別実績日は各行に記載） |
+| 項目 | 2026年12月27日現在（v0.1.3、個別実績日は各行に記載） |
 | --- | --- |
-| 現行製品Version | v0.1.2（2026-12-15公開） |
+| 現行製品Version | v0.1.3（2026-12-27公開） |
 | 標準配置のMP4入力 | 最大270分・4GB。無料翻訳PreviewのMP4入力は2分以内・400MB以下 |
 | 完成動画・修正版 | 1ファイル最大5GB |
 | 初回公開 | v0.0.1を2026年11月22日11:22 JSTにXで正式告知（Owner確認） |
@@ -261,7 +267,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 **FramePrimeで、あなたも動画クリエイターに。**
 
 - **Official Website:** https://frameprime.app
-- **Version:** v0.1.2（2026年12月15日・初回利用導線・同意・Preview等の改善）
+- **Version:** v0.1.3（2026年12月27日・マイ辞書・字幕ファイルの書き出し）
 - **Public launch:** November 22, 2026 at 11:22 JST（X告知完了。機能別の実利用証拠は別管理）
 - **Official X:** https://x.com/FramePrimeOS
 - **Developer X:** https://x.com/FramePrimeDev
@@ -306,6 +312,46 @@ Current new-plan Credits have **no time-based expiration** and unused balances *
 
 **Current scope:** Checkout for approved products is activated; specific payment success, account eligibility and new-video fulfillment are separately verified. A ¥3,000 one-time purchase with +30 Credits and 4+4 referral rewards was confirmed on 2026-11-22.
 
+
+## FramePrime v0.1.3｜マイ辞書と字幕ファイルの書き出し
+
+**動画ごとにマイ辞書を選べます**
+
+人名や商品名、専門用語の正しい表記と、よくある聞き間違いを登録できます。動画を作成する前に、使う辞書を1つ選んでください。次の動画では選び直せます。辞書を使っても誤認識が残る場合があり、翻訳先の表記は保証されません。
+
+**完成した字幕を編集やWeb掲載に使えます**
+
+字幕ファイルには、字幕の文章と表示開始・終了時刻が入ります。映像や音声は含まれません。
+
+- **SRT（.srt）** は、対応する動画編集ソフトで字幕のタイミングを引き継いで編集できます。
+- **WebVTT（.vtt、画面ではVTT）** は、対応するWebプレーヤーで動画に字幕を重ねて表示できます。
+
+対応する作品の完成画面またはライブラリで「字幕を書き出す」を開き、元動画と完成動画のどちらに時刻を合わせるか選びます。オープニングを追加した動画に合わせる場合は「完成動画」を選びます。
+
+Original Voice、Translated Captions、Dual Captions に対応しています。Dual Captions では2言語を1ファイルにまとめても、言語別に分けても保存できます。出力が完了した修正版も対象です。字幕の保存に再生成や追加のCreditは不要です。無料翻訳Previewは対象外です。
+
+**不具合の修正**　ログイン中に動画修正画面で「動画演出（改訂）」を開くと、再度ログインを求められることがある問題を修正しました。
+
+## FramePrime v0.1.3 | Personal dictionaries and subtitle export
+
+**Choose a dictionary for each video**
+
+With My Dictionary (マイ辞書), you can pair the correct spelling of a name, product or technical term with a common transcription error. Select one dictionary before creating a video. The selection resets for each new video. Some errors may remain, and the spelling in a translation may differ.
+
+**Reuse your captions in a video editor or on the web**
+
+A subtitle file contains the text of each caption and the times when it appears and disappears. It contains no video or audio.
+
+- **SRT (.srt)** lets you edit captions in compatible video editors while keeping their timing.
+- **WebVTT (.vtt, shown as VTT)** lets compatible web players display captions over a video.
+
+For supported videos, open subtitle export (字幕を書き出す) from the completion screen or the library. Choose whether to match the timing of the source video or the finished video. If you added an intro and want the captions to match that version, choose the finished video (完成動画).
+
+Export is available for Original Voice, Translated Captions and Dual Captions. With Dual Captions, save both languages in one file or export a separate file for each language. You can also export captions from a finished revision. Exporting subtitles requires no regeneration or additional Credits. Free translation previews are excluded.
+
+**Bug fix**　Fixed an issue that sometimes prompted signed-in users to sign in again when opening video decoration settings (動画演出（改訂）) from the revision screen.
+
+[FramePrime](https://frameprime.app/)
 
 ## v0.1.2 — 初回利用導線・同意・Preview等の改善（2026-12-15）
 

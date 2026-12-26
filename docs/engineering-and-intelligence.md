@@ -18,7 +18,7 @@ On the same 59:51 English + Japanese Dual Captions work, operator-run revision c
 
 The current supported revision workflow keeps the source video and the latest completed output; the previous completed version is retired only after the replacement is successfully delivered. Download an earlier completed version before replacing it if needed. Older coexistence examples describe the behavior at the time.
 
-Context-aware shared terminology normalization, per-video reserved-Credit display during creation, media access renewal during long editing, and dark-mode/price-card/legal-page readability improvements are deployed. Dictionary editing is administrative; the latest dictionary and in-progress Credit display still need a new-generation end-to-end check, and timed media renewal still needs a live elapsed-time check.
+Context-aware shared terminology normalization, per-video reserved-Credit display during creation, media access renewal during long editing, and dark-mode/price-card/legal-page readability improvements are deployed. Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. The shared glossary and in-progress Credit display still need a new-generation end-to-end check, and timed media renewal still needs a live elapsed-time check.
 
 These are operator-run production checks, not independent reviews, customer outcomes or aggregate success rates.
 
