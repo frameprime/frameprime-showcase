@@ -116,6 +116,20 @@ FramePrimeは難しい編集操作もプロンプトも要らない**AI動画制
 
 利用できる機能・指標・SNS連携範囲は、提供状況や各SNSのAPI・権限によって異なります。
 
+### 字幕ファイルの使い方 / Using exported captions
+
+- **SRT** — Shotcut 26.11.15で日英2言語の字幕表示、タイミング、編集・保存を確認しました。動画をタイムラインの先頭に置き、再生ヘッドを **0秒** に戻してから字幕を読み込んでください。
+- **WebVTT（画面ではVTT）** — Google Chrome 159で字幕の表示とオン・オフを確認しました。
+
+字幕を編集する場合は、元動画と「元動画用」の字幕ファイルを組み合わせてください。字幕が焼き込まれた完成動画に字幕を重ねると、二重に表示されます。
+
+- **SRT** — In Shotcut 26.11.15, we verified that English and Japanese captions displayed at the expected times and could be edited and saved. Place the video at the start of the timeline and move the playhead to **00:00:00** before importing the SRT file.
+- **WebVTT (VTT in the app)** — In Google Chrome 159, we verified that captions displayed and could be switched on and off.
+
+To edit captions, use the original video with the caption file exported for the original video. Adding a caption track to a video with burned-in captions displays both sets at once.
+
+[確認範囲 / Test details](docs/track-record.md#caption-tests) · すべての編集ソフト・ブラウザでの動作を保証するものではありません。Compatibility may vary across editors and browsers.
+
 ## 一般的な動画編集ソフト・汎用AIとの違い
 
 役割と進め方の違いであり優劣の比較ではありません。併用もできます。

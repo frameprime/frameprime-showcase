@@ -60,6 +60,24 @@ FramePrimeで**実際に確認できたこと**を日付・件数・条件つき
 
 ## 1. 運営による本番検証
 
+<a id="caption-tests"></a>
+
+### 2026-12-27｜字幕ファイルの利用確認 / Caption file tests
+
+冒頭に1秒のオープニングを追加した修正版MP4（約9分）と、同じ動画の「完成動画用」字幕を使いました。
+
+- **SRT · Shotcut 26.11.15（Windows、30fps）** — 再生ヘッドを0秒に戻して日英2言語のSRTを読み込み、保存したプロジェクト内の全125件で本文・開始時刻・終了時刻がSRTと一致しました。冒頭・中盤・終盤のプレビューで表示を確認しました。日本語字幕1件を編集して別名保存し、変更した本文と、残り124件が変わっていないことを確認しました。
+- **WebVTT · Google Chrome 159** — HTML5動画プレーヤーで日英一括・英語のみ・日本語のみの3種類を読み込みました。各125件の本文と時刻がファイルと一致し、冒頭・中盤・終盤で字幕の表示・非表示・再表示を確認しました。
+
+We tested a revised MP4 (about nine minutes long, including a one-second intro) with caption files exported for the finished video.
+
+- **SRT · Shotcut 26.11.15 (Windows, 30 fps)** — We imported the bilingual English–Japanese SRT with the playhead at zero. All 125 cues in the saved project matched the SRT text and start and end times. We checked the preview near the beginning, middle and end. After editing one cue in Japanese and saving a separate project, we verified the edit and confirmed that the other 124 cues were unchanged.
+- **WebVTT · Google Chrome 159** — We loaded three tracks in an HTML5 video player, one bilingual, one English and one Japanese. All 125 cues in each track matched the file’s text and timing. We turned captions on, off and back on near the beginning, middle and end.
+
+同期は3地点での目視確認です。全編の原音との照合や、他の編集ソフト・ブラウザでの検証は行っていません。
+
+We spot-checked timing at three points. We did not check every cue against the audio or test other editors or browsers.
+
 ### 登録・購入・Credit
 
 | 日付 | 確認したこと | 件数・条件 |
