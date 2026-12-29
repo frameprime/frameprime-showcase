@@ -1,5 +1,23 @@
 # 実績・検証結果
 
+## 約1時間の英語動画を3種類の字幕で全編納品（2026年12月29日）
+
+同じ59分59秒の英語動画から、発話を英語で追える原語字幕、韓国語で読める翻訳字幕、英語と韓国語を見比べられる二言語字幕の3本を制作しました。3本とも冒頭から最後まで59分59秒のフルHD動画（1920×1080、30fps）として納品しました。
+
+| 字幕モード | 画面に表示する言語 | 受付から納品まで |
+| --- | --- | ---: |
+| Original Voice | 英語 | 30分59秒 |
+| Translated Captions | 韓国語 | 31分26秒 |
+| Dual Captions | 英語＋韓国語 | 44分51秒 |
+
+3本とも音声認識から開始しました。別途、同じ素材の認識結果を再利用して英語＋韓国語の二言語版を再生成し、23分55秒で全編を納品しました。
+
+約30分の別素材（29分59秒）でも、原語字幕・英語字幕・英語＋日本語字幕の3本を1080pで納品しました。
+
+運営による本番環境での個別検証です。約1時間の素材は320×240から1080pに拡大して出力しました。記載の時間は実測例で、所要時間や字幕の精度を保証するものではありません。
+
+On December 29, 2026, FramePrime delivered the same 59:59 English video in three 1080p editions. From submission to delivery, English captions took 30:59, Korean captions 31:26, and bilingual English–Korean captions 44:51. A separate bilingual run reused speech recognition results and took 23:55. The source was upscaled from 320×240. These are individual operator tests, with no guarantee of turnaround time or accuracy.
+
 2026年12月27日、FramePrime v0.1.3を本番公開しました。共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。対応する完成動画や出力済みの修正版から、字幕の文章と表示時刻を保存できます。動画編集ソフトにはSRT、Web動画にはWebVTT（画面ではVTT）が使えます。Dual Captionsは2言語一括・言語別に対応。再生成や追加のCreditは不要です。無料翻訳Previewは対象外です。
 
 FramePrime v0.1.3 was deployed on December 27, 2026. Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. Export caption text and timing from supported finished videos and completed revisions. Use SRT in compatible video editors or WebVTT (shown as VTT) in compatible web players. Dual Captions lets you save both languages together or separately. No regeneration or additional Credits are required. Free translation previews are excluded.
