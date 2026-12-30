@@ -62,7 +62,7 @@ Since December 13, 2026, the pricing page lets users choose 2, 60, 120, 180 or 2
 Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 Credits each) used the same test source made by repeating and concatenating spoken material. It was an individual operator-run test, not 269 minutes of independent conversation, a customer outcome, or a guarantee of exact-limit delivery, speed or quality.
 
 
-> 月額2,900円以上の現行プランの有効な契約者は、初回に個別通知へ同意して自動評価をONにすると、納品された作品の元動画冒頭3秒のAI評価・改善提案を追加Credit消費なしで利用できます。通常の字幕制作・翻訳とは独立した機能です。既存980円月額・買い切りは対象外です。 対象月額契約者による初回同意・制作・自動評価・結果受領までの一連の実利用は未確認です。AI評価による再生数や投稿成果の改善は保証されません。 https://frameprime.app/legal/fp-hook-ai-notice-v1
+> 月額2,900円以上または年額29,000円以上の現行プランの有効な契約者は、初回に個別通知へ同意して自動評価をONにすると、納品された作品の元動画冒頭3秒のAI評価・改善提案を追加Credit消費なしで利用できます。通常の字幕制作・翻訳とは独立した機能です。既存980円月額・買い切りは対象外です。 対象月額契約者による初回同意・制作・自動評価・結果受領までの一連の実利用は未確認です。AI評価による再生数や投稿成果の改善は保証されません。 https://frameprime.app/legal/fp-hook-ai-notice-v1
 
 **2026年12月7日 現行提供範囲：** 標準配置MP4ファイル入力は最大4GB・270分、完成/修正版5GB。最大270分55 Credits（2026年12月6日からの新規予約）。素材・混雑状況・翻訳の利用枠により制作できない場合があります。運営者の本番試験では3.899GB・269分30秒の同一素材で3モードの納品を確認済みです。上限値ちょうどの制作や全素材の成功は保証しません。
 
@@ -110,7 +110,7 @@ FramePrimeは難しい編集操作もプロンプトも要らない**AI動画制
 | SNS投稿文 | 投稿文・ハッシュタグなどを動画生成と一緒に用意 | 提供中（追加0 Credits。投稿文だけの単独作成は提供していません） |
 | 完成後の修正 | 簡易版とPC専用Studioで字幕などを直して再書き出し | 提供中（対応する修正は追加0 Credits。実証済みは字幕修正の例） |
 | 投稿後の記録・振り返り（Growth） | 投稿の記録・取得できた数値の確認・次に変える点の整理 | 一部提供（数値の自動取得はXの一部。公開できる利用実績はまだありません） |
-| AI動画評価（Google Gemini） | 元動画冒頭3秒の評価・改善提案 | 月額2,900円以上の対象契約者・初回個別同意後ON・追加0C |
+| AI動画評価（Google Gemini） | 元動画冒頭3秒の評価・改善提案 | 月額2,900円以上または年額29,000円以上の対象契約者・初回個別同意後ON・追加0C |
 | SNSへの自動投稿 | — | 提供していません（投稿はご自身で行います） |
 | 修正内容や投稿結果を学び次の制作へ反映する仕組み | FramePrimeが目指す中心の考え方 | 開発中（提供時期は未定） |
 
