@@ -62,7 +62,7 @@ Since December 13, 2026, the pricing page lets users choose 2, 60, 120, 180 or 2
 Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 Credits each) used the same test source made by repeating and concatenating spoken material. It was an individual operator-run test, not 269 minutes of independent conversation, a customer outcome, or a guarantee of exact-limit delivery, speed or quality.
 
 
-> 月額2,900円以上の現行プランの有効な契約者は、初回に個別通知へ同意して自動評価をONにすると、納品された作品の元動画冒頭3秒のAI評価・改善提案を追加Credit消費なしで利用できます。通常の字幕制作・翻訳とは独立した機能です。既存980円月額・買い切り・単発β体験は対象外です。 対象月額契約者による初回同意・制作・自動評価・結果受領までの一連の実利用は未確認です。AI評価による再生数や投稿成果の改善は保証されません。 https://frameprime.app/legal/fp-hook-ai-notice-v1
+> 月額2,900円以上の現行プランの有効な契約者は、初回に個別通知へ同意して自動評価をONにすると、納品された作品の元動画冒頭3秒のAI評価・改善提案を追加Credit消費なしで利用できます。通常の字幕制作・翻訳とは独立した機能です。既存980円月額・買い切りは対象外です。 対象月額契約者による初回同意・制作・自動評価・結果受領までの一連の実利用は未確認です。AI評価による再生数や投稿成果の改善は保証されません。 https://frameprime.app/legal/fp-hook-ai-notice-v1
 
 **2026年12月7日 現行提供範囲：** 標準配置MP4ファイル入力は最大4GB・270分、完成/修正版5GB。最大270分55 Credits（2026年12月6日からの新規予約）。素材・混雑状況・翻訳の利用枠により制作できない場合があります。運営者の本番試験では3.899GB・269分30秒の同一素材で3モードの納品を確認済みです。上限値ちょうどの制作や全素材の成功は保証しません。
 
@@ -143,7 +143,7 @@ To edit captions, use the original video with the caption file exported for the 
 | SNS投稿文 | 製品により対応が異なる | 得意。指示に応じて作成できる | 動画生成と一緒に用意（追加0 Credits） |
 | 完成後の修正 | 自由度が高い。自分で編集して書き出す | 指示を出し直して作り直す | 簡易版とPC専用Studioで字幕などを修正。対応する修正・再書き出しは追加0 Credits |
 | 投稿後の記録・改善 | 製品により対応が異なる | 数値を渡せば分析や助言ができる | 投稿の記録と振り返りに対応（提供範囲は限定的・拡張中） |
-| 料金体系 | 無料版と月額・年額プランが中心（製品により異なる） | 無料版と月額プランが中心（製品により異なる） | Credit制。月額プラン（980円／70 Creditsから）と買い切り（1,000円／60 Creditsから）。新規登録で10 Credits。入力2分以内の動画は1本1 Credit |
+| 料金体系 | 無料版と月額・年額プランが中心（製品により異なる） | 無料版と月額プランが中心（製品により異なる） | Credit制。月額プラン（980円／70 Creditsから）、年払い（9,800円から）、買い切り（1,000円／60 Creditsから）。新規登録で10 Credits。入力2分以内の動画は1本1 Credit |
 | 得意な用途 | カット・BGM・エフェクトなど細部までの作り込み | 文章作成・企画・個別作業の自動化 | 字幕入り動画と投稿準備を手間をかけずにまとめて仕上げる |
 | 向いているユーザー | 編集そのものを自分で行いたい方 | 指示やツール連携を自分で組み立てられる方 | 編集やプロンプトに時間をかけず投稿まで進めたい方 |
 
@@ -229,7 +229,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 | 完成動画・修正版 | 1ファイル最大5GB |
 | 初回公開 | v0.0.1を2026年11月22日11:22 JSTにXで正式告知（Owner確認） |
 | 登録・ログイン | 新規登録・国内メールOTP・Welcomeメール実受信の限定した本番実証あり |
-| 決済・紹介 | Stripe Liveで3,000円買い切り→30 Credits付与、紹介双方各4 Creditsを限定実証 |
+| 決済・紹介 | 旧料金での実績。Stripe Liveで3,000円買い切り→30 Credits付与、紹介双方各4 Creditsを限定実証 |
 | 動画生成・納品・精算 | 2026年11月21日夜の本番記録で2本の納品と合計2 Creditsの精算を確認。個別の動画・条件での実績 |
 | 購入なしの初回制作 | 2026年11月23日、制作履歴のない登録済みアカウントで、アップロード→字幕入り動画の納品・ダウンロード→1 Credit精算を確認。登録は事前に完了し、今回は紹介Creditsを消費。[確認範囲と残高表示の注意](docs/faq.md) |
 | 登録特典Creditsでの制作 | 2026年11月23日〜24日に登録特典10 Creditsを受け取った本人確認済みの同一アカウントで登録特典から計5 Creditsを消費。5本の納品と各1 Creditの精算を確認。1アカウントの記録で5人の実績ではありません |
@@ -308,9 +308,11 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 
 ## Credit model
 
-**標準配置のMP4ファイル入力は最大270分・4GBまで。料金は入力実尺2分以内なら1本1 Credit（通常買い切りパック換算で約15.38～16.67円相当）**です。完成動画の長さではなくサーバーで確認した**入力動画の長さ**を基準に計算します。月額プランやβ体験などではCredit単価が異なります。**本番決済の有効化と個々のアカウントの購入可否は異なります。公式画面でご確認ください。**
+**標準配置のMP4ファイル入力は最大270分・4GBまで。料金は入力実尺2分以内なら1本1 Credit（通常買い切りパック換算で約15.38～16.67円相当）**です。完成動画の長さではなくサーバーで確認した**入力動画の長さ**を基準に計算します。月額・年払いプランではCredit単価が異なります。**本番決済の有効化と個々のアカウントの購入可否は異なります。公式画面でご確認ください。**
 
 **整数Creditの消費ルール（2026年12月6日改定）**：入力動画2分以内1 Credit、2分超〜8分2 Credits、8分超〜36分は8分を超えた部分を4分ごとに切り上げて2 Credits追加、36分超は16 Creditsに36分を超えた部分を6分ごとに切り上げて1 Credit追加。32分は14 Creditsです。表示・内部とも同じ整数Creditを使います。通常のシステム起因の処理失敗は差引0 Credits、対応する完成後のRevision Renderは追加0 Creditsです。**32分超〜36分以内は16 Credits、最大270分は55 Credits。長尺動画の受付条件と料金計算は別で、制作成功を保証しません。**
+
+[現行の料金プラン](https://frameprime.app/?fp_view=pricing)は月額6種・年払い6種・買い切り4種の全16商品です。買い切りのβ体験（980円・20 Credits）は販売を終了しました。旧Founder β（月額980円）も新規受付を終了しています。既存契約の条件は維持され、現行の月額980円（毎月70 Credits）への自動移行はありません。
 
 ### Monthly subscriptions (tax included)
 
@@ -351,13 +353,13 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 | ¥6,000 | 380 |
 | ¥10,000 | 650 |
 
-One-time packs do not auto-renew. Separately, the **¥980 beta trial pack grants 20 Credits, one purchase per account, without automatic renewal**. Existing legacy ¥980/month subscriptions are distinct and are not silently converted.
+One-time packs do not auto-renew. The ¥980 trial pack and legacy Founder subscription are closed to new purchases. The current ¥980 monthly plan grants 70 Credits each month.
 
 The legacy monthly 20-Credit grant expires at the start of its next billing period and does not carry over; the non-expiring rule refers to the current new-plan Credits.
 
 Current new-plan Credits have **no time-based expiration** and unused balances **carry over**, including after subscription cancellation. Account closure is separate: unused Credits expire upon actual deletion completion. Signup bonus is 10 Credits; qualified referral rewards are 4 Credits each; eligibility and applicable campaign limits apply. The nominal consumption order is referral → subscription → signup bonus → purchased Credits; actual availability and functionality are subject to the current launch status.
 
-**Current scope:** Checkout for approved products is activated; specific payment success, account eligibility and new-video fulfillment are separately verified. A ¥3,000 one-time purchase with +30 Credits and 4+4 referral rewards was confirmed on 2026-11-22.
+**Current scope:** Checkout for approved products is activated; specific payment success, account eligibility and new-video fulfillment are separately verified. Under the previous pricing, a ¥3,000 one-time purchase with +30 Credits and 4+4 referral rewards was confirmed on 2026-11-22.
 
 
 ## FramePrime v0.1.3｜マイ辞書と字幕ファイルの書き出し
