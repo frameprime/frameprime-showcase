@@ -37,7 +37,7 @@ FramePrimeでは、**新しい動画を制作する料金**と、**完成した�
 
 ## 現在の料金制度と本番確認の範囲
 
-表示と内部精算は同じ整数Creditです。通常の買い切りパック換算では1 Credit＝100円相当で、月額やβ体験の単価は異なります。2026年11月21日に現行の整数料金へ移行しました。登録・購入経路は公開済みで、11月22日の3,000円買い切り→30 Credits、紹介双方各4 Creditsの本番実績があります。**11月21日夜の本番記録には、動画2本の納品と合計2 Creditsの精算もあります。**
+表示と内部精算は同じ整数Creditです。買い切り4商品の単価は1 Creditあたり約15.38〜16.67円です。2026年11月21日に現行の整数料金へ移行しました。登録・購入経路は公開済みで、旧料金での11月22日の3,000円買い切り→30 Credits、紹介双方各4 Creditsの本番実績があります。**11月21日夜の本番記録には、動画2本の納品と合計2 Creditsの精算もあります。**
 
 **2026年11月23日、制作履歴のない登録済みアカウントで、購入なしの初回動画制作→字幕入り動画の納品・ダウンロード→1 Credit精算を本番確認しました。** 登録はこの制作確認より前に完了しており、消費したのは紹介Creditsです。同じ操作回での新規登録からの通し確認、登録特典Creditsの消費確認、新しい購入Creditsを使う確認とは区別します。
 
@@ -95,18 +95,37 @@ This means a user can refine the delivered result through the supported revision
 
 ## 購入プランと利用条件
 
-Monthly and one-time credit plans are part of the approved product contract. All amounts are tax-inclusive JPY. Current new-plan Credits do not expire; unused balances carry over even after subscription cancellation. The existing legacy monthly grant expires at the next billing-period start. The following prices are the current adopted catalog with live checkout activated; availability, eligibility, successful payment and completed new-video delivery are separately verified.
+[現行の料金プラン](https://frameprime.app/?fp_view=pricing)は月額6種・年払い6種・買い切り4種の全16商品です。買い切りのβ体験（980円・20 Credits）は販売を終了しました。旧Founder β（月額980円）も新規受付を終了しています。既存契約の条件は維持され、現行の月額980円（毎月70 Credits）への自動移行はありません。
 
-### 月額プラン（税込）
+### Monthly subscriptions (tax included)
 
 | 月額（税込） | 毎月のCredits | キャラクターシート | ライブラリ保存 | 固定作品 | 1 Creditあたり* |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| ¥2,900 | 32 | 5枠 | 30作品 | 10枠 | 約¥90.63 |
-| ¥5,800 | 70 | 5枠 | 30作品 | 10枠 | 約¥82.86 |
-| ¥9,800 | 125 | **10枠** | **50作品** | **20枠** | 約¥78.40 |
-| ¥19,800 | 260 | **10枠** | **50作品** | **20枠** | 約¥76.15 |
+| ¥980 | 70 | 1枠 | 10作品 | 3枠 | ¥14.00 |
+| ¥1,480 | 115 | 1枠 | 10作品 | 3枠 | 約¥12.87 |
+| ¥2,900 | 250 | 5枠 | 30作品 | 10枠 | 約¥11.60 |
+| ¥5,800 | 550 | 5枠 | 30作品 | 10枠 | 約¥10.55 |
+| ¥9,800 | 950 | **10枠** | **50作品** | **20枠** | 約¥10.32 |
+| ¥19,800 | 1980 | **10枠** | **50作品** | **20枠** | 約¥10.00 |
 
-月額プランの特典は有効な支払済み契約期間中に適用されます。通常・買い切りではキャラクターシート1枠、ライブラリ30作品、固定5枠です。既存の旧月額契約は別条件です。
+月額プランの特典は有効な支払済み契約期間中に適用されます。新設の月額980円・1,480円は通常より保存・固定の上限が少なく、紹介特典・冒頭AI評価の対象外です。[購入特約と現行料金](https://frameprime.app/legal/tokushoho#purchase-terms)をご確認ください。通常・買い切りではキャラクターシート1枠、ライブラリ30作品、固定5枠です。既存の旧月額契約は別条件です。
+
+*Effective unit price assumes all granted Credits are used. No separate per-video cash charge on top of the Credits consumed.
+
+### 年払い（2か月分無料）
+
+| 年額（税込） | 毎月のCredits | 年間合計 | 対応月額 |
+| ---: | ---: | ---: | ---: |
+| 9,800円 | 70 | 840 | 980円 |
+| 14,800円 | 115 | 1,380 | 1,480円 |
+| 29,000円 | 250 | 3,000 | 2,900円 |
+| 58,000円 | 550 | 6,600 | 5,800円 |
+| 98,000円 | 950 | 11,400 | 9,800円 |
+| 198,000円 | 1,980 | 23,760 | 19,800円 |
+
+年払いは税込で月額10か月分の料金です。月払い12回と比べて2か月分無料です。申込時に1年分を一括決済し、毎月1回、計12回付与します。未使用Creditsは無期限で繰り越せます。保存・固定・シート枠は対応する月額と同じです。年額9,800円・14,800円は保存10作品、固定3件、シート1枚で、通常より保存・固定の上限が少なく、紹介特典と冒頭AI評価の対象外です。
+
+1年ごとに自動更新します。更新日の前日までにマイページの「契約を管理」で解約すると、次回更新が停止します。途中解約後も契約期間末まで毎月の付与・特典が続きます。法令に基づく場合や当方の責に帰すべき場合を除き、途中解約による返金はありません。更新時に料金・付与数を変更する場合は30日以上前にメールでお知らせします。
 
 #### 月額プランの解約 / Canceling a monthly plan
 
@@ -116,16 +135,18 @@ Sign in, open "クレジット / プラン" (Credits / Plan) in My Page, then se
 
 *Effective unit price assumes all granted Credits are used. No separate per-video cash charge on top of the Credits consumed.
 
-### 買い切りパック（税込）
+### One-time Credit packs (tax included)
 
 | One-time price | Credits granted |
 | --- | ---: |
-| ¥1,000 | 10 |
-| ¥3,000 | 30 |
-| ¥6,000 | 60 |
-| ¥10,000 | 100 |
+| ¥1,000 | 60 |
+| ¥3,000 | 185 |
+| ¥6,000 | 380 |
+| ¥10,000 | 650 |
 
-One-time packs do not auto-renew. Separately, the **¥980 beta trial pack grants 20 Credits, one purchase per account, without automatic renewal**. Existing legacy ¥980/month subscriptions are distinct and are not silently converted.
+One-time packs do not auto-renew. The ¥980 trial pack and legacy Founder subscription are closed to new purchases. The current ¥980 monthly plan grants 70 Credits each month.
+
+The legacy monthly 20-Credit grant expires at the start of its next billing period and does not carry over; the non-expiring rule refers to the current new-plan Credits.
 
 Current new-plan Credits have **no time-based expiration** and unused balances **carry over**, including after subscription cancellation. Account closure is separate: unused Credits expire upon actual deletion completion; the ledger is retained. The existing legacy monthly grant expires at the next billing-period start. Signup bonus = 10 Credits; qualifying referral rewards = 4 Credits for each side. Eligibility and applicable campaign limits apply. Signup and checkout are enabled; the limited 2026-11-22 check confirmed the purchased Credits and both referral rewards. Individual consent and eligibility still apply. An end-to-end run that specifically consumes Credits from a new paid purchase grant for video delivery and settlement remains unverified; the separate purchase, grant and delivery evidence remains valid. The nominal consumption order is referral → subscription → signup bonus → purchased Credits; actual availability and functionality are subject to the current launch status.
 
@@ -135,20 +156,20 @@ Current new-plan Credits have **no time-based expiration** and unused balances *
 
 **標準配置のMP4ファイル入力は最大270分・4GBまでです。** 下表は料金計算例です。270分または入力4GBを超える動画は受付対象外です。
 
-| Input video length | Credits | One-time-pack equivalent (¥100/Credit) |
-| --- | ---: | ---: |
-| Up to 2 minutes | 1 | ¥100 |
-| 4 minutes | 2 | ¥200 |
-| 8 minutes | 2 | ¥200 |
-| 10 minutes | 4 | ¥400 |
-| 20 minutes | 8 | ¥800 |
-| 30 minutes | 14 | ¥1,400 |
-| 32 minutes | 14 | ¥1,400 |
-| 36 minutes | 16 | ¥1,600 |
-| 60 minutes | 20 | ¥2,000 |
-| 120 minutes | 30 | ¥3,000 |
-| 180 minutes | 40 | ¥4,000 |
-| 270 minutes | 55 | ¥5,500 |
+| Input video length | Credits |
+| --- | ---: |
+| Up to 2 minutes | 1 |
+| 4 minutes | 2 |
+| 8 minutes | 2 |
+| 10 minutes | 4 |
+| 20 minutes | 8 |
+| 30 minutes | 14 |
+| 32 minutes | 14 |
+| 36 minutes | 16 |
+| 60 minutes | 20 |
+| 120 minutes | 30 |
+| 180 minutes | 40 |
+| 270 minutes | 55 |
 
 長尺動画の受付条件を満たすことと、制作成功の保証は別です。新料金移行後にも個別動画の納品・精算実績はありますが、新購入から新しい動画への連続E2Eとは別です。33分24秒の素材でOriginal Voice（13分44秒）と選択言語字幕・日本語（19分19秒）の本番納品および各16 Creditsの精算を確認済みです。2026年11月28日には同一59分51秒・720p素材で選択言語字幕（日本語）と英日2言語同時字幕の本番納品および各28 Creditsの精算を確認しました。各883字幕。
 
