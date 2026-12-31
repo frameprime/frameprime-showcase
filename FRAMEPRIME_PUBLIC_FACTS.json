@@ -1311,5 +1311,32 @@
     "account_closure_is_separate": true,
     "monthly_ai_video_evaluation_consent_is_separate": true,
     "operator_ui_verified_date": "2026-12-15"
+  },
+  "library_playback": {
+    "record_date_jst": "2027-01-01",
+    "status": "PRODUCTION",
+    "list_before_video_media": true,
+    "selected_video_priority": true,
+    "temporary_playback_url_renewal_and_position_restore": true,
+    "operator_production_measurements": {
+      "existing_video_duration_seconds": 16199,
+      "output_resolution": "1920x1080",
+      "play_button_to_first_frame_seconds": {
+        "desktop_chrome": 2.435,
+        "chrome_responsive_375px": 2.759,
+        "chrome_responsive_390px": 3.054
+      },
+      "paused_seek_after_natural_url_expiry": {
+        "confirmed": true,
+        "scope": "one existing video at 390px Chrome responsive mode",
+        "target_seconds": 600
+      },
+      "physical_phone_test": false,
+      "all_expiry_conditions_verified": false,
+      "performance_guarantee": false,
+      "generation_time_measurement": false
+    },
+    "scope_en": "Library playback improvements (January 1, 2027 JST): the Library loads the work list before requesting video media and prioritizes the selected video. If a temporary playback URL expires, the Library can obtain a new URL and restore playback position. In individual operator-run production checks, an existing 4h 29m 59s 1080p video reached its first frame after pressing Play in 2.44 seconds on desktop Chrome, 2.76 seconds at 375 px and 3.05 seconds at 390 px in Chrome responsive mode. A paused seek to 10:00 after natural URL expiry was also confirmed for one existing video at 390 px. These are browser measurements, not physical-phone tests, a general performance guarantee, or video-generation timings. The improvement does not change video quality, generation Credit charges or authentication requirements.",
+    "scope_ja": "ライブラリの再生改善（2027年1月1日 JST）：作品一覧を動画本体より先に読み込み、選択した動画の再生を優先します。一時的な再生URLの期限が切れた場合は再取得し、再生位置を復元できるようにしました。運営による個別の本番確認では、既存の4時間29分59秒・1080p動画で再生ボタンを押してから最初の映像が表示されるまで、PC Chromeで2.44秒、Chromeのスマホ幅375pxで2.76秒、390pxで3.05秒でした。390pxでは、既存作品1本でURLの自然失効後に一時停止状態から10分地点へのシークも確認しました。スマホ実機での測定、全環境での速度保証、動画生成時間を示すものではありません。画質・生成時のCredit消費条件・認証要件は変更していません。"
   }
 }
