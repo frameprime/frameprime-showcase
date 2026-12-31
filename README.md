@@ -1,3 +1,35 @@
+# FramePrime product overview
+
+**AI video production OS**
+
+Prepare publication-ready videos with captions, translation and social post copy. FramePrime connects source intake, supported production settings, completed-video review and post preparation in a dedicated GUI.
+
+[Get started](https://frameprime.app/) · [Product guide](https://frameprime.app/features/guide/) · [Pricing](https://frameprime.app/?fp_view=pricing) · [Public specifications](https://frameprime.app/public-canonical/)
+
+## Caption workflows
+
+- **Original Voice** — captions in the original spoken language.
+- **Translated Captions** — captions in a supported selected language.
+- **Dual Captions** — two supported caption languages shown together.
+
+See the [creation guide](https://frameprime.app/features/guide/) for real examples and applicable conditions.
+
+## Documentation
+
+- [Product overview](docs/overview.md) · [Workflow](docs/workflow.md)
+- [Public architecture](docs/architecture.md) · [Studio](docs/studio.md) · [Growth](docs/growth.md)
+- [Production track record](docs/track-record.md) · [Evidence and private learning](docs/evidence-and-private-learning.md)
+- [Credit model](docs/credits-and-revisions.md) · [FAQ](docs/faq.md) · [Security](SECURITY.md)
+- [Public facts](FRAMEPRIME_PUBLIC_FACTS.json) · [AI discovery](AI_DISCOVERY.md)
+
+This repository publishes product documentation and approved showcase materials. It does not distribute FramePrime's production source code. See [NOTICE.md](NOTICE.md).
+
+## Detailed reference and release history
+
+The original bilingual reference is retained below for link continuity, public specifications, historical release notes and production evidence.
+
+---
+
 <p align="center">
 
 2026年12月27日、FramePrime v0.1.3を本番公開しました。共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。対応する完成動画や出力済みの修正版から、字幕の文章と表示時刻を保存できます。動画編集ソフトにはSRT、Web動画にはWebVTT（画面ではVTT）が使えます。Dual Captionsは2言語一括・言語別に対応。再生成や追加のCreditは不要です。無料翻訳Previewは対象外です。
