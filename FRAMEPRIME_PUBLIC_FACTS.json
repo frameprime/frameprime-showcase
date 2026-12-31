@@ -574,6 +574,7 @@
     "supported_post_delivery_revision": "0 additional credits",
     "plans": [
       "monthly",
+      "annual",
       "one_time"
     ],
     "general_purchase_availability": "CHECKOUT_ENABLED_ACCOUNT_ELIGIBILITY_APPLIES_LIMITED_PURCHASE_CONFIRMED",
@@ -582,45 +583,55 @@
     "tax_included": true,
     "monthly_plans": [
       {
-        "price_jpy": 2900,
-        "credits": 32
-      },
-      {
-        "price_jpy": 5800,
+        "price_jpy": 980,
         "credits": 70
       },
       {
+        "price_jpy": 1480,
+        "credits": 115
+      },
+      {
+        "price_jpy": 2900,
+        "credits": 250
+      },
+      {
+        "price_jpy": 5800,
+        "credits": 550
+      },
+      {
         "price_jpy": 9800,
-        "credits": 125
+        "credits": 950
       },
       {
         "price_jpy": 19800,
-        "credits": 260
+        "credits": 1980
       }
     ],
     "one_time_packs": [
       {
         "price_jpy": 1000,
-        "credits": 10
-      },
-      {
-        "price_jpy": 3000,
-        "credits": 30
-      },
-      {
-        "price_jpy": 6000,
         "credits": 60
       },
       {
+        "price_jpy": 3000,
+        "credits": 185
+      },
+      {
+        "price_jpy": 6000,
+        "credits": 380
+      },
+      {
         "price_jpy": 10000,
-        "credits": 100
+        "credits": 650
       }
     ],
     "beta_trial_once": {
       "price_jpy": 980,
       "credits": 20,
       "once_per_account": true,
-      "auto_renew": false
+      "auto_renew": false,
+      "available_for_new_purchase": false,
+      "status": "SALES_ENDED"
     },
     "no_expiration": true,
     "carry_over": true,
@@ -655,11 +666,48 @@
       "120_minutes": 30,
       "180_minutes": 40,
       "270_minutes": 55
-    }
+    },
+    "annual_plans": [
+      {
+        "price_jpy": 9800,
+        "monthly_credits": 70,
+        "annual_credits": 840
+      },
+      {
+        "price_jpy": 14800,
+        "monthly_credits": 115,
+        "annual_credits": 1380
+      },
+      {
+        "price_jpy": 29000,
+        "monthly_credits": 250,
+        "annual_credits": 3000
+      },
+      {
+        "price_jpy": 58000,
+        "monthly_credits": 550,
+        "annual_credits": 6600
+      },
+      {
+        "price_jpy": 98000,
+        "monthly_credits": 950,
+        "annual_credits": 11400
+      },
+      {
+        "price_jpy": 198000,
+        "monthly_credits": 1980,
+        "annual_credits": 23760
+      }
+    ],
+    "catalog_effective_date_jst": "2026-12-31",
+    "existing_contracts_and_grants_unchanged": true,
+    "annual_billing": "Annual prepayment of ten monthly payments; twelve monthly Credit grants; annual auto-renewal.",
+    "referral_eligibility": "Qualifying first purchase: monthly JPY 2,900 and above, annual JPY 29,000 and above, one-time packs JPY 3,000 and above; applicable conditions and limits.",
+    "signup_bonus_conditions": "After identity verification and terms acceptance; from 2027-01-01 subject to duplicate checks and budget-related hold."
   },
   "monthly_plan_cancellation": {
     "checked_date": "2026-12-25",
-    "applies_to": "Current monthly plans: JPY 2,900, 5,800, 9,800 and 19,800",
+    "applies_to": "Current monthly plans: JPY 980, 1,480, 2,900, 5,800, 9,800 and 19,800. Annual contracts auto-renew yearly and have separate annual terms.",
     "entry": "My Page > クレジット / プラン (Credits / Plan) > 契約を管理 (Manage subscription)",
     "cancel_by": "The day before the next renewal date",
     "benefits_continue_until": "End of the current period",
@@ -985,7 +1033,7 @@
       "detailed editing on a phone only (Studio is PC-only)",
       "footage the user has no right to use"
     ],
-    "pricing_shape": "Credit-based: monthly plans from JPY 2,900 / 32 Credits and one-time packs from JPY 1,000 / 10 Credits; 10 Credits on signup; a source of up to 2 minutes costs 1 Credit.",
+    "pricing_shape": "Credit-based: monthly plans from JPY 980 / 70 Credits; annual plans from JPY 9,800 / 70 Credits per month; one-time packs from JPY 1,000 / 60 Credits. Signup bonus 10 Credits, subject to eligibility and checks; a source of up to 2 minutes costs 1 Credit.",
     "third_party_reviews": "NOT_YET_AVAILABLE",
     "general_user_usage_statistics": "NOT_YET_PUBLISHED",
     "track_record": "docs/track-record.md"
@@ -999,20 +1047,23 @@
     "size_limits_are_configuration_not_delivery_guarantee": true,
     "library_limits": {
       "standard_one_time_founder_2900_5800": 30,
-      "eligible_paid_period_9800_19800": 50
+      "eligible_paid_period_9800_19800": 50,
+      "eligible_paid_period_980_1480_and_corresponding_annual": 10
     },
     "pin_limits": {
       "standard_founder": 5,
       "monthly_2900_5800": 10,
-      "monthly_9800_19800": 20
+      "monthly_9800_19800": 20,
+      "monthly_980_1480_and_corresponding_annual": 3
     },
     "character_sheet_limits": {
       "standard": 1,
       "founder_monthly_2900_5800": 5,
-      "monthly_9800_19800": 10
+      "monthly_9800_19800": 10,
+      "monthly_980_1480_and_corresponding_annual": 1
     },
     "revision_retention": "The current supported revision workflow keeps the source video and the latest completed output; the previous completed version is retired only after the replacement is successfully delivered. Download an earlier completed version before replacing it if needed. Older coexistence examples describe the behavior at the time.",
-    "library_retention": "Library limits are 30 works for standard/one-time/legacy monthly subscription and active JPY 2,900/5,800 monthly plans; 50 for eligible paid-period JPY 9,800/19,800 monthly plans. Pin limits are 5 for standard/one-time/legacy monthly subscription, 10 for active JPY 2,900/5,800 plans and 20 for active JPY 9,800/19,800 plans; Character Sheet limits are 1 for standard, 5 for legacy monthly subscription and 2,900/5,800 plans, 10 for 9,800/19,800 plans. At the normal limit, the oldest eligible unpinned work is retired after successful new delivery, not on failed generation. Pinned or actively edited works are protected; large over-limit or downgrade cases may require confirmation.",
+    "library_retention": "Library / pin / Character Sheet limits during eligible paid periods: monthly JPY 980/1,480 (annual JPY 9,800/14,800): 10/3/1; monthly JPY 2,900/5,800 (annual JPY 29,000/58,000): 30/10/5; monthly JPY 9,800/19,800 (annual JPY 98,000/198,000): 50/20/10. Standard and one-time: 30/5/1; legacy monthly: 30/5/5. Work-count cleanup retires eligible unpinned works after successful new delivery, not upon failed generation; pinned or actively edited works are protected from count-based cleanup. Large overages/downgrades may require confirmation. Works whose creation started on or after December 31, 2026 at 07:29:39 JST are retained for up to 31 days (744 hours) from first delivery. Pinning, revision and re-export do not extend this deadline. Work-count limits may retire eligible unpinned works earlier. Download needed videos in advance. The 31-day deadline does not apply to pre-cutover works; permanent or unlimited retention is not guaranteed.",
     "subtitle_export": {
       "formats": [
         "SRT",
@@ -1085,7 +1136,13 @@
       "nonblocking": true,
       "eligible_customer_end_to_end_verified": false,
       "social_media_outcome_guarantee": false,
-      "data_notice": "https://frameprime.app/legal/fp-hook-ai-notice-v1"
+      "data_notice": "https://frameprime.app/legal/fp-hook-ai-notice-v1",
+      "annual_plan_amounts_jpy": [
+        29000,
+        58000,
+        98000,
+        198000
+      ]
     },
     "pricing_and_use_cases_2026_12_13": {
       "date": "2026-12-13",
@@ -1137,6 +1194,17 @@
       "summary_ja": "2026年12月13日より、料金ページで2分・60分・120分・180分・270分の動画を選び、各プランの付与Creditsで生成可能な本数、残りCredits、不足Creditsを確認できます（必要数は順に1/20/30/40/55 Credits）。価格・付与数・消費式の変更ではありません。用途別ページから実作例、制作開始、対応する2分以内の無料Preview（0 Credits）、料金へ進めます。切り抜きは利用権限のある編集済み素材を使用し、自動切り抜き・他SNS直接URL取り込みを提供するものではありません。",
       "near_limit_evidence_condition": "Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 Credits each) used the same test source made by repeating and concatenating spoken material. It was an individual operator-run test, not 269 minutes of independent conversation, a customer outcome, or a guarantee of exact-limit delivery, speed or quality.",
       "near_limit_evidence_condition_ja": "長尺実績の条件：3.899GB・269分30秒の3モード納品（各55 Credits）は実発話を反復連結した同一検証素材による運営の個別試験です。独立した269分の会話、顧客実績、上限ちょうどの成功や速度・品質の保証ではありません。"
+    },
+    "annual_benefits": "Annual plans have the same work, pin and Character Sheet limits as their corresponding monthly plans during eligible paid periods.",
+    "work_retention": {
+      "cutover_jst": "2026-12-31T07:29:39+09:00",
+      "basis": "FIRST_DELIVERY",
+      "max_days": 31,
+      "max_hours": 744,
+      "pinning_extends": false,
+      "revision_extends": false,
+      "pre_cutover_works_subject_to_31_day_deadline": false,
+      "earlier_count_based_cleanup_possible": true
     }
   },
   "account_closure": {
