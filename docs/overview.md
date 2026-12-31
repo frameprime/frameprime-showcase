@@ -59,7 +59,11 @@ Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 
 
 現行の通常の修正版出力は元動画と最新の完成動画を保持し、新しい修正版が正常に納品された後に旧完成版を整理します。以前の完成版が必要な場合は出力前に保存してください。過去の修正版共存例は当時の仕様です。
 
-ライブラリは通常・買い切り・既存の旧月額契約・月額2,900/5,800円が30作品、有効な支払済み期間の月額9,800/19,800円が50作品。固定作品枠は通常/既存の旧月額契約が5、有効な支払済み期間の月額2,900/5,800円が10、月額9,800/19,800円が20。Character Sheet枠は通常1、既存の旧月額契約と月額2,900/5,800円は5、月額9,800/19,800円は10。通常の上限到達時は新規動画の正常納品後に古い未固定作品を整理します。固定・編集中の作品を保護し、生成失敗時は旧作品を削除しません。既存の大量超過やプラン変更時には確認が必要な場合があります。
+ライブラリの保存作品数・固定枠・キャラクターシート枠は、通常・買い切り30／5／1、既存の旧月額契約30／5／5。有効な支払済み期間の月額980円・1,480円（対応年払い9,800円・14,800円）は10／3／1、月額2,900円・5,800円（年額29,000円・58,000円）は30／10／5、月額9,800円・19,800円（年額98,000円・198,000円）は50／20／10です。件数上限による整理では、新規動画の正常納品後に古い未固定作品を整理します。固定・編集中の作品は件数整理から保護し、生成失敗時は旧作品を削除しません。大量超過やプラン変更時は確認が必要な場合があります。
+
+2026年12月31日7時29分39秒（日本時間）以降に制作を開始した作品は、初回納品から最長31日（744時間）保存されます。固定や修正・再出力で期限は延びません。件数上限による整理で、期限より先に未固定作品が削除される場合があります。必要な動画は早めにダウンロードしてください。切替前の作品には、この31日の期限は適用されません。永久保存・無制限保存を保証するものではありません。
+
+Library / pin / Character Sheet limits during eligible paid periods: monthly JPY 980/1,480 (annual JPY 9,800/14,800): 10/3/1; monthly JPY 2,900/5,800 (annual JPY 29,000/58,000): 30/10/5; monthly JPY 9,800/19,800 (annual JPY 98,000/198,000): 50/20/10. Standard and one-time: 30/5/1; legacy monthly: 30/5/5. Work-count cleanup retires eligible unpinned works after successful new delivery, not upon failed generation; pinned or actively edited works are protected from count-based cleanup. Large overages/downgrades may require confirmation. Works whose creation started on or after December 31, 2026 at 07:29:39 JST are retained for up to 31 days (744 hours) from first delivery. Pinning, revision and re-export do not extend this deadline. Work-count limits may retire eligible unpinned works earlier. Download needed videos in advance. The 31-day deadline does not apply to pre-cutover works; permanent or unlimited retention is not guaranteed.
 
 共通用語辞書の文脈に応じた表記補正、生成中の対象動画の予約Credit表示、長時間編集時の動画アクセスURL更新、ダークモードの文字・料金カード・案内画面の改善を本番適用済みです。共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。共通用語辞書・生成中予約表示の最新版新規生成E2Eと本番の実時間経過URL更新は未確認です。
 
