@@ -1,5 +1,11 @@
 # 実績・検証結果
 
+## Library playback improvements — January 1, 2027 JST
+
+Library playback improvements (January 1, 2027 JST): the Library loads the work list before requesting video media and prioritizes the selected video. If a temporary playback URL expires, the Library can obtain a new URL and restore playback position. In individual operator-run production checks, an existing 4h 29m 59s 1080p video reached its first frame after pressing Play in 2.44 seconds on desktop Chrome, 2.76 seconds at 375 px and 3.05 seconds at 390 px in Chrome responsive mode. A paused seek to 10:00 after natural URL expiry was also confirmed for one existing video at 390 px. These are browser measurements, not physical-phone tests, a general performance guarantee, or video-generation timings. The improvement does not change video quality, generation Credit charges or authentication requirements.
+
+ライブラリの再生改善（2027年1月1日 JST）：作品一覧を動画本体より先に読み込み、選択した動画の再生を優先します。一時的な再生URLの期限が切れた場合は再取得し、再生位置を復元できるようにしました。運営による個別の本番確認では、既存の4時間29分59秒・1080p動画で再生ボタンを押してから最初の映像が表示されるまで、PC Chromeで2.44秒、Chromeのスマホ幅375pxで2.76秒、390pxで3.05秒でした。390pxでは、既存作品1本でURLの自然失効後に一時停止状態から10分地点へのシークも確認しました。スマホ実機での測定、全環境での速度保証、動画生成時間を示すものではありません。画質・生成時のCredit消費条件・認証要件は変更していません。
+
 ## 約1時間の英語動画を3種類の字幕で全編納品（2026年12月29日）
 
 同じ59分59秒の英語動画から、発話を英語で追える原語字幕、韓国語で読める翻訳字幕、英語と韓国語を見比べられる二言語字幕の3本を制作しました。3本とも冒頭から最後まで59分59秒のフルHD動画（1920×1080、30fps）として納品しました。
