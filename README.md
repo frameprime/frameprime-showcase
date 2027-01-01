@@ -1,5 +1,11 @@
 # FramePrime product overview
 
+**FramePrime v0.1.4 · 2027-01-01**
+
+New monthly plans start at JPY 980 and JPY 1,480. Annual billing and larger Credit allowances at unchanged prices for four monthly plans and four one-time packs apply to new purchases after the December 31, 2026 switch. Existing contracts and granted balances are unchanged. Users can return to generation progress from Home. The Library prioritizes the selected video and can restore playback position after a temporary URL expires.
+
+月額980円・1,480円と年払いを新設し、従来の月額4種と買い切り4種は価格を据え置いて付与するCreditsを増やしました。新料金は2026年12月31日の販売切り替え後の新規申込が対象です。既存契約と付与済み残高は維持されます。HOMEなどから生成状況に戻れるようになり、ライブラリでは選んだ動画の読み込みを優先し、再生用URLの期限切れ時に再生位置を復元できるようになりました。
+
 **AI video production OS**
 
 Prepare publication-ready videos with captions, translation and social post copy. FramePrime connects source intake, supported production settings, completed-video review and post preparation in a dedicated GUI.
@@ -103,7 +109,7 @@ Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 
 
 AI動画制作OS｜動画を、作って終わりにしない。
 
-**製品Version：v0.1.3（2026年12月27日・マイ辞書・字幕ファイルの書き出し） · 初回v0.0.1公開：2026年11月22日11:22 JST（X正式ローンチ）**
+**製品Version：v0.1.4（2027年1月1日・料金改定、生成画面への復帰、ライブラリ再生の改善） · 初回v0.0.1公開：2026年11月22日11:22 JST（X正式ローンチ）**
 
 [公式サイトで始める](https://frameprime.app/) · [実際の制作例と使い方](https://frameprime.app/features/guide/) · [よくある質問](docs/faq.md) · [料金とCredits](docs/credits-and-revisions.md) · [実績・検証結果](docs/track-record.md)
 
@@ -193,7 +199,7 @@ Claudeなどにも、外部ツールを組み合わせて動画編集を進め�
 
 **動画を入れる → AIが字幕・動画制作を支援 → 完成動画と投稿準備を確認する。** 対応する制作フローでは、SNS向けキャプション案・ハッシュタグ・投稿前チェックリストも利用できます。投稿操作はご自身で行い投稿後は取得できたXの実測結果などを振り返れます。
 
-Original Voiceは**元の音声言語を保った字幕**を作るフローです。選択言語字幕は日本語・English・韓国語に対応し、2言語同時字幕は対応する固定3組を選べます。詳しくは「v0.1.3の機能・保存条件」をご確認ください。対応機能や出力内容は制作方法によって異なります。
+Original Voiceは**元の音声言語を保った字幕**を作るフローです。選択言語字幕は日本語・English・韓国語に対応し、2言語同時字幕は対応する固定3組を選べます。詳しくは「v0.1.4の機能・保存条件」をご確認ください。対応機能や出力内容は制作方法によって異なります。
 
 **① 動画を選ぶ**
 
@@ -234,7 +240,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 - スマートフォンだけでの細かな編集（StudioはPC専用です）
 - 利用する権利のない動画の加工
 
-## v0.1.3の機能・保存条件
+## v0.1.4の機能・保存条件
 
 2026年11月28日初版・12月15日更新。
 
@@ -256,9 +262,9 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 
 ## 現在の提供状況（公開状態と確認済みの範囲）
 
-| 項目 | 2026年12月27日現在（v0.1.3、個別実績日は各行に記載） |
+| 項目 | 2027年1月1日現在（v0.1.4、個別実績日は各行に記載） |
 | --- | --- |
-| 現行製品Version | v0.1.3（2026-12-27公開） |
+| 現行製品Version | v0.1.4（2027-01-01公開） |
 | 標準配置のMP4入力 | 最大270分・4GB。無料翻訳PreviewのMP4入力は2分以内・400MB以下 |
 | 完成動画・修正版 | 1ファイル最大5GB |
 | 初回公開 | v0.0.1を2026年11月22日11:22 JSTにXで正式告知（Owner確認） |
@@ -331,7 +337,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 **FramePrimeで、あなたも動画クリエイターに。**
 
 - **Official Website:** https://frameprime.app
-- **Version:** v0.1.3（2026年12月27日・マイ辞書・字幕ファイルの書き出し）
+- **Version:** v0.1.4 (January 1, 2027)
 - **Public launch:** November 22, 2026 at 11:22 JST（X告知完了。機能別の実利用証拠は別管理）
 - **Official X:** https://x.com/FramePrimeOS
 - **Developer X:** https://x.com/FramePrimeDev

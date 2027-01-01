@@ -7,7 +7,7 @@
     "x": "https://x.com/FramePrimeOS",
     "developer_x": "https://x.com/FramePrimeDev"
   },
-  "product_version": "v0.1.3",
+  "product_version": "v0.1.4",
   "summary": "FramePrime is an AI video creation OS: upload a video or enter a supported X video URL, select settings in a dedicated GUI, use supported editing and original-language, selected-language or dual captions, review the result and prepare social posting without writing complex prompts.",
   "product_value": "A dedicated GUI connects video upload, supported video editing and subtitles, output review and social posting preparation, reducing the need to assemble complex prompts or multiple tools. Supported X video URL intake is available to authenticated users. Available observed X post results can inform later videos. Current caption modes are Original Voice, Translated Captions and Dual Captions; Japanese, English and Korean are the translation targets.",
   "existing_x_url_intake": {
@@ -96,7 +96,7 @@
   },
   "release_status": {
     "stage": "PUBLIC_LAUNCHED",
-    "product_version": "v0.1.3",
+    "product_version": "v0.1.4",
     "public_launch_at_jst": "2026-11-22T11:22:00+09:00",
     "public_launch_announced_on": "X",
     "public_launch_basis": "OWNER_CONFIRMED",
@@ -109,7 +109,7 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2026-12-27",
+    "public_showcase_updated_date": "2027-01-01",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "LIMITED_MONTHLY_SOURCE_OPENING_OPT_IN",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_4_GB",
@@ -142,7 +142,7 @@
       "comparison_limitation": "Individual operator-run comparison on the same 33:24 Original Voice source with CTA off; approximately 18:00 to 13:52 (23% shorter). The AI runs produced different cue counts, not a guarantee for every input or mode.",
       "translation_modes_release_announcement_included": false
     },
-    "current_os_facts_date": "2026-12-27",
+    "current_os_facts_date": "2027-01-01",
     "v010_product_update": {
       "date": "2026-11-30",
       "scope": "Multilingual captions (Japanese, English and Korean; three dual-language pairs), longer input acceptance, measured generation acceleration, supported zero-additional-Credit revisions, mobile simplified subtitle editing, library organization, public production examples and customer account/payment reliability improvements.",
@@ -195,6 +195,11 @@
       "standard_mp4_input_limit": "270 minutes and 4 GB",
       "maximum_duration_credits": 55,
       "x_announcement_status": "NOT_YET_SENT"
+    },
+    "v014_product_update": {
+      "date": "2027-01-01",
+      "scope_ja": "月額980円・1,480円と年払いを新設し、従来の月額4種と買い切り4種は価格を据え置いて付与するCreditsを増やしました。新料金は2026年12月31日の販売切り替え後の新規申込が対象です。既存契約と付与済み残高は維持されます。HOMEなどから生成状況に戻れるようになり、ライブラリでは選んだ動画の読み込みを優先し、再生用URLの期限切れ時に再生位置を復元できるようになりました。",
+      "scope_en": "New monthly plans start at JPY 980 and JPY 1,480. Annual billing and larger Credit allowances at unchanged prices for four monthly plans and four one-time packs apply to new purchases after the December 31, 2026 switch. Existing contracts and granted balances are unchanged. Users can return to generation progress from Home. The Library prioritizes the selected video and can restore playback position after a temporary URL expires."
     }
   },
   "public_launch_evidence": {
@@ -1040,7 +1045,7 @@
   },
   "current_os_features": {
     "checked_date": "2026-12-07",
-    "product_version": "v0.1.3",
+    "product_version": "v0.1.4",
     "max_standard_mp4_input_duration_seconds": 16200,
     "input_size_limit_bytes": 4000000000,
     "completed_output_size_limit_bytes": 5000000000,
@@ -1341,7 +1346,7 @@
     "url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/edit",
     "plain_text_url": "https://docs.google.com/document/d/1rhW0Cq4nQQMOahBrVJlyoB-bM1QycW8WTfs8h_PB61o/export?format=txt",
     "role": "Consolidated external-facing public facts; this repository is a public showcase and machine-readable discovery surface.",
-    "product_version": "v0.1.3",
+    "product_version": "v0.1.4",
     "official_html_url": "https://frameprime.app/public-canonical/",
     "official_text_url": "https://frameprime.app/public-canonical.txt"
   },

@@ -1,5 +1,11 @@
 # Overview
 
+**FramePrime v0.1.4 · 2027-01-01**
+
+New monthly plans start at JPY 980 and JPY 1,480. Annual billing and larger Credit allowances at unchanged prices for four monthly plans and four one-time packs apply to new purchases after the December 31, 2026 switch. Existing contracts and granted balances are unchanged. Users can return to generation progress from Home. The Library prioritizes the selected video and can restore playback position after a temporary URL expires.
+
+月額980円・1,480円と年払いを新設し、従来の月額4種と買い切り4種は価格を据え置いて付与するCreditsを増やしました。新料金は2026年12月31日の販売切り替え後の新規申込が対象です。既存契約と付与済み残高は維持されます。HOMEなどから生成状況に戻れるようになり、ライブラリでは選んだ動画の読み込みを優先し、再生用URLの期限切れ時に再生位置を復元できるようになりました。
+
 2026年12月27日、FramePrime v0.1.3を本番公開しました。共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。対応する完成動画や出力済みの修正版から、字幕の文章と表示時刻を保存できます。動画編集ソフトにはSRT、Web動画にはWebVTT（画面ではVTT）が使えます。Dual Captionsは2言語一括・言語別に対応。再生成や追加のCreditは不要です。無料翻訳Previewは対象外です。
 
 FramePrime v0.1.3 was deployed on December 27, 2026. Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. Export caption text and timing from supported finished videos and completed revisions. Use SRT in compatible video editors or WebVTT (shown as VTT) in compatible web players. Dual Captions lets you save both languages together or separately. No regeneration or additional Credits are required. Free translation previews are excluded.
@@ -69,7 +75,7 @@ Library / pin / Character Sheet limits during eligible paid periods: monthly JPY
 
 個別の自社本番検証であり、一般顧客・第三者による利用実績や全素材の成功率ではありません。
 
-**FramePrime v0.1.3（2026-12-27）** — 動画生成は最大270分・4GBまで（標準配置のMP4ファイル入力）。同一の33分24秒の素材によるOriginal Voice本番検証で、総処理時間18分00秒→13分52秒（約23％短縮）を確認しました。
+**FramePrime v0.1.4（2027-01-01）** — 動画生成は最大270分・4GBまで（標準配置のMP4ファイル入力）。同一の33分24秒の素材によるOriginal Voice本番検証で、総処理時間18分00秒→13分52秒（約23％短縮）を確認しました。
 
 **v0.0.3（2026-11-25）の改善：** 描画前FPS正規化、映像品質検査、描画停止時の回復と修正経路を改善。同一元動画の本番事例で画像CTA付き生成・字幕修正に成功しました。[実績と範囲](../README.md#v003--動画生成の安定性字幕品質を強化2026-11-25)
 
