@@ -8,7 +8,7 @@
     "developer_x": "https://x.com/FramePrimeDev"
   },
   "product_version": "v0.1.4",
-  "summary": "FramePrime is an AI video creation OS: upload a video or enter a supported X video URL, select settings in a dedicated GUI, use supported editing and original-language, selected-language or dual captions, review the result and prepare social posting without writing complex prompts.",
+  "summary": "FramePrime creates captioned videos from MP4 files and supported X video URLs. Users can choose Original Voice, Translated Captions or Dual Captions, review the video and prepare social posts.",
   "product_value": "A dedicated GUI connects video upload, supported video editing and subtitles, output review and social posting preparation, reducing the need to assemble complex prompts or multiple tools. Supported X video URL intake is available to authenticated users. Available observed X post results can inform later videos. Current caption modes are Original Voice, Translated Captions and Dual Captions; Japanese, English and Korean are the translation targets.",
   "existing_x_url_intake": {
     "status": "EXISTING_FEATURE",
@@ -153,12 +153,12 @@
     "longform_public_scope_date": "2026-12-07",
     "v013_product_update": {
       "date": "2026-12-27",
-      "scope_ja": "共通用語辞書は管理者が管理します。利用者は「マイ辞書」に人名や専門用語を登録し、動画ごとに辞書を選べます。対応する完成動画や出力済みの修正版から、字幕の文章と表示時刻を保存できます。動画編集ソフトにはSRT、Web動画にはWebVTT（画面ではVTT）が使えます。Dual Captionsは2言語一括・言語別に対応。再生成や追加のCreditは不要です。無料翻訳Previewは対象外です。",
+      "scope_ja": "Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. Export caption text and timing from supported finished videos and completed revisions. Use SRT in compatible video editors or WebVTT (shown as VTT) in compatible web players. Dual Captions lets you save both languages together or separately. No regeneration or additional Credits are required. Free translation previews are excluded.",
       "scope_en": "Administrators manage the shared glossary. Users can add names and technical terms to personal dictionaries and select one for each video. Export caption text and timing from supported finished videos and completed revisions. Use SRT in compatible video editors or WebVTT (shown as VTT) in compatible web players. Dual Captions lets you save both languages together or separately. No regeneration or additional Credits are required. Free translation previews are excluded."
     },
     "v012_product_update": {
       "date": "2026-12-15",
-      "scope_ja": "2026年12月15日、FramePrime v0.1.2を本番公開しました。メール認証後の初回利用導線、目的別の同意、無料翻訳Previewと投稿文確認の改善を含みます。同日、運営者による通常認証の短尺MP4実利用で、最新規約・目的別同意、Translated Captions（英語）の生成・納品・再生・ダウンロードと1 Creditの精算を確認しました。失敗した先行試行は0 Credits、投稿文確認は要レビュー表示を確認しました。無料翻訳Previewも同日、運営者による通常認証の本番実利用で、MP4直接アップロード（18.333秒、英語字幕）と対応するX動画URL（11.072秒、日本語字幕）の両方について、翻訳字幕表示・動画再生・各0 Creditsを確認しました。個別の運営者試験であり、全条件や一般利用者の実績を示すものではありません。料金・Credit条件、字幕3モード、標準MP4入力4GB／270分、完成・修正版5GBの上限は維持しています。",
+      "scope_ja": "On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. On the same day, an operator-run short MP4 test through the regular authenticated flow confirmed current terms and purpose-specific consent, English Translated Captions creation, delivery, playback, download and settlement of 1 Credit. The preceding failed attempt consumed 0 Credits; the post-copy review returned a needs-review status. On the same day, separate operator-run tests through the regular authenticated production flow confirmed translation caption display, video playback and 0 Credits each for free translation Preview via direct MP4 upload (18.333-second input, English captions) and a supported X video URL (11.072-second input, Japanese captions). These individual operator tests do not establish acceptance under all conditions or general-user outcomes. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.",
       "scope_en": "On December 15, 2026, FramePrime v0.1.2 was deployed to production, including improvements to the post-email-verification onboarding flow, purpose-specific consent, free translation Preview and post-copy review. On the same day, an operator-run short MP4 test through the regular authenticated flow confirmed current terms and purpose-specific consent, English Translated Captions creation, delivery, playback, download and settlement of 1 Credit. The preceding failed attempt consumed 0 Credits; the post-copy review returned a needs-review status. On the same day, separate operator-run tests through the regular authenticated production flow confirmed translation caption display, video playback and 0 Credits each for free translation Preview via direct MP4 upload (18.333-second input, English captions) and a supported X video URL (11.072-second input, Japanese captions). These individual operator tests do not establish acceptance under all conditions or general-user outcomes. Pricing, Credit rules, the three caption modes, the standard MP4 input limit of 4 GB / 270 minutes and the 5 GB completed/revised output limit remain unchanged.",
       "authenticated_production_acceptance": "LIMITED_OPERATOR_SHORT_TRANSLATED_CAPTIONS_AND_INDEPENDENT_MP4_X_PREVIEW_VERIFIED",
       "authenticated_short_generation_evidence": {
@@ -198,7 +198,7 @@
     },
     "v014_product_update": {
       "date": "2027-01-01",
-      "scope_ja": "月額980円・1,480円と年払いを新設し、従来の月額4種と買い切り4種は価格を据え置いて付与するCreditsを増やしました。新料金は2026年12月31日の販売切り替え後の新規申込が対象です。既存契約と付与済み残高は維持されます。HOMEなどから生成状況に戻れるようになり、ライブラリでは選んだ動画の読み込みを優先し、再生用URLの期限切れ時に再生位置を復元できるようになりました。",
+      "scope_ja": "New monthly plans start at JPY 980 and JPY 1,480. Annual billing and larger Credit allowances at unchanged prices for four monthly plans and four one-time packs apply to new purchases after the December 31, 2026 switch. Existing contracts and granted balances are unchanged. Users can return to generation progress from Home. The Library prioritizes the selected video and can restore playback position after a temporary URL expires.",
       "scope_en": "New monthly plans start at JPY 980 and JPY 1,480. Annual billing and larger Credit allowances at unchanged prices for four monthly plans and four one-time packs apply to new purchases after the December 31, 2026 switch. Existing contracts and granted balances are unchanged. Users can return to generation progress from Home. The Library prioritizes the selected video and can restore playback position after a temporary URL expires."
     },
     "v014_post_preparation_growth_update": {
@@ -210,9 +210,9 @@
       "independent_character_sheet_update": {
         "date_jst": "2027-01-02",
         "scope": "January 2, 2027 JST: confirmed independent character sheets are now connected to main and self-reply draft generation for the authenticated owner's default (or sole) X destination. Tone, emoji preference and configured endings are applied; emoji count and fixed endings are checked. Other destinations retain their own settings. Draft length follows source evidence rather than padding short videos.",
-        "scope_ja": "2027年1月2日：確定済みの独立キャラクターシートを、同じログイン所有者の既定（または唯一の）X投稿先の本文・自己リプライ生成に接続しました。口調・絵文字・指定語尾を反映し、絵文字数・固定語尾を品質確認します。他の投稿先には混在させません。短い動画は根拠量に応じた原稿とし、長文のための水増しは行いません。",
+        "scope_ja": "January 2, 2027 JST: confirmed independent character sheets are now connected to main and self-reply draft generation for the authenticated owner's default (or sole) X destination. Tone, emoji preference and configured endings are applied; emoji count and fixed endings are checked. Other destinations retain their own settings. Draft length follows source evidence rather than padding short videos.",
         "verification": "Isolated regression and live configuration/source readback confirmed the three separate bindings; no new paid video generation was run for this change. Long-source draft quality and routine-use outcome learning remain under evaluation.",
-        "verification_ja": "隔離回帰・本番設定と配備ソースの読戻しで独立した3設定の接続を確認。今回の変更後の新規実生成、長尺動画の長文品質および成果学習は今後の実運用で確認します。"
+        "verification_ja": "Isolated regression and live configuration/source readback confirmed the three separate bindings; no new paid video generation was run for this change. Long-source draft quality and routine-use outcome learning remain under evaluation."
       }
     }
   },
@@ -743,7 +743,7 @@
   "monthly_plan_cancellation": {
     "checked_date": "2026-12-25",
     "applies_to": "Current monthly plans: JPY 980, 1,480, 2,900, 5,800, 9,800 and 19,800. Annual contracts auto-renew yearly and have separate annual terms.",
-    "entry": "My Page > クレジット / プラン (Credits / Plan) > 契約を管理 (Manage subscription)",
+    "entry": "My Page > Credits / Plan > Manage subscription",
     "cancel_by": "The day before the next renewal date",
     "benefits_continue_until": "End of the current period",
     "granted_credits_expire": false,
@@ -751,7 +751,7 @@
     "legacy_monthly_contract_credits": "Separate terms",
     "cancellation_deletes_account": false
   },
-  "summary_ja": "FramePrimeは、動画の取り込みからAI編集・字幕・SNS投稿文の準備までを、専用画面で進められるWebサービス（AI動画制作OS）です。動画ファイルのアップロードまたは対応するX動画URLから始められます。X動画URL取り込みは2026年11月24日に復旧しました。権利・取得条件があります。",
+  "summary_ja": "FramePrime creates captioned videos from MP4 files and supported X video URLs. Users can choose Original Voice, Translated Captions or Dual Captions, review the video and prepare social posts.",
   "current_usage_guidance": {
     "checked_date": "2026-12-07",
     "signup_bonus_credits": 10,
@@ -845,7 +845,7 @@
       "as_of_jst": "2026-11-29",
       "product_version": "v0.0.4",
       "evidence_type": "operator_run_production_examples",
-      "time_definition": "受付から完成動画の納品まで。待機時間を含む個別計測を分単位に丸めた値。",
+      "time_definition": "Rounded minutes from submission to final delivery, including queue time, for each individual run.",
       "rows": [
         {
           "source_duration": "7:32",
@@ -1138,7 +1138,7 @@
       "official_home": "https://frameprime.app/",
       "creation_guide": "https://frameprime.app/features/guide/",
       "summary": "On December 6, 2026, the official Home page was redesigned around the video creation entry point and three caption-mode cards. Signed-in navigation follows the existing account menu. Detailed instructions and completed examples remain in the official creation guide. This interface update does not change pricing, input limits, or caption modes.",
-      "summary_ja": "2026年12月6日に公式Homeを刷新しました。「動画生成を試す」から制作を開始でき、ログイン後はHomeと動画生成などのメニューを使い分けられます。3種類の字幕モードを選ぶ入口を用意し、詳細な使い方・完成作例は公式制作ガイドに掲載しています。今回の画面更新による料金・動画受付条件・字幕モードの変更はありません。",
+      "summary_ja": "On December 6, 2026, the official Home page was redesigned around the video creation entry point and three caption-mode cards. Signed-in navigation follows the existing account menu. Detailed instructions and completed examples remain in the official creation guide. This interface update does not change pricing, input limits, or caption modes.",
       "evidence": {
         "public_anonymous_browser": "DESKTOP_AND_MOBILE_VIEWPORTS_VERIFIED",
         "authenticated_navigation": "ISOLATED_BROWSER_FIXTURES",
@@ -1206,29 +1206,29 @@
       "use_case_pages": [
         {
           "label": "Gaming commentary, VTubers, live and long-form archives",
-          "label_ja": "ゲーム実況・VTuber・LIVE・長尺配信",
+          "label_ja": "Gaming commentary, VTubers, live and long-form archives",
           "url": "https://frameprime.app/features/long-video/"
         },
         {
           "label": "Translation and bilingual captions",
-          "label_ja": "海外向け翻訳字幕",
+          "label_ja": "Translation and bilingual captions",
           "url": "https://frameprime.app/features/dual-subtitles/"
         },
         {
           "label": "X videos, pre-edited clips and compilations",
-          "label_ja": "X動画・編集済み切り抜き・総集編",
+          "label_ja": "X videos, pre-edited clips and compilations",
           "url": "https://frameprime.app/features/x-video-subtitles/"
         },
         {
           "label": "Creation guide and actual samples",
-          "label_ja": "制作ガイド・実完成動画",
+          "label_ja": "Creation guide and actual samples",
           "url": "https://frameprime.app/features/guide/"
         }
       ],
       "summary": "Since December 13, 2026, the pricing page lets users choose 2, 60, 120, 180 or 270 minutes (1, 20, 30, 40 or 55 Credits respectively) and see the number of videos a plan grant can cover, remaining Credits and any shortage. Prices, grants and the billing formula are unchanged. The use-case pages link to actual examples, creation, eligible free translation Preview (up to two minutes, 0 Credits) and pricing. Use rights-cleared, pre-edited clips; automatic clipping and direct imports from other social platforms are not offered.",
-      "summary_ja": "2026年12月13日より、料金ページで2分・60分・120分・180分・270分の動画を選び、各プランの付与Creditsで生成可能な本数、残りCredits、不足Creditsを確認できます（必要数は順に1/20/30/40/55 Credits）。価格・付与数・消費式の変更ではありません。用途別ページから実作例、制作開始、対応する2分以内の無料Preview（0 Credits）、料金へ進めます。切り抜きは利用権限のある編集済み素材を使用し、自動切り抜き・他SNS直接URL取り込みを提供するものではありません。",
+      "summary_ja": "Since December 13, 2026, the pricing page lets users choose 2, 60, 120, 180 or 270 minutes (1, 20, 30, 40 or 55 Credits respectively) and see the number of videos a plan grant can cover, remaining Credits and any shortage. Prices, grants and the billing formula are unchanged. The use-case pages link to actual examples, creation, eligible free translation Preview (up to two minutes, 0 Credits) and pricing. Use rights-cleared, pre-edited clips; automatic clipping and direct imports from other social platforms are not offered.",
       "near_limit_evidence_condition": "Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 Credits each) used the same test source made by repeating and concatenating spoken material. It was an individual operator-run test, not 269 minutes of independent conversation, a customer outcome, or a guarantee of exact-limit delivery, speed or quality.",
-      "near_limit_evidence_condition_ja": "長尺実績の条件：3.899GB・269分30秒の3モード納品（各55 Credits）は実発話を反復連結した同一検証素材による運営の個別試験です。独立した269分の会話、顧客実績、上限ちょうどの成功や速度・品質の保証ではありません。"
+      "near_limit_evidence_condition_ja": "Long-form evidence: the 3.899 GB, 269-minute-30-second, three-mode delivery (55 Credits each) used the same test source made by repeating and concatenating spoken material. It was an individual operator-run test, not 269 minutes of independent conversation, a customer outcome, or a guarantee of exact-limit delivery, speed or quality."
     },
     "annual_benefits": "Annual plans have the same work, pin and Character Sheet limits as their corresponding monthly plans during eligible paid periods.",
     "work_retention": {
@@ -1397,8 +1397,8 @@
     "authenticated_production_acceptance": "PARTIAL_SHORT_ORIGINAL_VOICE_VERIFIED_FULL_ACCEPTANCE_PENDING",
     "product_version_unchanged": true,
     "pricing_and_credit_rules_unchanged": true,
-    "scope_ja": "2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。",
-    "scope_en": "On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. At the time of that deployment, product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit were unchanged. This is not a full timeline editor or a guarantee for every source."
+    "scope_ja": "On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. At the time of that deployment, product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit were unchanged. This is not a full timeline editor or a guarantee for every source. The public interface does not offer these controls.",
+    "scope_en": "On December 14, 2026, video decoration settings (opening/ending, background music and sound effects, source-audio volume, logos, caption styling and reusable decoration templates) were deployed to production. In addition to isolated verification, an operator-run short Original Voice production test through the regular authenticated user flow confirmed template saving and reloading, delivery of a 20.334-second decorated video from an 18.333-second input, Library playback and download, and supported revision and re-export. Initial creation consumed 1 Credit; the supported revision consumed 0 additional Credits. This individual test does not establish acceptance under all conditions or results for general users. At the time of that deployment, product version v0.1.1, the three caption modes, pricing and Credit rules, the 4 GB / 270-minute standard MP4 input limit and 5 GB completed/revised output limit were unchanged. This is not a full timeline editor or a guarantee for every source. The public interface does not offer these controls."
   },
   "onboarding": {
     "status": "AVAILABLE",
@@ -1440,6 +1440,6 @@
       "generation_time_measurement": false
     },
     "scope_en": "Library playback improvements (January 1, 2027 JST): the Library loads the work list before requesting video media and prioritizes the selected video. If a temporary playback URL expires, the Library can obtain a new URL and restore playback position. In individual operator-run production checks, an existing 4h 29m 59s 1080p video reached its first frame after pressing Play in 2.44 seconds on desktop Chrome, 2.76 seconds at 375 px and 3.05 seconds at 390 px in Chrome responsive mode. A paused seek to 10:00 after natural URL expiry was also confirmed for one existing video at 390 px. These are browser measurements, not physical-phone tests, a general performance guarantee, or video-generation timings. The improvement does not change video quality, generation Credit charges or authentication requirements.",
-    "scope_ja": "ライブラリの再生改善（2027年1月1日 JST）：作品一覧を動画本体より先に読み込み、選択した動画の再生を優先します。一時的な再生URLの期限が切れた場合は再取得し、再生位置を復元できるようにしました。運営による個別の本番確認では、既存の4時間29分59秒・1080p動画で再生ボタンを押してから最初の映像が表示されるまで、PC Chromeで2.44秒、Chromeのスマホ幅375pxで2.76秒、390pxで3.05秒でした。390pxでは、既存作品1本でURLの自然失効後に一時停止状態から10分地点へのシークも確認しました。スマホ実機での測定、全環境での速度保証、動画生成時間を示すものではありません。画質・生成時のCredit消費条件・認証要件は変更していません。"
+    "scope_ja": "Library playback improvements (January 1, 2027 JST): the Library loads the work list before requesting video media and prioritizes the selected video. If a temporary playback URL expires, the Library can obtain a new URL and restore playback position. In individual operator-run production checks, an existing 4h 29m 59s 1080p video reached its first frame after pressing Play in 2.44 seconds on desktop Chrome, 2.76 seconds at 375 px and 3.05 seconds at 390 px in Chrome responsive mode. A paused seek to 10:00 after natural URL expiry was also confirmed for one existing video at 390 px. These are browser measurements, not physical-phone tests, a general performance guarantee, or video-generation timings. The improvement does not change video quality, generation Credit charges or authentication requirements."
   }
 }

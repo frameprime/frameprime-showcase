@@ -1,44 +1,17 @@
-# Subtitle Quality and Source-grounded Audio Safety
+# Caption coverage and audio checks
 
-FramePrime separates subtitle generation from subtitle presentation quality and from audio-evidence safety.
+A caption can fail in two ways. It can omit words the speaker said or add words the audio does not support. FramePrime checks both the transcript and its presentation.
 
-## Subtitle coverage
+## Coverage
 
-FramePrime includes a **coverage completeness** contract intended to reduce missing trusted linguistic content in the final presentation.
+The service compares supported speech with the cues that reach the rendered video. Timing, line wrapping and placement can hide text even when the transcript is complete.
 
-The goal is not merely to generate subtitle text, but to verify that required trusted content is represented in the delivered presentation.
+## Placement
 
-## Collision avoidance
+Where supported, FramePrime can move a caption away from an occupied part of the frame. The dedicated check for existing embedded captions has a two-minute scope. Review scenes with changing layouts or overlapping text.
 
-FramePrime also includes **collision avoidance** for subtitle / telop presentation.
+## Audio
 
-When a preferred subtitle position conflicts with important visual content, the presentation layer can move the text to a safer lane rather than treating one fixed position as mandatory.
+The review distinguishes speech, singing and intervals without enough evidence. It can withhold uncertain text or stop processing when it cannot establish coverage. Check the finished output against the recording, especially around music and changes of speaker.
 
-This is a rendering/presentation concern and remains separate from semantic authoring.
-
-## Source-grounded audio safety
-
-FramePrime uses source-grounded audio / transcript safety boundaries rather than assuming every audio window can safely become subtitle text.
-
-At a high level, the system distinguishes evidence classes such as:
-
-- SPEECH
-- SONG
-- NONE / insufficient supported content
-
-The important public principle is:
-
-**When source evidence is insufficient or ambiguous, FramePrime prefers fail-closed behavior over fabricating unsupported subtitles.**
-
-## Why this matters
-
-A subtitle system can fail in two different ways:
-
-1. **semantic failure** — writing text the source does not support,
-2. **presentation failure** — placing valid text poorly or omitting required content.
-
-FramePrime treats these as separate quality problems.
-
-## Public disclosure boundary
-
-This document intentionally does not publish private classifier thresholds, provider-routing details, challenge budgets, prompt text, or internal safety payloads.
+[Quality checks](safety-and-quality.md) · [Studio corrections](studio.md)

@@ -1,46 +1,17 @@
-# Video Analysis and Evidence
+# Video analysis
 
-FramePrime separates **video creation authority**, **final-render structure evidence**, and **semantic analysis**.
+FramePrime distinguishes what appears in the finished video from how viewers respond after publication. Each observation answers a different question.
 
-That separation is intentional: useful analysis should not become a new failure dependency for video generation.
+| Source | Example | Use |
+| --- | --- | --- |
+| Finished video | First visual change, static opening and frame changes | Inspect the opening and identify a moment to review. |
+| Source video | Optional evaluation of the first three seconds | Consider a suggestion for a later edit. |
+| Published post | Views, watch time or shares where available | Compare similar posts for the same destination and time window. |
 
-**Current status (2026-12-10): limited monthly AI video evaluation.** Since December 10, 2026, eligible subscribers to the current monthly plans starting at JPY 2,900 may opt in to AI evaluation and improvement suggestions for the first three seconds of the source video after successful delivery, at no additional Credit charge. Separate consent for Google Gemini processing is required. Caption creation and translation remain independent. Legacy JPY 980/month, one-time purchases and the one-time beta trial are excluded. Eligible-customer end-to-end use is not yet verified; evaluation does not guarantee social media outcomes. https://frameprime.app/legal/fp-hook-ai-notice-v1 The broader legacy semantic-analysis design is not resumed.
+## Optional opening review
 
-## Layer 1 — Final-render structure evidence
+Eligible subscribers on tiers equivalent to JPY 2,900 per month or above can opt in to an assessment of the source opening after delivery. It requires [separate consent for Google Gemini processing](https://frameprime.app/legal/fp-hook-ai-notice-v1) and costs no additional Credits. The entry tiers, legacy JPY 980 plan, one-time purchases and beta trial do not qualify.
 
-FramePrime can describe observable structure in the delivered video, including:
+This review has no control over caption generation, translation or delivery. Its limited scope does not cover the rest of the recording. The available tests do not establish a typical customer outcome or a change in reach.
 
-- **3s Hook**
-- **Opening Static**
-- **First Visual Change**
-- **Frame Change**
-- **Visual Evidence**
-
-The opening can be reviewed using the delivered video.
-
-## Optional monthly AI evaluation — source opening
-
-The opt-in monthly feature evaluates the first three seconds of the source video after successful delivery and provides advisory improvements. It is independent of creation and delivery; broader legacy analysis is not resumed.
-
-Evaluation does not guarantee views, followers or engagement; eligible customer end-to-end use has not yet been verified.
-
-## Growth relationship
-
-Growth combines:
-
-1. available post-performance KPI evidence,
-2. final-render structure evidence,
-3. semantic/content analysis only when available; the opt-in monthly source-opening evaluation is available in a limited scope,
-4. the user's own historical baseline.
-
-The system keeps these evidence types distinct instead of collapsing them into a single unexplained “AI score.”
-
-## Important distinction
-
-It would be inaccurate to summarize FramePrime as:
-
-> “Gemini decides whether the first three seconds are a good hook.”
-
-A more accurate description is:
-
-> FramePrime separates final-render opening/structure evidence from optional semantic analysis. The opt-in monthly feature evaluates the source opening three seconds without controlling delivery. Broader legacy analysis is not resumed.
+[Growth](growth.md) · [Quality evaluation](decision-observability.md)

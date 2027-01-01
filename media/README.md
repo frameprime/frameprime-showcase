@@ -1,26 +1,18 @@
-# Media Inventory
+# Media inventory
 
-This directory contains media assets used by the public FramePrime documentation showcase. The logo is the official FramePrime brand. The hero graphic is an illustrative product visual, while the Original Voice before/after screenshot below comes from the public FramePrime site as of 2026-11-22. The superseded product-surfaces composite showed historical Fuuri-era video footage and is no longer an active public example.
+The files in this directory document the brand, sample output and a recorded workflow. They retain their original paths.
 
-## Included assets
+| File | Description |
+| --- | --- |
+| [Logo](brand/frameprime_header_official_v1.png) | Official FramePrime brand asset. |
+| [Illustration](hero/frameprime_github_hero_create_learn_improve_v1.png) | Historical product graphic. |
+| [Caption comparison](ui/frameprime_original_voice_avatar6_before_after_20261122.png) | Original Voice before and after, November 22, 2026. |
+| [Walkthrough](ui/frameprime_dragdrop_to_captions_17s.mp4) · [Preview](ui/frameprime_dragdrop_preview.gif) · [Poster](ui/frameprime_dragdrop_poster.png) | December 24, 2026 recording of the [upload workflow](https://frameprime.app/features/guide/#workflow-dragdrop). |
 
-- `brand/frameprime_header_official_v1.png` — Official FramePrime brand asset
-- `hero/frameprime_github_hero_create_learn_improve_v1.png` — Current canonical FramePrime showcase hero
-- `ui/frameprime_original_voice_avatar6_before_after_20261122.png` — Public Original Voice before/after comparison (no subtitles versus added FramePrime subtitles)
-- `ui/frameprime_dragdrop_preview.gif`, `ui/frameprime_dragdrop_poster.png`, `ui/frameprime_dragdrop_to_captions_17s.mp4` — Drag-and-drop walkthrough (2026-12-24), the same clip as the official creation guide. The FramePrime screen is a real product screenshot with account details blurred; the 9.5–14 s scene shows an actual FramePrime Dual Captions output. The streamer footage is an illustrative AI-generated visual, not customer footage.
+The walkthrough uses a real interface with account details obscured. The sequence from 9.5 to 14 seconds shows Dual Captions output. The streamer footage is an AI illustration. These examples contain no customer submissions.
 
-## Media rights / privacy scan
+## Review before publication
 
-Checks required for the public snapshot:
+Confirm source rights and official branding. Exclude private footage, internal test sources, third-party logos, credentials and metadata that identifies a person or a private path. Treat visible platform names as factual references. Keep the media inventory local and label historical graphics separately from current product screens.
 
-- no customer data,
-- no private user content,
-- official FramePrime logo sourced from the canonical brand asset library,
-- no third-party logo asset included,
-- third-party platform/service names, when visible as UI text, are factual identifiers only,
-- no external image references,
-- no API keys or secrets,
-- no service-smoke source media reuse,
-- image metadata contains no private path, credential, or personal identifier.
-
-Only the assets listed above are linked by the current public README. Historical composite screenshots should not be presented as current production examples.
+[Caption examples](../examples/sample-output.md) · [Publication terms](../NOTICE.md)

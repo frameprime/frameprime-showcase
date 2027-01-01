@@ -1,11 +1,7 @@
-# Quality Evaluation and Video Creation
+# Quality evaluation
 
-FramePrime distinguishes quality evaluation from creating or changing a user's deliverable.
+A review can identify a missing caption, an unexpected frame change or a weak opening. Reviewers need the source, time range and observation to reproduce the finding.
 
-- Evaluation helps assess results and improve quality.
-- Evaluation is not permission to modify user content or access rights.
-- Optional analysis is designed not to become a new dependency that prevents video delivery.
+Optional analysis has no authority to edit the video, change permissions or stop an otherwise valid delivery. Required [delivery checks](safety-and-quality.md) run separately.
 
-Evidence from individual checks is distinct from independent reviews, aggregate success rates and guaranteed outcomes.
-
-See [public architecture](architecture.md), [safety and quality](safety-and-quality.md) and [verified results](track-record.md).
+The [verification record](track-record.md) distinguishes operator measurements from independent evaluation.

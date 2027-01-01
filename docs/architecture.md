@@ -1,76 +1,17 @@
-# Public Architecture
+# Architecture
 
-## X-oriented post preparation and learning — January 1, 2027 JST
+FramePrime processes source media, checks the rendered file and delivers the result to the owner's Library. The owner decides whether to revise the video or publish it.
 
-The public workflow uses shared editorial knowledge together with destination-specific settings, confirmed user edits and comparable observed outcomes. Generated drafts, actual publications and evidence are distinct records; the corresponding owner and posting-destination boundaries are maintained. Supported main and self-reply drafts can be reviewed and copied separately. The learning path is deployed, while outcome-based improvement in routine use remains under evaluation. See [Growth](growth.md) for the scope and [Private Learning](evidence-and-private-learning.md) for evidence boundaries.
+| Component | Responsibility |
+| --- | --- |
+| Application | Accept inputs, display estimates and restore progress when a user returns. |
+| [Processing](engineering-and-intelligence.md) | Align speech, prepare timed captions and render the output. |
+| [Quality checks](safety-and-quality.md) | Inspect the file, caption coverage and timing before delivery. |
+| [Library and Studio](studio.md) | Provide playback, downloads and revisions of eligible work. |
+| [Growth](growth.md) | Compare confirmed publications with available results for the same destination. |
 
-この文書は、外部公開可能な抽象度でFramePrimeの構成を説明します。
+## Data boundaries
 
-```text
-User
- ↓
-FramePrime UI
- ↓
-Video Processing / Intelligence
- ↓
-Quality & Safety Gates
- ↓
-Deliverable
- ↓
-Publishing Preparation
- ↓
-Post-performance Evidence
- ↓
-Growth
-```
+The service associates drafts, edits and finished work with their owner. A generated draft remains separate from the published post. Missing observations remain unknown. Optional reviews cannot authorize edits or change the delivery decision.
 
-## FramePrime UI
-
-ユーザーが動画を投入し、進行状況・完成物・修正・投稿準備・学習へアクセスするSurfaceです。
-
-## Video Processing / Intelligence
-
-動画・音声・字幕などを処理し、制作に必要な構造化Evidenceを作ります。
-
-公開Showcaseでは、特定providerのrouting、private RPC、database schema、内部prompt等は開示しません。
-
-## Quality & Safety Gates
-
-成果物をDeliveryへ進める前に、形式・整合性・安全性などの検証を行います。検証不能な状態を成功として扱わない設計を重視します。
-
-## Deliverable
-
-ユーザーが確認・利用する完成成果物です。必要に応じてStudioから修正フローへ進みます。
-
-## Publishing Preparation
-
-SNSごとに異なる投稿準備を整理します。すべてのSNSについて同一機能を保証する設計ではありません。
-
-## Post-performance Evidence
-
-投稿後に取得できた数値はEvidenceとして扱います。取得不能・未取得・非対応を区別し、欠損を0に置換しません。
-
-## Growth
-
-実測値、動画側の構造化Evidence、本人の過去実績を組み合わせて、次回改善を整理します。
-
-## Future agent surface
-
-FramePrimeのCanonical architecture directionは **Dual Surface / Single Core** です。
-
-GUIは第一級surfaceとして維持し、将来のMCP / Agent Interfaceも同じFramePrime Core、credit semantics、safety、ownership rulesへ収束させます。
-
-MCP / Agent Interfaceは現時点でProduction機能ではありません。
-
-詳細 → [Dual Surface / Single Core](dual-surface-single-core.md)
-
-## Intentionally not disclosed
-
-- provider routing details
-- private database schema
-- privileged backend / database paths
-- secret names or values
-- internal machine identifiers
-- deployment manifests and digests
-- detailed rollback / recovery procedures
-- internal prompts and raw evaluation evidence
+[Interface design](dual-surface-single-core.md) describes the proposed agent interface. The public application works independently of an agent host. Private infrastructure, credentials, routing rules and internal evaluation data remain outside these repositories.

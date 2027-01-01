@@ -1,27 +1,9 @@
-# Security Policy
+# Security reporting
 
-FramePrimeに関するセキュリティ上の問題が疑われる場合、**公開Issueには詳細を書き込まないでください**。
+Report suspected vulnerabilities privately to [support@frameprime.app](mailto:support@frameprime.app) with the subject **Security report — FramePrime**. Keep the details out of public issues.
 
-Security reporting contact: **support@frameprime.app**
-件名例: `Security report — FramePrime`
+Include the affected page or feature, date and time, reproduction steps, potential impact and a way to reach you. Remove credentials, customer information and private material from supporting files.
 
-可能な範囲で、次の情報をお知らせください。
+FramePrime reviews reports according to severity and reproducibility. It offers no fixed response time or bounty. This policy grants no general authorization to test production systems.
 
-- 影響を受ける画面・機能
-- 発生日時
-- 再現条件
-- 想定される影響
-- 連絡方法
-
-秘密鍵、パスワード、実顧客情報そのものは送らないでください。
-
-現時点では、受領・対応について固定SLAやバグ報奨金制度を案内していません。問題の重大性と再現状況に応じて確認します。
-
-この文書は、本Repositoryを通じたProduction sourceの開示や、無制限のセキュリティテスト許可を意味しません。
-
-
-## Public security posture
-
-For a high-level description of FramePrime authentication and implemented security boundaries, see [docs/security-and-auth.md](docs/security-and-auth.md).
-
-Important: implemented controls and a completed pre-launch audit are not the same as security certification. The formal pre-launch authentication / authorization / information-leakage audit is completed with **0 Critical / High findings at closure**; ongoing security review remains required.
+See [Authentication and data handling](docs/security-and-auth.md) for access controls and the scope of the pre-launch review.
