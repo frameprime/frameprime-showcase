@@ -1,5 +1,15 @@
 # 実績・検証結果
 
+## January 2, 2027 JST — Independent character-sheet binding
+
+2027年1月2日：確定済みの独立キャラクターシートを、同じログイン所有者の既定（または唯一の）X投稿先の本文・自己リプライ生成に接続しました。口調・絵文字・指定語尾を反映し、絵文字数・固定語尾を品質確認します。他の投稿先には混在させません。短い動画は根拠量に応じた原稿とし、長文のための水増しは行いません。
+
+January 2, 2027 JST: confirmed independent character sheets are now connected to main and self-reply draft generation for the authenticated owner's default (or sole) X destination. Tone, emoji preference and configured endings are applied; emoji count and fixed endings are checked. Other destinations retain their own settings. Draft length follows source evidence rather than padding short videos.
+
+隔離回帰・本番設定と配備ソースの読戻しで独立した3設定の接続を確認。今回の変更後の新規実生成、長尺動画の長文品質および成果学習は今後の実運用で確認します。
+
+Isolated regression and live configuration/source readback confirmed the three separate bindings; no new paid video generation was run for this change. Long-source draft quality and routine-use outcome learning remain under evaluation.
+
 ## Personalized X post preparation and correction learning — January 1, 2027 JST
 
 FramePrime v0.1.4 deployed destination-specific X post-copy generation, profile and posting-length settings, separate main/self-reply display and copying, confirmed caption and editorial correction learning, and an evidence-linked improvement path for actual publications and supported observation windows.

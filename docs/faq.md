@@ -1,5 +1,13 @@
 # FAQ
 
+2027年1月2日：確定済みの独立キャラクターシートを、同じログイン所有者の既定（または唯一の）X投稿先の本文・自己リプライ生成に接続しました。口調・絵文字・指定語尾を反映し、絵文字数・固定語尾を品質確認します。他の投稿先には混在させません。短い動画は根拠量に応じた原稿とし、長文のための水増しは行いません。
+
+January 2, 2027 JST: confirmed independent character sheets are now connected to main and self-reply draft generation for the authenticated owner's default (or sole) X destination. Tone, emoji preference and configured endings are applied; emoji count and fixed endings are checked. Other destinations retain their own settings. Draft length follows source evidence rather than padding short videos.
+
+隔離回帰・本番設定と配備ソースの読戻しで独立した3設定の接続を確認。今回の変更後の新規実生成、長尺動画の長文品質および成果学習は今後の実運用で確認します。
+
+Isolated regression and live configuration/source readback confirmed the three separate bindings; no new paid video generation was run for this change. Long-source draft quality and routine-use outcome learning remain under evaluation.
+
 ## v0.1.4｜投稿先別の投稿文・成長学習 / Personalized post copy and Growth
 
 **X投稿文は投稿先ごとに変えられますか？** はい。対応するX投稿先のキャラクターや文体などの設定、無料／長文投稿可能の契約区分をもとに準備します。契約区分は利用者が選択し、投稿先ごとに記憶します。Xの契約を自動取得するものではありません。対応する本文・自己リプライは個別にコピーできます。自動投稿は行いません。
