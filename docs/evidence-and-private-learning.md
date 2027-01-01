@@ -1,5 +1,11 @@
 # Evidence-first Video Intelligence and Private Learning
 
+## Destination-scoped editorial learning — January 1, 2027 JST
+
+The deployed X-oriented improvement path separates the authenticated user, posting destination, profile, generated draft, confirmed text or caption edit, actual published post, and independently observed results. Shared editorial knowledge does not include private cross-user preferences or customer performance data. Confirmed caption corrections can inform later translation and post preparation; ephemeral facts and numbers must not be reused as general rules. User editing and measured performance are independent evidence types, not automatic causal proof.
+
+A publication's main post and self-reply have distinct records. Only comparable observations with sufficient sample counts can inform outcome-based improvement; paid promotion and missing data are distinguished. Production integration is verified in a limited operator and isolation scope; a complete real-world correction-to-next-generation and publication-to-outcome learning cycle remains unverified. See [Growth](growth.md).
+
 FramePrime treats **evidence authority** as a separate problem from AI-generated explanation.
 
 ## Evidence Contract

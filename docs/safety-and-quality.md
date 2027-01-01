@@ -1,5 +1,9 @@
 # Safety and Quality
 
+## January 1, 2027 JST — Post-copy and caption quality review
+
+Supported X drafts are checked for destination settings, posting-length budget, factual consistency and unnecessary repetition. Accepted parts are retained where only another draft requires repair. For high-confidence caption issues, supported repairs can be restricted to affected captions without changing normal caption timing. Unconfirmed facts are not fabricated to reach a target length. This is not a guarantee that every language or error will be detected. See [Growth](growth.md) and [production verification](track-record.md).
+
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
 2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。

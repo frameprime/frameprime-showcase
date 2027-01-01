@@ -1,5 +1,11 @@
 # Studio｜AIで作った動画を、必要なところだけ仕上げる
 
+## 2027-01-01｜字幕修正を次回改善へ / Caption correction learning
+
+対応する確定字幕修正の差分と修正理由を、本人・対象投稿先の次回の翻訳字幕・投稿文生成に活かす経路を本番接続しました。個別の運営者試験で2件の英語字幕修正と追加0 Creditsの再出力、対応する局所修復を確認しました。正常な字幕・時刻を維持し、数値・対象範囲・増減方向の意味を確認します。全言語・全誤訳の完全検出、次回すべての素材への改善、成果向上を保証するものではありません。
+
+The supported caption-correction path records confirmed differences and correction types for subsequent translation and post preparation within the same user and destination. An operator-run production check confirmed two English caption corrections and re-export at 0 additional Credits, with targeted repair in a subsequent check. Routine next-generation improvements remain under evaluation. See [Growth](growth.md).
+
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
 2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。

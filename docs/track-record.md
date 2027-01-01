@@ -1,5 +1,24 @@
 # 実績・検証結果
 
+## Personalized X post preparation and correction learning — January 1, 2027 JST
+
+FramePrime v0.1.4 deployed destination-specific X post-copy generation, profile and posting-length settings, separate main/self-reply display and copying, confirmed caption and editorial correction learning, and an evidence-linked improvement path for actual publications and supported observation windows.
+
+Individual operator-run production checks confirmed:
+- Short 1080p English + Japanese Dual Captions delivery, account-specific main and self-reply drafts, saving and independent copy controls.
+- Two English caption corrections and re-export at 0 additional Credits; subsequent targeted repair of the two identified issues without changing unaffected caption timing.
+- Draft-only regeneration tied to an existing delivered Dual Captions video across three configured destinations (five drafts), with 0 additional Credits. This describes the verified production path, not a standalone text service or every current UI surface.
+
+Isolated regression and authenticated role readback confirmed owner/destination separation, selective draft repair and preservation of missing versus measured-zero observations. These are limited operator and isolated checks; new video generation for all destinations, routine user text-edit learning and a complete publication-to-24h/72h-to-next-improvement cycle are not independently verified. No customer-growth results or promised uplift are claimed.
+
+2027年1月1日 JST：X投稿先別の設定・キャラクター・文字量、本文と自己リプライの個別生成・保存・コピー、字幕・原稿修正学習、実公開文と取得できた成果を次回改善につなぐ経路を本番接続。運営者による個別本番検証で短尺1080p英日Dual Captions、英語字幕修正2件と再出力0C、既納品動画の3投稿先計5原稿のみの再生成0Cを確認しました。隔離回帰・認証ロールで所有者分離も確認済みです。全投稿先の新規生成、本人の原稿編集・成果から次回改善までの一周および一般顧客の成果向上は未検証です。
+
+[Growth and post preparation](growth.md).
+
+The production UI also restores stage-specific progress information where measurements are available, exposes failure stage and a diagnostic code with Credit-settlement status, and simplifies the completion screen around review, individual draft copy and publication recording. Home and Library use the destination-specific saved drafts. Missing progress measurements are not fabricated; supported caption export capability is distinct from the removed completion-screen shortcut.
+
+生成中は取得できる工程別進捗・経過時間を表示し、失敗時は工程・エラーコード・Credit精算状態を確認できるようにしました。完成画面は確認・投稿文／自己リプライの個別コピー・投稿後の記録に整理し、Home・Libraryでも投稿先別の保存原稿を表示します。未測定の進捗率・残り時間は作りません。完成画面の字幕書き出しショートカット削除と、対応する字幕ファイルの保存機能は区別します。
+
 ## Library playback improvements — January 1, 2027 JST
 
 Library playback improvements (January 1, 2027 JST): the Library loads the work list before requesting video media and prioritizes the selected video. If a temporary playback URL expires, the Library can obtain a new URL and restore playback position. In individual operator-run production checks, an existing 4h 29m 59s 1080p video reached its first frame after pressing Play in 2.44 seconds on desktop Chrome, 2.76 seconds at 375 px and 3.05 seconds at 390 px in Chrome responsive mode. A paused seek to 10:00 after natural URL expiry was also confirmed for one existing video at 390 px. These are browser measurements, not physical-phone tests, a general performance guarantee, or video-generation timings. The improvement does not change video quality, generation Credit charges or authentication requirements.

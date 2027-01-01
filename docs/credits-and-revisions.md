@@ -1,5 +1,13 @@
 # 料金・Credits・完成後の修正
 
+## January 1, 2027 JST — Post-copy Credits
+
+Post copy attached to supported video generation costs 0 additional Credits. A draft-only regeneration path for an existing delivered video was also verified in a limited production check at 0 additional Credits; this is not a standalone text-writing service or a claim that regeneration is exposed on every screen.
+
+対応する動画の生成に付随する投稿文は追加0 Creditsです。既納品動画に紐づく投稿文のみの再生成経路も個別本番試験で追加0 Creditsを確認済みですが、独立したテキスト作成サービスや全画面での再生成の提供を意味しません。
+
+Video-generation charges and supported revision settlement are unchanged.
+
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
 2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。
@@ -63,11 +71,11 @@ FramePrimeでは、**新しい動画を制作する料金**と、**完成した�
 
 ## 投稿文は、Creditを気にせず作成できます
 
-動画生成時に、SNS投稿文やハッシュタグも一緒に準備できます。**投稿文を付けても付けなくても、その動画制作で消費するCreditsは変わりません。** 付随する投稿文の追加消費は0 Creditsです。現在、投稿文だけを新規作成する単独機能は提供していません。過去の投稿準備は閲覧できます。
+動画生成時に、SNS投稿文やハッシュタグも一緒に準備できます。**投稿文を付けても付けなくても、その動画制作で消費するCreditsは変わりません。** 付随する投稿文の追加消費は0 Creditsです。対応する動画の生成に付随する投稿文は追加0 Creditsです。既納品動画に紐づく投稿文のみの再生成経路も個別本番試験で追加0 Creditsを確認済みですが、独立したテキスト作成サービスや全画面での再生成の提供を意味しません。過去の投稿準備は閲覧できます。
 
 ## SNS投稿文・投稿準備の料金
 
-**対応する動画生成フローで付随するSNS投稿文・ハッシュタグ・投稿準備には追加0 Creditsです。** 動画制作そのもののCredit精算とは別で、投稿文の有無によって動画制作の消費数は変わりません。**現在は投稿文の単独新規作成を提供していません。** 旧β版の「投稿準備パッケージ単位で1 Credit」は現行仕様ではありません。
+**対応する動画生成フローで付随するSNS投稿文・ハッシュタグ・投稿準備には追加0 Creditsです。** 動画制作そのもののCredit精算とは別で、投稿文の有無によって動画制作の消費数は変わりません。**既納品動画に紐づく原稿のみの再生成経路を個別本番試験で確認済み（追加0 Credits）。独立したテキスト作成サービスではありません。** 旧β版の「投稿準備パッケージ単位で1 Credit」は現行仕様ではありません。
 
 ## 制作・修正の料金契約
 

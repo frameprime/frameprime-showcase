@@ -2,6 +2,18 @@
 
 **FramePrime v0.1.4 · 2027-01-01**
 
+### January 1, 2027 JST — Personalized post preparation and Growth
+
+X post drafts can use destination-specific profile, character and posting-length settings, with separate main-post and self-reply drafts and copy controls where configured. Supported corrections, actual published text and observed results are recorded separately; the account-scoped improvement path is deployed. Outcome improvements in routine use remain under evaluation.
+
+X向け投稿文を投稿先ごとの設定・キャラクター・契約区分に合わせて生成し、対応する本文と自己リプライを個別に確認・コピーできます。修正・実公開文・実績を分けて記録し、同一利用者・投稿先の次回改善に活かす経路を本番接続しました。実運用による成果改善は検証中です。
+
+[Growth / 投稿改善の仕様](docs/growth.md) · [Production evidence / 検証結果](docs/track-record.md)
+
+Generation progress and failure diagnostics have been improved, and the completion screen now focuses on individual draft copy and post-publication recording. / 生成進捗・失敗時の診断表示を改善し、完成画面を投稿文の個別コピー・投稿後の記録中心に整理しました。
+
+### Pricing and Library updates
+
 New monthly plans start at JPY 980 and JPY 1,480. Annual billing and larger Credit allowances at unchanged prices for four monthly plans and four one-time packs apply to new purchases after the December 31, 2026 switch. Existing contracts and granted balances are unchanged. Users can return to generation progress from Home. The Library prioritizes the selected video and can restore playback position after a temporary URL expires.
 
 月額980円・1,480円と年払いを新設し、従来の月額4種と買い切り4種は価格を据え置いて付与するCreditsを増やしました。新料金は2026年12月31日の販売切り替え後の新規申込が対象です。既存契約と付与済み残高は維持されます。HOMEなどから生成状況に戻れるようになり、ライブラリでは選んだ動画の読み込みを優先し、再生用URLの期限切れ時に再生位置を復元できるようになりました。
@@ -145,12 +157,12 @@ FramePrimeは難しい編集操作もプロンプトも要らない**AI動画制
 | 字幕（3モード） | Original Voice（元の言語のまま）／Translated Captions（日本語・English・韓国語）／Dual Captions（2言語同時字幕） | 提供中（2時間9分6秒・360pの選択言語／韓日Dualの長尺納品を確認済み） |
 | マイ辞書 | 人名や専門用語を登録し、動画ごとに辞書を選択 | 提供中 |
 | 字幕ファイルの保存 | SRT・WebVTT（画面ではVTT）。Dual Captionsは2言語一括・言語別 | 対応する完成動画・修正版で追加0 Credits。無料翻訳Previewは対象外 |
-| SNS投稿文 | 投稿文・ハッシュタグなどを動画生成と一緒に用意 | 提供中（追加0 Credits。投稿文だけの単独作成は提供していません） |
+| SNS投稿文 | X投稿先別の設定・文字量に応じた本文・対応する自己リプライを生成し個別コピー | 提供中（動画に付随する原稿は追加0 Credits。独立テキスト作成サービスは非提供） |
 | 完成後の修正 | 簡易版とPC専用Studioで字幕などを直して再書き出し | 提供中（対応する修正は追加0 Credits。実証済みは字幕修正の例） |
 | 投稿後の記録・振り返り（Growth） | 投稿の記録・取得できた数値の確認・次に変える点の整理 | 一部提供（数値の自動取得はXの一部。公開できる利用実績はまだありません） |
 | AI動画評価（Google Gemini） | 元動画冒頭3秒の評価・改善提案 | 月額2,900円以上または年額29,000円以上の対象契約者・初回個別同意後ON・追加0C |
 | SNSへの自動投稿 | — | 提供していません（投稿はご自身で行います） |
-| 修正内容や投稿結果を学び次の制作へ反映する仕組み | FramePrimeが目指す中心の考え方 | 開発中（提供時期は未定） |
+| アカウント別投稿・字幕の改善学習 | 修正差分・実公開文・比較可能な実績を次回改善に活用 | 本番接続済み／実運用の成果改善は検証中 |
 
 利用できる機能・指標・SNS連携範囲は、提供状況や各SNSのAPI・権限によって異なります。
 
@@ -281,7 +293,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 | 補助的な映像内容分析 | 月額限定の元動画冒頭3秒評価を2026年12月10日から提供。個別同意後ON・追加0C。字幕作成・動画生成とは別の機能 |
 | 選択言語への翻訳字幕 | 提供中（日本語・English・韓国語）。2言語同時字幕も提供。X URL取り込みとは別機能 |
 | 字幕3モードの短尺確認 | 2026年11月26日短尺（入力 約8〜10秒）のOriginal Voice・選択言語字幕（日本語）・2言語同時字幕で新規生成・納品と各1 Creditの残高減少を確認。別の59分51秒英日Dual素材の長尺納品は11月28日に確認済み |
-| 投稿後の記録・振り返り（Growth） | 基本機能は本番にあります。数値の自動取得はXの一部に限られ、公開できる利用実績はまだありません。修正内容や投稿結果を学んで次の制作へ反映する仕組みは開発中です |
+| 投稿後の記録・振り返り（Growth） | Xの一部の観測窓に対応。投稿先別の修正・成果改善経路を本番接続済み。運営による個別検証済み、一般利用者の成果改善実績は未公表 |
 
 生成・納品・精算は上記の条件で実証されています。月額各商品の実購入などの確認は別に残っています。短尺PC修正に加え、59分51秒の英日Dual、2時間9分6秒の韓日Dual・選択言語字幕の実納品と、59分51秒作品の差分Revisionを確認しました。すべての編集機能・端末の動作を確認したものではありません。公開開始と、各機能の確認範囲は分けて案内しています。利用条件は[公式サイト](https://frameprime.app/)と[FAQ](docs/faq.md)をご確認ください。
 
@@ -344,7 +356,7 @@ Growthでは取得できた投稿後の実測データと動画の特徴を照�
 
 公開開始と機能の検証範囲は、上の「公開状態と確認済みの範囲」を参照してください。
 
-**現在、SNS投稿文・ハッシュタグは動画生成時に付随して準備する機能です。** 投稿文を付けても付けなくても、同じ動画制作の消費Creditsは変わりません。投稿文自体の追加消費は**0 Credits**です。動画のみの新規生成には従来どおりCreditsが必要です。**投稿文だけを新規作成する単独機能は現在提供していません。** 旧β版の「投稿準備パッケージ単位で1 Credit」という説明は現行仕様ではありません。過去の投稿準備履歴は引き続き閲覧できます。
+**SNS投稿文・ハッシュタグは対応する動画生成時に準備できます。** 対応する動画の生成に付随する投稿文は追加0 Creditsです。既納品動画に紐づく投稿文のみの再生成経路も個別本番試験で追加0 Creditsを確認済みですが、独立したテキスト作成サービスや全画面での再生成の提供を意味しません。 動画の新規生成のCredit消費条件は変更しません。旧β版の投稿準備パッケージ課金は現行仕様ではありません。過去の投稿準備履歴も閲覧できます。
 
 ## Credit model
 
@@ -581,7 +593,7 @@ Studioは今ある動画を仕上げる場所で、主な編集面は **Title / 
 
 Growthの目的は、**「この動画で何が起きたか / なぜ起きた可能性があるか / 次に何を変えるか」**をEvidenceから整理することです。
 
-Current Growth Core V1はProductionで動作しています。一方Growthを「全SNS・全指標・全学習機能が完成した万能分析層」と解釈するのは正確ではありません。現在のKPI取得範囲はprovider/API availabilityに依存しcross-platform coverageや一部の高度な分析・adapterは拡張途中です。Google Geminiによる元動画冒頭3秒の評価は、対象月額契約者が個別同意してONにした場合に限り提供します。旧全尺分析・通常字幕制作・翻訳へのGemini利用の再開を意味しません。十分なデータがない場合に本人の傾向を断定せず画面イメージの数値を実績として扱いません。公開できる利用者の改善事例・集計値はまだありません。利用者が修正した内容や投稿結果を学んで次の制作へ反映する仕組みはFramePrimeが目指す中心の考え方です。開発中のため現在の機能としては案内しません。
+Current Growth Core V1はProductionで動作しています。一方Growthを「全SNS・全指標・全学習機能が完成した万能分析層」と解釈するのは正確ではありません。現在のKPI取得範囲はprovider/API availabilityに依存しcross-platform coverageや一部の高度な分析・adapterは拡張途中です。Google Geminiによる元動画冒頭3秒の評価は、対象月額契約者が個別同意してONにした場合に限り提供します。旧全尺分析・通常字幕制作・翻訳へのGemini利用の再開を意味しません。十分なデータがない場合に本人の傾向を断定せず画面イメージの数値を実績として扱いません。公開できる利用者の改善事例・集計値はまだありません。修正・成果を次回改善へつなぐ投稿先別の経路を本番接続済み。実運用での成果改善は検証中。 詳しくは[Growth](docs/growth.md)を参照。
 
 ```text
 Growth Core V1: PRODUCTION

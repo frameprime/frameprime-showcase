@@ -1,5 +1,9 @@
 # Public Architecture
 
+## X-oriented post preparation and learning — January 1, 2027 JST
+
+The public workflow uses shared editorial knowledge together with destination-specific settings, confirmed user edits and comparable observed outcomes. Generated drafts, actual publications and evidence are distinct records; the corresponding owner and posting-destination boundaries are maintained. Supported main and self-reply drafts can be reviewed and copied separately. The learning path is deployed, while outcome-based improvement in routine use remains under evaluation. See [Growth](growth.md) for the scope and [Private Learning](evidence-and-private-learning.md) for evidence boundaries.
+
 この文書は、外部公開可能な抽象度でFramePrimeの構成を説明します。
 
 ```text

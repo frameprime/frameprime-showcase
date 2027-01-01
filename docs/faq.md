@@ -1,5 +1,13 @@
 # FAQ
 
+## v0.1.4｜投稿先別の投稿文・成長学習 / Personalized post copy and Growth
+
+**X投稿文は投稿先ごとに変えられますか？** はい。対応するX投稿先のキャラクターや文体などの設定、無料／長文投稿可能の契約区分をもとに準備します。契約区分は利用者が選択し、投稿先ごとに記憶します。Xの契約を自動取得するものではありません。対応する本文・自己リプライは個別にコピーできます。自動投稿は行いません。
+
+**修正や成果を次回に活かせますか？** 修正・成果を次回改善へつなぐ投稿先別の経路を本番接続済み。実運用での成果改善は検証中。 字幕修正・原稿編集と、実公開文・取得できた結果を区別します。十分な同条件データがなければ判断を保留します。
+
+X post drafts can use destination-specific profile, character and posting-length settings, with separate main-post and self-reply drafts and copy controls where configured. Supported corrections, actual published text and observed results are recorded separately; the account-scoped improvement path is deployed. Outcome improvements in routine use remain under evaluation. [More about Growth](growth.md).
+
 ## v0.1.4｜新料金の対象は？
 
 2026年12月31日の販売切り替え以降の新規申込が対象です。既存契約と付与済みの残高は変わりません。[料金を確認する](https://frameprime.app/?fp_view=pricing)
@@ -270,7 +278,7 @@ FramePrime v0.0.1は2026年11月22日11:22 JSTにXで正式ローンチしたと
 
 ## SNS投稿文やハッシュタグを作るとCreditsを消費しますか？
 
-**動画生成時に付随するSNS投稿文・ハッシュタグの準備は追加0 Creditsです。** 投稿文を作成する・しないによって動画制作の消費Creditsは変わりません。入力動画2分以内の新規動画制作は1 Creditです。**投稿文だけを新規作成する単独機能は現在提供していません。** 旧β版の「投稿準備パッケージ単位で1 Credit」は現行仕様ではありません。過去の投稿準備履歴は閲覧できます。
+**動画生成時に付随するSNS投稿文・ハッシュタグの準備は追加0 Creditsです。** 投稿文を作成する・しないによって動画制作の消費Creditsは変わりません。入力動画2分以内の新規動画制作は1 Creditです。**既納品動画に紐づく原稿のみの再生成経路は個別本番試験で追加0 Creditsを確認済み。独立したテキスト作成サービスではありません。** 旧β版の「投稿準備パッケージ単位で1 Credit」は現行仕様ではありません。過去の投稿準備履歴は閲覧できます。
 
 ## 動画1本に何Creditsかかりますか？（Original Voice）
 
@@ -372,7 +380,7 @@ Growthは、投稿後の実測KPI、動画側の構造Evidence、本人の過去
 
 ## Growthは完成済みですか？
 
-**Growth Core V1はProductionです。ただし全体はACTIVE_EXPANSIONです。** Xのexact-window KPI等のCurrent機能は動作していますが全SNS・全指標・全adapterが完成しているわけではありません。provider/API availabilityに依存しcross-platform coverageは拡張途中です。月額限定の冒頭3秒評価は投稿成果の保証ではなく、比較できるデータが少ない場合は本人の傾向を断定しません。画面イメージの数値は利用者の成果実績ではありません。公開できる利用者の改善事例・集計値はまだありません。修正内容や投稿結果を学んで次の制作へ反映する仕組みは開発中です。
+**Growth Core V1はProductionです。ただし全体はACTIVE_EXPANSIONです。** Xのexact-window KPI等のCurrent機能は動作していますが全SNS・全指標・全adapterが完成しているわけではありません。provider/API availabilityに依存しcross-platform coverageは拡張途中です。月額限定の冒頭3秒評価は投稿成果の保証ではなく、比較できるデータが少ない場合は本人の傾向を断定しません。画面イメージの数値は利用者の成果実績ではありません。公開できる利用者の改善事例・集計値はまだありません。修正・成果を次回改善へつなぐ投稿先別の経路を本番接続済み。実運用での成果改善は検証中。 [詳細](growth.md)
 
 ## FramePrimeのログイン方式は？
 

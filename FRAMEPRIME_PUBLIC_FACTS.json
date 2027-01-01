@@ -109,7 +109,7 @@
     "repository_publication_means_formal_service_launch": false,
     "formal_prelaunch_security_audit": "COMPLETED_PASS_CRITICAL_HIGH_0",
     "formal_prelaunch_security_audit_completed_date": "2026-10-12",
-    "public_showcase_updated_date": "2027-01-01",
+    "public_showcase_updated_date": "2027-01-02",
     "video_generation": "LIMITED_UPLOAD_FIRST_CREATION_DELIVERY_DOWNLOAD_AND_CREDIT_SETTLEMENT_CONFIRMED",
     "supplemental_gemini_semantic_analysis": "LIMITED_MONTHLY_SOURCE_OPENING_OPT_IN",
     "current_public_video_generation_guidance": "STANDARD_MP4_FILE_INPUT_UP_TO_270_MINUTES_4_GB",
@@ -200,6 +200,13 @@
       "date": "2027-01-01",
       "scope_ja": "月額980円・1,480円と年払いを新設し、従来の月額4種と買い切り4種は価格を据え置いて付与するCreditsを増やしました。新料金は2026年12月31日の販売切り替え後の新規申込が対象です。既存契約と付与済み残高は維持されます。HOMEなどから生成状況に戻れるようになり、ライブラリでは選んだ動画の読み込みを優先し、再生用URLの期限切れ時に再生位置を復元できるようになりました。",
       "scope_en": "New monthly plans start at JPY 980 and JPY 1,480. Annual billing and larger Credit allowances at unchanged prices for four monthly plans and four one-time packs apply to new purchases after the December 31, 2026 switch. Existing contracts and granted balances are unchanged. Users can return to generation progress from Home. The Library prioritizes the selected video and can restore playback position after a temporary URL expires."
+    },
+    "v014_post_preparation_growth_update": {
+      "date_jst": "2027-01-01",
+      "implemented_scope": "Destination-specific X post preparation, character/profile settings, remembered user-selected free/long-form posting length, separate main/self-reply drafts and copy, scoped caption and draft correction learning, actual-publication/evidence records and comparable outcome improvement path",
+      "verification": "Limited operator production checks and isolated regression; full routine-use learning cycle and outcome uplift not verified",
+      "documentation": "https://github.com/frameprime/showcase/blob/main/docs/growth.md",
+      "ui_changes": "Available stage-specific progress and elapsed time, failure stage and diagnostic code, Credit settlement status, simplified completion draft copy and recording, destination-specific saved drafts in Home and Library"
     }
   },
   "public_launch_evidence": {
@@ -519,10 +526,26 @@
         "Personal learning requires sufficient matched videos and observed post results",
         "Illustrative demonstration-screen metrics are not customer outcomes or proof of performance uplift",
         "No published customer outcomes or aggregate Growth results yet",
-        "Learning from the user's own revisions and post results to improve the next video is under development and is not a current capability"
+        "Account-scoped correction and post-performance improvement paths are deployed. A complete real-world learning cycle and measurable uplift remain unverified."
       ],
       "published_customer_outcomes": "NONE_YET",
-      "self_improvement_from_user_revisions_and_results": "UNDER_DEVELOPMENT_NOT_CURRENT"
+      "self_improvement_from_user_revisions_and_results": "PRODUCTION_PATH_CONNECTED_OUTCOME_VALIDATION_PENDING",
+      "post_preparation": {
+        "availability": "SUPPORTED_X_WORKFLOWS",
+        "shared_editorial_knowledge": true,
+        "owner_and_destination_scoped_settings_and_learning": true,
+        "x_contract_selection": "USER_SELECTED_FREE_WEIGHTED_280_OR_LONG_FORM_REMEMBERED_PER_DESTINATION",
+        "separate_main_and_self_reply": "WHERE_CONFIGURED",
+        "manual_publication_only": true,
+        "confirmed_caption_and_draft_corrections": "SCOPED_PATH_DEPLOYED",
+        "actual_publication_distinct_from_generated_draft": true,
+        "independent_observation_windows_hours": [
+          24,
+          72
+        ],
+        "outcome_learning": "COMPARABLE_EVIDENCE_REQUIRED_ROUTINE_CYCLE_UNVERIFIED",
+        "private_ranking_weights_known": false
+      }
     },
     "original_voice_before_after": {
       "asset": "media/ui/frameprime_original_voice_avatar6_before_after_20261122.png",
@@ -572,7 +595,7 @@
     "social_post_text_creation_credits": 0,
     "social_post_text_regeneration_credits": 0,
     "hashtags_and_publishing_preparation_credits": 0,
-    "social_text_billing_note": "SNS posting copy and hashtags are currently prepared as an optional part of supported video generation. Adding or omitting posting copy does not change the video generation Credit charge; the posting copy itself costs 0 additional Credits. Standalone new posting-text creation is not publicly offered. Legacy posting preparation history remains viewable. No promise of independently available free text regeneration.",
+    "social_text_billing_note": "Post copy attached to supported video generation costs 0 additional Credits. A draft-only regeneration path for an existing delivered video was also verified in a limited production check at 0 additional Credits; this is not a standalone text-writing service or a claim that regeneration is exposed on every screen. Video generation charges remain unchanged.",
     "new_generation": "Standard-layout MP4 file inputs are accepted up to 270 minutes and 4 GB for Original Voice, Translated Captions and Dual Captions, subject to source and processing requirements. Free translation preview and embedded-caption avoidance remain limited to 2 minutes. Production delivery and 16-Credit settlement were verified for Original Voice and Translated Captions (Japanese) on the same 33:24 input; On 2026-11-28, operator-run production checks delivered Translated Captions (Japanese) and English + Japanese Dual Captions on the same 59:51, 720p input, 883 captions and 28 Credits settled for each. Under the billing contract, a positive input source duration up to 2 minutes uses 1 Credit. For new reservations from 2026-12-06, billing rules define 2 Credits for over 2 through 8 minutes, then 2 additional Credits per started 4 minutes above 8 through 36 minutes; above 36 minutes, 16 Credits plus 1 Credit per started 6 minutes above 36 minutes; 270 minutes costs 55 Credits; billing does not guarantee acceptance or delivery. Individual video delivery and settlement have production evidence; the continuous sequence that consumes Credits from a specific new paid purchase grant remains unverified. Historical Credit settlements remain unchanged; the near-limit three-mode tests on 2026-12-06/07 each settled 55 Credits.",
     "target_production_status": "INTEGER_CREDITS_APPLIED_SIGNUP_CHECKOUT_ENABLED_LIMITED_PURCHASE_REFERRAL_CONFIRMED_FULL_SEQUENCE_UNVERIFIED",
     "system_terminal_failure": "net 0 Credits under the normal Credit reservation release or compensation conditions; this is not a cash-refund promise",
@@ -651,8 +674,8 @@
     "signup_bonus_credits": 10,
     "referral_reward_each_credits": 4,
     "revision_verification": "SHORT_AND_59M51S_DUAL_OPERATOR_PRODUCTION_REVISION_ZERO_ADDITIONAL_CREDITS_CONFIRMED",
-    "social_text_current_availability": "VIDEO_GENERATION_ATTACHED_ONLY",
-    "standalone_post_text_creation": "NOT_PUBLICLY_OFFERED_PENDING_QUALITY_REDESIGN",
+    "social_text_current_availability": "VIDEO_GENERATION_ATTACHED_SUPPORTED_X_AND_EXISTING_DELIVERED_VIDEO_REDRAFT_PATH_VERIFIED_LIMITED_SCOPE",
+    "standalone_post_text_creation": "NOT_OFFERED_AS_INDEPENDENT_TEXT_SERVICE",
     "legacy_post_history": "READABLE_AND_COPYABLE",
     "video_source_credit_not_waived": true,
     "no_expiration_scope": "No time-based expiry for current new-plan Credits; unused Credits expire upon actual account deletion completion. Legacy monthly 20-Credit grant expires at next billing-period start.",

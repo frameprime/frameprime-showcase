@@ -1,5 +1,15 @@
 # Workflow
 
+## January 1, 2027 JST — X post preparation and feedback
+
+The production UI also restores stage-specific progress information where measurements are available, exposes failure stage and a diagnostic code with Credit-settlement status, and simplifies the completion screen around review, individual draft copy and publication recording. Home and Library use the destination-specific saved drafts. Missing progress measurements are not fabricated; supported caption export capability is distinct from the removed completion-screen shortcut.
+
+生成中は取得できる工程別進捗・経過時間を表示し、失敗時は工程・エラーコード・Credit精算状態を確認できるようにしました。完成画面は確認・投稿文／自己リプライの個別コピー・投稿後の記録に整理し、Home・Libraryでも投稿先別の保存原稿を表示します。未測定の進捗率・残り時間は作りません。完成画面の字幕書き出しショートカット削除と、対応する字幕ファイルの保存機能は区別します。
+
+X post drafts can use destination-specific profile, character and posting-length settings, with separate main-post and self-reply drafts and copy controls where configured. Supported corrections, actual published text and observed results are recorded separately; the account-scoped improvement path is deployed. Outcome improvements in routine use remain under evaluation.
+
+Post copy attached to supported video generation costs 0 additional Credits. A draft-only regeneration path for an existing delivered video was also verified in a limited production check at 0 additional Credits; this is not a standalone text-writing service or a claim that regeneration is exposed on every screen.
+
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
 2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。
@@ -56,7 +66,7 @@ See how to add captions by dragging and dropping a video in this [17-second walk
 
 ## 2. 投稿準備
 
-動画生成時に付随してSNS投稿文やハッシュタグを準備し、完成動画とともに確認します。投稿文を付けても付けなくても動画制作のCredit消費は変わらず、投稿文の追加消費は0 Creditsです。必要に応じてStudioで完成動画を修正します。投稿文だけの新規作成機能は現在提供しておらず、過去の投稿準備履歴は閲覧できます。
+動画生成時に、投稿先に応じたSNS投稿文やハッシュタグを準備し、完成動画とともに確認します。Xでは投稿先のキャラクター・文体・無料／長文投稿可能の契約区分を選択・記憶し、対応する本文・自己リプライを個別コピーできます。投稿は利用者が行います。対応する動画の生成に付随する投稿文は追加0 Creditsです。既納品動画に紐づく投稿文のみの再生成経路も個別本番試験で追加0 Creditsを確認済みですが、独立したテキスト作成サービスや全画面での再生成の提供を意味しません。 対応する字幕修正はStudioで行い、実公開URL・日時と原稿を記録してGrowthへつなぎます。[詳細](growth.md)
 
 ## 3. 投稿
 

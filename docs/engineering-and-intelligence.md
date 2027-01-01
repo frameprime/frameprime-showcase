@@ -1,5 +1,13 @@
 # Engineering and Intelligence Ecosystem
 
+## 2027-01-01｜投稿準備・修正学習 / Post preparation and feedback
+
+X post drafts can use destination-specific profile, character and posting-length settings, with separate main-post and self-reply drafts and copy controls where configured. Supported corrections, actual published text and observed results are recorded separately; the account-scoped improvement path is deployed. Outcome improvements in routine use remain under evaluation.
+
+X向け投稿文を投稿先ごとの設定・キャラクター・契約区分に合わせて生成し、対応する本文と自己リプライを個別に確認・コピーできます。修正・実公開文・実績を分けて記録し、同一利用者・投稿先の次回改善に活かす経路を本番接続しました。実運用による成果改善は検証中です。
+
+Shared editorial guidance, scoped preferences, confirmed corrections and observed outcomes are separate inputs. The quality check can retain accepted draft parts and retry only a rejected part where supported; meaning-preserving caption repair is targeted when the affected caption is identifiable. See [Growth](growth.md) and [production validation](track-record.md).
+
 ## 2026-12-14｜動画演出設定 / Video decoration settings
 
 2026年12月14日、動画演出設定（オープニング／エンディング、BGM・効果音、元音量、ロゴ、字幕スタイル、演出テンプレート）を本番環境へ配備しました。隔離環境での検証に加え、運営者による短尺Original Voiceの個別本番試験では、通常の認証済み利用経路でテンプレートの保存・再読込、18.333秒の入力から20.334秒の演出付き動画の納品、Libraryでの再生・ダウンロード、対応する修正・再出力を確認しました。初回制作は1 Credit、対応する修正は追加0 Creditsでした。全条件の本番受入が完了したことや一般利用者の実績を示すものではありません。当時の製品版v0.1.1、字幕3モード、料金・Credit消費条件、標準MP4入力4GB／270分、完成・修正版5GBの上限は変更していません。一般的なタイムライン編集ソフトの代替や全素材での成功を保証するものではありません。

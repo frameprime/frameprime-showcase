@@ -2,6 +2,16 @@
 
 **FramePrime v0.1.4 · 2027-01-01**
 
+### January 1, 2027 JST — Personalized post preparation
+
+X post drafts can use destination-specific profile, character and posting-length settings, with separate main-post and self-reply drafts and copy controls where configured. Supported corrections, actual published text and observed results are recorded separately; the account-scoped improvement path is deployed. Outcome improvements in routine use remain under evaluation.
+
+X向け投稿文を投稿先ごとの設定・キャラクター・契約区分に合わせて生成し、対応する本文と自己リプライを個別に確認・コピーできます。修正・実公開文・実績を分けて記録し、同一利用者・投稿先の次回改善に活かす経路を本番接続しました。実運用による成果改善は検証中です。
+
+[Growth / 投稿改善](growth.md)
+
+### Pricing and Library updates
+
 New monthly plans start at JPY 980 and JPY 1,480. Annual billing and larger Credit allowances at unchanged prices for four monthly plans and four one-time packs apply to new purchases after the December 31, 2026 switch. Existing contracts and granted balances are unchanged. Users can return to generation progress from Home. The Library prioritizes the selected video and can restore playback position after a temporary URL expires.
 
 月額980円・1,480円と年払いを新設し、従来の月額4種と買い切り4種は価格を据え置いて付与するCreditsを増やしました。新料金は2026年12月31日の販売切り替え後の新規申込が対象です。既存契約と付与済み残高は維持されます。HOMEなどから生成状況に戻れるようになり、ライブラリでは選んだ動画の読み込みを優先し、再生用URLの期限切れ時に再生位置を復元できるようになりました。
@@ -115,7 +125,7 @@ FramePrimeは、AIが書いた説明文そのものよりSource / Feature / Obse
 | SNS投稿準備 | 対応する動画生成時に投稿文・ハッシュタグを一緒に準備 | 投稿文は追加0 Credits。単独での新規投稿文作成は現在非提供。投稿は利用者自身が行う |
 | 投稿後の記録・Growth | 投稿結果を記録し、次回制作の改善に役立てる | 取得可能な項目や提供範囲には制約がある。詳細は別文書 |
 
-**動画生成時に投稿文を付ける・付けないことで、新規動画制作のCredit消費は変わりません（投稿文は追加0 Credits）。** 現在、投稿文だけを新規作成する機能は提供していません。過去の投稿準備は閲覧できます。完成後の対応する修正・再書き出しも追加0 Creditsです。Studioは汎用編集ソフトのすべての機能を置き換えるものではありません。
+**動画生成時に投稿文を付ける・付けないことで、新規動画制作のCredit消費は変わりません（投稿文は追加0 Credits）。** 既納品動画に紐づく原稿のみの再生成経路は個別本番試験で追加0 Creditsを確認済みです。独立したテキスト作成サービスではありません。過去の投稿準備は閲覧できます。完成後の対応する修正・再書き出しも追加0 Creditsです。Studioは汎用編集ソフトのすべての機能を置き換えるものではありません。
 
 ## Two main surfaces
 
@@ -127,7 +137,7 @@ FramePrimeは、AIが書いた説明文そのものよりSource / Feature / Obse
 
 ### Growth
 
-投稿結果と動画側Evidenceを確認し次回の改善点を整理する場所です。**Core V1はProductionです。全体maturityはACTIVE_EXPANSION**でprovider/API coverageは拡張途中です。公開できる利用実績はまだなく修正内容や投稿結果を学んで次の制作へ反映する仕組みは開発中です。
+投稿結果と動画側Evidenceを確認し次回の改善点を整理する場所です。**Core V1はProductionです。全体maturityはACTIVE_EXPANSION**でprovider/API coverageは拡張途中です。公開できる一般利用者の成果改善実績はまだありません。修正・成果を次回改善へつなぐ投稿先別の経路を本番接続済み。実運用での成果改善は検証中。
 
 詳細 → [Growth](growth.md)
 
